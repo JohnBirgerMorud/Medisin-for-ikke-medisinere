@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Omtrent hvor stor andel av blodvolumet utgjøres av plasma?",
+  "options": [
+   "Ca. 45 %",
+   "Ca. 55 %",
+   "Ca. 75 %",
+   "Ca. 25 %"
+  ],
+  "answer": 1,
+  "explanation": "Plasma utgjør ca. 55 % av blodet, og cellene utgjør resten. 45 % er andelen celler, ikke plasma.",
+  "source": "V M07-01 00:01:35; Canvas: Sirkulasjonssystemet"
+ },
+ {
+  "q": "Hvilken påstand om blodets cellefraksjon er riktig?",
+  "options": [
+   "Hvite blodlegemer utgjør omtrent halvparten av cellene",
+   "Blodplater er den største cellefraksjonen og utgjør ca. 20 % av blodet",
+   "Røde og hvite blodlegemer utgjør omtrent like store andeler",
+   "Cellene utgjør ca. 45 % av blodet, og nesten alt dette er røde blodlegemer"
+  ],
+  "answer": 3,
+  "explanation": "Røde blodlegemer utgjør ca. 44,5 % av blodet. Hvite blodlegemer og blodplater utgjør til sammen bare ca. 0,5 %, så de andre alternativene overdriver deres andel kraftig.",
+  "source": "V M07-01 00:01:49–00:02:06"
+ },
+ {
+  "q": "Normalt hemoglobin er ca. 14,8 g/dl, og 1 g hemoglobin binder 1,4 ml O₂. Omtrent hvor mye O₂ inneholder arterielt blod ved 100 % metning?",
+  "options": [
+   "Ca. 20 ml O₂ per dl",
+   "Ca. 1,4 ml O₂ per dl",
+   "Ca. 14,8 ml O₂ per dl",
+   "Ca. 200 ml O₂ per dl"
+  ],
+  "answer": 0,
+  "explanation": "14,8 g/dl × 1,4 ml/g ≈ 20 ml O₂ per dl. 1,4 og 14,8 er bare de to faktorene i regnestykket, og 200 ml gjelder per liter, ikke per dl.",
+  "source": "lysark (Hemoglobin, s. 66)"
+ },
+ {
+  "q": "Hvorfor regnes VO₂max som et mål på minuttvolumreserven?",
+  "options": [
+   "Fordi arteriell metning faller kraftig ved maksimal belastning",
+   "Fordi lungenes kapasitet er den begrensende faktoren hos friske",
+   "Fordi oksygenekstraksjonen er brukt opp før VO₂max nås, så resten av økningen må komme fra økt minuttvolum",
+   "Fordi hemoglobinkonsentrasjonen øker mest under maksimal belastning"
+  ],
+  "answer": 2,
+  "explanation": "Ekstraksjonen (opptil ca. 90 %) er brukt opp før VO₂max er nådd, så den siste økningen må komme fra økt minuttvolum. Hos lungefriske holder arteriell metning seg på ca. 100 %, og lungene er ikke begrensningen.",
+  "source": "lysark (VO2max = fitness, s. 69–70)"
+ },
+ {
+  "q": "Hvilke tre hovedkomponenter består sirkulasjonssystemet av?",
+  "options": [
+   "Blodet, blod- og lymfeårene og hjertet",
+   "Hjertet, lungene og blodet",
+   "Arteriene, venene og nyrene",
+   "Blodet, hjertet og benmargen"
+  ],
+  "answer": 0,
+  "explanation": "Sirkulasjonssystemet består av blodet, blod- og lymfeårene og hjertet. Lunger, nyrer og benmarg samarbeider med systemet, men er ikke en del av det.",
+  "source": "V M07-01 00:00:07; lysark s. 2"
+ },
+ {
+  "q": "Blandet venøst blod har i hvile ca. 75 % oksygenmetning. Hva innebærer dette?",
+  "options": [
+   "At lungene ikke klarer full oksygenering i hvile",
+   "At kroppen har en stor ekstraksjonsreserve og kan trekke ut mer O₂ ved behov",
+   "At vevene bruker omtrent 75 % av oksygenet i hvile",
+   "At arteriell metning normalt også er ca. 75 %"
+  ],
+  "answer": 1,
+  "explanation": "Arteriell metning er nær 100 %, så i hvile trekker vevene bare ut ca. 25 %. Det gir en stor reserve ved økt behov. Påstanden om at vevene bruker 75 % forveksler gjenværende og brukt oksygen.",
+  "source": "lysark (Oksygenmetning i blod, s. 68)"
+ },
+ {
+  "q": "Hvilken påstand om det store og det lille kretsløpet er riktig?",
+  "options": [
+   "De er koblet i parallell, slik at blodet kan gå direkte fra kropp til kropp",
+   "Det lille kretsløpet har høyere trykk enn det store",
+   "Det store kretsløpet starter i høyre ventrikkel",
+   "De er koblet i serie, og eneste forbindelse mellom dem går gjennom de små årene i kroppen og i lungene"
+  ],
+  "answer": 3,
+  "explanation": "Kretsløpene er koblet i serie, så blodet må gjennom begge etter tur. Det store kretsløpet starter i venstre ventrikkel og har mye høyere trykk enn lungekretsløpet.",
+  "source": "V M07-01 00:02:53, 00:04:22"
+ },
+ {
+  "q": "Hvordan returnerer oksygenrikt blod fra lungene til hjertet?",
+  "options": [
+   "Via fire lungevener, to fra hver lunge, direkte til venstre atrium",
+   "Via lungearterien til venstre ventrikkel",
+   "Via to lungevener til høyre atrium",
+   "Via vena cava til høyre atrium"
+  ],
+  "answer": 0,
+  "explanation": "Fire lungevener, to fra hver lunge, tømmer seg direkte i venstre atrium. Lungearterien fører oksygenfattig blod fra høyre ventrikkel til lungene, og vena cava fører blod fra kroppen til høyre atrium.",
+  "source": "lysark (Lungesirkulasjonen, s. 64)"
+ },
+ {
+  "q": "Sammenhengen CO = VO₂ / (AV-O₂-differanse) gjelder. Hva skjer hvis minuttvolumet er lavt mens oksygenforbruket er uendret?",
+  "options": [
+   "AV-O₂-differansen blir mindre",
+   "Arteriell metning synker tilsvarende",
+   "Vevene må trekke ut mer oksygen, slik at venøs metning blir lavere",
+   "Oksygenforbruket i vevet faller automatisk"
+  ],
+  "answer": 2,
+  "explanation": "Når VO₂ er konstant og CO er lav, må AV-O₂-differansen øke. Det betyr større ekstraksjon og lavere venøs metning. Arteriell metning forblir nær 100 % hos lungefriske.",
+  "source": "lysark (s. 68–69)"
+ },
+ {
+  "q": "En person har makspuls 200. Hvilken puls bør hun sikte mot i dragene i 4×4-intervalltrening?",
+  "options": [
+   "Ca. 140 slag/min",
+   "Ca. 180 slag/min",
+   "Ca. 200 slag/min",
+   "Ca. 160 slag/min"
+  ],
+  "answer": 1,
+  "explanation": "Dragene skal gå på ca. 90 % av makspuls, altså ca. 180. Maksimalt slagvolum nås ved 90–95 % av makspuls. 140 tilsvarer ca. 70 %, som er pulsen i den aktive pausen.",
+  "source": "lysark (Hvordan trene?, s. 76–80)"
+ },
+ {
+  "q": "Hvor sitter mitralklaffen?",
+  "options": [
+   "Mellom høyre atrium og høyre ventrikkel",
+   "Mellom venstre ventrikkel og aorta",
+   "Mellom høyre ventrikkel og lungearterien",
+   "Mellom venstre atrium og venstre ventrikkel"
+  ],
+  "answer": 3,
+  "explanation": "Mitralklaffen er AV-klaffen på venstre side. Klaffen mellom høyre atrium og høyre ventrikkel er trikuspidalklaffen, og klaffene ut mot arteriene er semilunarklaffene (aorta- og pulmonalklaffen).",
+  "source": "Canvas: Hjertet; lysark s. 6"
+ },
+ {
+  "q": "Hva får hjerteklaffene til å åpne og lukke seg?",
+  "options": [
+   "Trykkforskjeller på hver side av klaffen (passivt)",
+   "Egne muskelfibre som styres av sinusknuten",
+   "Signaler fra det autonome nervesystemet",
+   "Kontraksjon i atriene alene"
+  ],
+  "answer": 0,
+  "explanation": "Klaffene åpnes og lukkes passivt av trykkforskjeller, for eksempel åpner aortaklaffen når ventrikkeltrykket når aortatrykket. De har ingen egen muskel- eller nervestyring.",
+  "source": "Canvas: Hjertet"
+ },
+ {
+  "q": "Hvilken klaffekombinasjon gjelder i diastolens fyllingsfase?",
+  "options": [
+   "Alle fire klaffer er lukket",
+   "AV-klaffene er lukket, aorta- og pulmonalklaffene åpne",
+   "AV-klaffene er åpne, aorta- og pulmonalklaffene lukket",
+   "Alle fire klaffer er åpne"
+  ],
+  "answer": 2,
+  "explanation": "Under fylling strømmer blodet fra atriene gjennom åpne AV-klaffer, mens semilunarklaffene er lukket. Kombinasjonen med lukkede AV-klaffer og åpne semilunarklaffer gjelder systolen. Alle klaffer er lukket bare i de korte isovolumiske fasene.",
+  "source": "V M07-01 00:06:43–00:07:41; lysark s. 8"
+ },
+ {
+  "q": "Hva kjennetegner isovolumisk kontraksjon?",
+  "options": [
+   "Blod strømmer ut i aorta mens trykket faller",
+   "Trykket i ventrikkelen stiger mens alle klaffer er lukket, så volumet er uendret",
+   "Ventrikkelen fylles passivt fra atriet",
+   "Atriet kontraherer og fyller ventrikkelen"
+  ],
+  "answer": 1,
+  "explanation": "Isovolumisk betyr likt volum: ventrikkelen kontraherer mot lukkede klaffer, så trykket stiger uten at blod pumpes ut. Utstrømning skjer først i ejeksjonsfasen.",
+  "source": "V M07-01 00:10:28–00:10:42"
+ },
+ {
+  "q": "Hvilken hendelse avslutter den isovolumiske relaksasjonen?",
+  "options": [
+   "Aortaklaffen lukker når ventrikkeltrykket faller under aortatrykket",
+   "Aortaklaffen åpner når ventrikkeltrykket når aortatrykket",
+   "Mitralklaffen lukker ved slutten av atriesystolen",
+   "Mitralklaffen åpner når ventrikkeltrykket har falt til atrietrykket"
+  ],
+  "answer": 3,
+  "explanation": "IVR slutter når mitral- og trikuspidalklaffen åpner, og da starter fyllingen. Lukking av aortaklaffen er det som starter IVR, ikke det som avslutter den.",
+  "source": "V M07-01 00:11:30–00:11:37"
+ },
+ {
+  "q": "Hvilken rekkefølge av fasene i hjertesyklusen er riktig?",
+  "options": [
+   "Isovolumisk kontraksjon → ejeksjon → isovolumisk relaksasjon → tidlig fylling → atriesystole",
+   "Atriesystole → ejeksjon → isovolumisk kontraksjon → tidlig fylling → isovolumisk relaksasjon",
+   "Isovolumisk kontraksjon → isovolumisk relaksasjon → ejeksjon → atriesystole → tidlig fylling",
+   "Tidlig fylling → isovolumisk kontraksjon → atriesystole → ejeksjon → isovolumisk relaksasjon"
+  ],
+  "answer": 0,
+  "explanation": "Trykket må først bygges opp (IVC) før klaffen åpner og ejeksjonen starter. Deretter faller trykket (IVR) før fyllingen begynner, og atriesystolen kommer helt til slutt i diastolen.",
+  "source": "lysark s. 12; V M07-01 00:10:28–00:12:40"
+ },
+ {
+  "q": "Hva driver i hovedsak den tidlige fyllingen av ventrikkelen?",
+  "options": [
+   "Atriene kontraherer kraftig",
+   "Aorta fjærer tilbake og presser blod bakover",
+   "Ventrikkelen slapper av og suger blod inn fra atriet",
+   "Muskel-vene-pumpen i bena"
+  ],
+  "answer": 2,
+  "explanation": "I tidlig fylling suger ventrikkelens relaksasjon blod inn fra atriet. Atriekontraksjonen kommer senere (sen fylling), og aorta driver blodet fremover i kroppen, ikke tilbake i ventrikkelen.",
+  "source": "lysark s. 11; V M07-01 00:11:37"
+ },
+ {
+  "q": "Hva viser MR-bilder om hvordan hjertet egentlig pumper, ifølge Støylen?",
+  "options": [
+   "Hjertet klemmer seg sammen på tvers, slik at ytre diameter reduseres kraftig",
+   "Ventriklene forkortes i lengderetningen, og AV-planet beveger seg som et stempel, mens ytre diameter endres lite",
+   "Atriene står for mesteparten av utpumpingen til aorta",
+   "Veggen blir tynnere i systole, slik at kammeret blir større"
+  ],
+  "answer": 1,
+  "explanation": "Ventriklene forkortes i lengderetningen, og AV-planet virker som et stempel. Veggen blir tykkere, ikke tynnere, og ytre diameter endres bare minimalt. Bildet av hjertet som «klemmer» blodet ut er derfor feil.",
+  "source": "V M07-01 00:08:04–00:09:43; lysark s. 10"
+ },
+ {
+  "q": "Hva er mekanismen bak angina pectoris?",
+  "options": [
+   "En propp tetter en kransarterie helt og gir permanent celledød",
+   "Ventrikkelflimmer gir kortvarig sirkulasjonsstans",
+   "For lavt blodtrykk i aorta i hvile",
+   "Trange kransarterier kan ikke øke blodstrømmen nok ved økt behov, og det oppstår relativ oksygenmangel"
+  ],
+  "answer": 3,
+  "explanation": "Ved angina er oksygenmangelen relativ: den oppstår ved aktivitet (også utløst av måltid og kulde) og går over i hvile. Total tetting med permanent celledød er hjerteinfarkt.",
+  "source": "lysark s. 54; V M07-02 00:18:41–00:19:08"
+ },
+ {
+  "q": "En ventrikkel har EDV 120 ml og ESV 50 ml. Hva er slagvolumet?",
+  "options": [
+   "50 ml",
+   "170 ml",
+   "70 ml",
+   "120 ml"
+  ],
+  "answer": 2,
+  "explanation": "SV = EDV − ESV = 120 − 50 = 70 ml. 170 ml får man hvis man legger volumene sammen i stedet for å trekke fra.",
+  "source": "V M07-01 00:13:47; lysark s. 13"
+ },
+ {
+  "q": "En pasient har EDV 200 ml og SV 60 ml. Hva er ejeksjonsfraksjonen?",
+  "options": [
+   "60 %",
+   "30 %",
+   "70 %",
+   "43 %"
+  ],
+  "answer": 1,
+  "explanation": "EF = SV/EDV = 60/200 = 30 %. 43 % får man ved å dele på ESV (140 ml) i stedet for EDV, og 70 % er ESV-andelen.",
+  "source": "V M07-01 00:16:55; lysark s. 16"
+ },
+ {
+  "q": "Slagvolumet er 75 ml og hjertefrekvensen 80 slag/min. Hva er minuttvolumet?",
+  "options": [
+   "0,94 l/min",
+   "155 l/min",
+   "4,9 l/min",
+   "6,0 l/min"
+  ],
+  "answer": 3,
+  "explanation": "MV = SV × HR = 75 ml × 80/min = 6000 ml/min = 6,0 l/min. 0,94 er SV/HR, og 155 er summen av tallene.",
+  "source": "V M07-01 00:14:01; lysark s. 14"
+ },
+ {
+  "q": "En pasient med hjertesvikt har dilatert venstre ventrikkel med EDV 250 ml og SV 70 ml. Hvilken påstand er riktig?",
+  "options": [
+   "SV kan være normalt, men EF er lav (ca. 28 %) og avslører svekket muskel",
+   "Siden SV er normalt, er hjertefunksjonen normal",
+   "EF er høy fordi ventrikkelen rommer mye blod",
+   "Minuttvolumet må være mye lavere enn normalt uansett puls"
+  ],
+  "answer": 0,
+  "explanation": "Et utvidet hjerte kan holde slagvolumet normalt, men SV utgjør da en liten del av EDV (70/250 = 28 %). Lav EF viser svekket muskel. Normalt SV utelukker derfor ikke svikt, og minuttvolumet kan godt være normalt.",
+  "source": "V M07-01 00:16:41–00:17:25; lysark s. 16"
+ },
+ {
+  "q": "Hvilke normalverdier for slagvolum og minuttvolum oppgis på lysarkene?",
+  "options": [
+   "SV > 45 ml og MV > 3,5 l/min, uavhengig av kroppsstørrelse",
+   "SV > 3,5 ml/m² og MV > 45 l/min/m²",
+   "SV > 45 ml/m² og MV > 3,5 l/min/m² kroppsoverflate",
+   "SV > 70 % av EDV og MV > 25 l/min"
+  ],
+  "answer": 2,
+  "explanation": "Normalverdiene er indeksert til kroppsoverflate: SV > 45 ml/m² og MV > 3,5 l/min/m². Det andre alternativet bytter om tallene, og 25 l/min er minuttvolumet ved hard aktivitet.",
+  "source": "lysark s. 13"
+ },
+ {
+  "q": "Hva er mekanismen ved hjerteinfarkt?",
+  "options": [
+   "Gradvis innsnevring som bare gir smerte ved anstrengelse",
+   "Et bløtt aterosklerotisk plakk sprekker, det dannes en propp som tetter åren, og det oppstår absolutt oksygenmangel",
+   "Kransarteriene utvider seg for mye, slik at trykket faller",
+   "Ventrikkelflimmer som stopper blodstrømmen i kransarteriene"
+  ],
+  "answer": 1,
+  "explanation": "Kroppen oppfatter det sprukne plakket som en blødning og danner en propp, som gir absolutt oksygenmangel og smerter også i hvile. Gradvis innsnevring med smerte ved anstrengelse beskriver angina, og ventrikkelflimmer er en komplikasjon, ikke årsaken.",
+  "source": "V M07-02 00:19:39–00:20:13"
+ },
+ {
+  "q": "Hva er riktig om hjertesvikt?",
+  "options": [
+   "Det er en egen sykdom med én bestemt årsak",
+   "Det gir alltid symptomer i hvile fra starten",
+   "Det betyr at hjertet har stoppet",
+   "Det er en tilstand der hjertet ikke pumper nok i forhold til behovet, ofte sluttstadiet av andre hjertesykdommer"
+  ],
+  "answer": 3,
+  "explanation": "Hjertesvikt er en tilstand, ikke en egen sykdom, og skyldes ofte infarkt, hypertensjon, klaffefeil eller hjertemuskelsykdom. Første tegn er redusert maksimal kapasitet. Hvilesymptomer kommer senere.",
+  "source": "V M07-01 00:15:16–00:15:43; Canvas: Vanlige sykdommer"
+ },
+ {
+  "q": "Hvilket symptom passer best med høyresidig hjertesvikt?",
+  "options": [
+   "Hevelser i bena på grunn av økt trykk i venesystemet",
+   "Væske i lungene som første symptom",
+   "Brystsmerter ved anstrengelse",
+   "Bevisstløshet etter ca. 8 sekunder"
+  ],
+  "answer": 0,
+  "explanation": "Svikt i høyre ventrikkel gir stuvning bakover i venesystemet, med ødem i bena. Væske i lungene og tungpust skyldes venstresidig svikt, og brystsmerter ved anstrengelse er typisk angina.",
+  "source": "Canvas: Vanlige sykdommer"
+ },
+ {
+  "q": "Hvorfor utvikler venstre ventrikkel høyere trykk enn høyre?",
+  "options": [
+   "Fordi venstre ventrikkel har mye større slagvolum enn høyre",
+   "Fordi venstre ventrikkel mottar oksygenfattig blod",
+   "Fordi den pumper blodet ut i det store kretsløpet, som har høy motstand",
+   "Fordi sinusknuten ligger i venstre atrium"
+  ],
+  "answer": 2,
+  "explanation": "Venstre ventrikkel må drive blod til hele kroppen mot høy motstand. Slagvolumet er omtrent likt på begge sider fordi kretsløpene er koblet i serie, og sinusknuten ligger i høyre atrium.",
+  "source": "Canvas: Hjertet; V M07-01 00:12:14"
+ },
+ {
+  "q": "Hva er hvilepotensialet i en vanlig hjertemuskelcelle?",
+  "options": [
+   "Ca. +70 mV, positivt på innsiden",
+   "Ca. −70 til −80 mV, negativt på innsiden",
+   "Ca. 0 mV",
+   "Ca. −70 mV, negativt på utsiden"
+  ],
+  "answer": 1,
+  "explanation": "Hvilepotensialet er ca. −70 til −80 mV med negativ innside, og skyldes ionetransport og lekkasje. Det er under depolariseringen at innsiden blir positiv.",
+  "source": "V M07-01 00:17:57–00:18:59; Canvas: Hjertet"
+ },
+ {
+  "q": "Hvilken sammenheng mellom elektrisk og mekanisk aktivitet i hjertemuskelcellen er riktig?",
+  "options": [
+   "Cellen er kontrahert under repolarisering og avslappet under depolarisering",
+   "Kontraksjonen starter før aksjonspotensialet",
+   "Hvilepotensialet utløser kontraksjonen",
+   "Cellen er kontrahert mens den er depolarisert og slapper av når den repolariseres"
+  ],
+  "answer": 3,
+  "explanation": "Depolarisering gir kontraksjon, og repolarisering gir avslapning. Elektrisk aktivitet kommer alltid før den mekaniske, så kontraksjonen kan ikke starte før aksjonspotensialet.",
+  "source": "V M07-01 00:19:30; Canvas: Hjertet"
+ },
+ {
+  "q": "Hva kjennetegner pacemakerceller i sinusknuten?",
+  "options": [
+   "De har ikke stabilt hvilepotensial; spenningen stiger gradvis til terskel og utløser aksjonspotensial av seg selv",
+   "De har et særlig stabilt hvilepotensial på −90 mV",
+   "De er nerveceller som sender impulser til hjertet",
+   "De aktiveres bare når nabocellene depolariserer"
+  ],
+  "answer": 0,
+  "explanation": "Pacemakercellenes spontane, gradvise stigning til terskel gjør dem til hjertets taktgiver. Det er vanlige hjertemuskelceller som har stabilt hvilepotensial og aktiveres av nabocellene, og sinusknuten består ikke av nerveceller.",
+  "source": "V M07-01 00:20:32; lysark s. 21"
+ },
+ {
+  "q": "Hvordan senker parasympatikus pulsen?",
+  "options": [
+   "Ved å blokkere ledningen i Purkinje-fibrene",
+   "Ved å øke terskelen i alle ventrikkelceller",
+   "Ved å gjøre stigningen i pacemakerpotensialet slakere",
+   "Ved å stoppe atriekontraksjonen"
+  ],
+  "answer": 2,
+  "explanation": "Det autonome nervesystemet endrer hvor bratt pacemakerpotensialet stiger. Slakere stigning (parasympatikus) gir lavere puls, og brattere stigning (sympatikus) gir høyere puls. Ventriklene og Purkinje-fibrene styrer ikke frekvensen.",
+  "source": "V M07-01 00:20:56; lysark s. 21"
+ },
+ {
+  "q": "Hva er hensikten med at AV-knuten leder impulsen langsomt?",
+  "options": [
+   "Å beskytte sinusknuten mot overbelastning",
+   "Å gi atriene tid til å fylle ventriklene ferdig før ventriklene aktiveres",
+   "Å sikre at høyre ventrikkel kontraherer før venstre",
+   "Å forlenge repolariseringen av ventriklene"
+  ],
+  "answer": 1,
+  "explanation": "Forsinkelsen i AV-knuten lar atriesystolen bli ferdig før ventriklene kontraherer. Ventriklene skal kontrahere samtidig, ikke høyre før venstre.",
+  "source": "V M07-01 00:21:55, 00:23:37; Canvas: Hjertet"
+ },
+ {
+  "q": "Hvorfor kan ikke impulsen fra atriene spre seg direkte over til ventrikkelmuskulaturen?",
+  "options": [
+   "Fordi septum leder impulsen bort",
+   "Fordi atriene repolariseres før impulsen når ventriklene",
+   "Fordi klaffene stopper impulsen",
+   "Fordi bindevev isolerer, og AV-knuten er den eneste elektriske forbindelsen"
+  ],
+  "answer": 3,
+  "explanation": "Mellom atrier og ventrikler ligger isolerende bindevev, så impulsen må gå gjennom AV-knuten. Klaffene og septum har ingen slik elektrisk funksjon.",
+  "source": "V M07-01 00:23:47; lysark s. 23"
+ },
+ {
+  "q": "Hva består hjertets ledningssystem av?",
+  "options": [
+   "Spesialiserte hjertemuskelfibre som leder raskere, men kontraherer svakere enn vanlige fibre",
+   "Nervefibre fra sympatikus",
+   "Bindevev som leder strøm passivt",
+   "Vanlige hjertemuskelfibre som kontraherer sterkere enn resten"
+  ],
+  "answer": 0,
+  "explanation": "Ledningssystemet er spesialisert muskel, ikke nerver. Det er optimalisert for rask ledning, ikke for kraft, og bindevev er nettopp det som isolerer.",
+  "source": "V M07-01 00:22:25; Canvas: Hjertet"
+ },
+ {
+  "q": "Hva er riktig rekkefølge for impulsen gjennom hjertets ledningssystem?",
+  "options": [
+   "AV-knuten → sinusknuten → His' bunt → grener → Purkinje-fibre",
+   "Sinusknuten → His' bunt → AV-knuten → Purkinje-fibre → grener",
+   "Sinusknuten → atriene → AV-knuten → His' bunt → høyre/venstre gren → Purkinje-fibre",
+   "Sinusknuten → Purkinje-fibre → grener → His' bunt → AV-knuten"
+  ],
+  "answer": 2,
+  "explanation": "Impulsen starter i sinusknuten, sprer seg over atriene, bremses i AV-knuten og ledes deretter raskt via His' bunt og grenene til Purkinje-fibrene. De andre alternativene bytter om på AV-knuten og His' bunt eller snur retningen.",
+  "source": "Canvas: Hjertet; V M07-01 00:21:25–00:22:07"
+ },
+ {
+  "q": "Hva representerer QRS-komplekset, og hvilken mekanisk hendelse følger?",
+  "options": [
+   "Atrienes depolarisering; atriene kontraherer",
+   "Ventriklenes depolarisering; systolen starter og AV-klaffene lukkes",
+   "Ventriklenes repolarisering; semilunarklaffene lukkes",
+   "Impulsen i AV-knuten; ventriklene fylles"
+  ],
+  "answer": 1,
+  "explanation": "QRS er ventriklenes depolarisering og markerer starten på systolen. Atrienes depolarisering er P-bølgen, ventriklenes repolarisering er T-bølgen, og impulsen i AV-knuten tilsvarer pausen etter P.",
+  "source": "Canvas: Hjertet; V M07-01 00:24:45"
+ },
+ {
+  "q": "Hvilken mekanisk hendelse følger T-bølgen på EKG?",
+  "options": [
+   "Atriene kontraherer",
+   "AV-klaffene lukkes og utpumpingen starter",
+   "Sinusknuten fyrer neste impuls",
+   "Ventriklene slapper av, aorta- og pulmonalklaffene lukkes og fyllingen starter"
+  ],
+  "answer": 3,
+  "explanation": "T-bølgen er ventriklenes repolarisering og markerer overgangen til diastole. Lukking av AV-klaffene og start på utpumpingen følger QRS, og atriekontraksjonen følger P.",
+  "source": "Canvas: Hjertet; V M07-01 00:25:20"
+ },
+ {
+  "q": "Hvorfor er det viktig å åpne en tett kransarterie innen ca. 6 timer ved hjerteinfarkt?",
+  "options": [
+   "Fordi celledøden starter umiddelbart og pågår i ca. 6 timer, så tidlig åpning begrenser infarktets størrelse",
+   "Fordi proppen alltid løser seg opp av seg selv etter 6 timer",
+   "Fordi hjertet ikke tåler blodfortynnende medisin etter 6 timer",
+   "Fordi hjerneceller begynner å dø etter 6 timer"
+  ],
+  "answer": 0,
+  "explanation": "Muskelcelledøden pågår i ca. 6 timer, og jo raskere åren åpnes, desto mindre muskel går tapt og desto lavere blir risikoen for hjertesvikt. Hjerneceller dør etter 5–10 minutter ved hjertestans, ikke etter 6 timer.",
+  "source": "lysark s. 56; V M07-02 00:21:00–00:21:07"
+ },
+ {
+  "q": "Når gir en EKG-elektrode positivt utslag?",
+  "options": [
+   "Når impulsen beveger seg bort fra elektroden",
+   "Alltid, uansett retning",
+   "Når impulsen beveger seg mot elektroden",
+   "Bare ved repolarisering"
+  ],
+  "answer": 2,
+  "explanation": "Impuls mot elektroden gir positivt utslag, og impuls bort fra den gir negativt. Derfor får kurvene ulik fasong fra ulike elektroder.",
+  "source": "V M07-01 00:25:51; lysark s. 26"
+ },
+ {
+  "q": "Hvor mange elektroder og kanaler har et standard EKG?",
+  "options": [
+   "12 elektroder gir 10 kanaler",
+   "10 elektroder gir 12 kanaler",
+   "12 elektroder gir 12 kanaler",
+   "4 elektroder gir 12 kanaler"
+  ],
+  "answer": 1,
+  "explanation": "Standard EKG bruker 10 elektroder på armer, ben og bryst og gir 12 kanaler (12-kanals EKG). Antall kanaler er altså ikke det samme som antall elektroder.",
+  "source": "V M07-01 00:26:17; lysark s. 26–27"
+ },
+ {
+  "q": "En student sier: «EKG viser hvor godt hjertet pumper.» Hva er mest korrekt?",
+  "options": [
+   "Riktig, fordi QRS-amplituden tilsvarer slagvolumet",
+   "Riktig, fordi T-bølgen viser når klaffene lukkes",
+   "Feil, EKG viser bare atrienes aktivitet",
+   "Feil, EKG registrerer elektrisk aktivitet, som kommer før den mekaniske pumpebevegelsen"
+  ],
+  "answer": 3,
+  "explanation": "EKG viser «elektrikken», ikke selve pumpingen. Pumpefunksjon som EF vurderes for eksempel med ultralyd. EKG viser både atrie- og ventrikkelaktivitet.",
+  "source": "Canvas: Hjertet"
+ },
+ {
+  "q": "Hva består sarkomeren, den minste kontraktile enheten, av?",
+  "options": [
+   "Tykke myosinfilamenter og tynne aktinfilamenter som glir langs hverandre",
+   "Tykke aktinfilamenter og tynne myosinfilamenter som forkortes hver for seg",
+   "Kollagenfibre som trekker seg sammen",
+   "Myosin som binder seg til hemoglobin"
+  ],
+  "answer": 0,
+  "explanation": "Myosin er det tykke og aktin det tynne filamentet. Cellen forkortes ved at filamentene glir langs hverandre, ikke ved at de selv blir kortere.",
+  "source": "V M07-01 00:32:39; lysark s. 32"
+ },
+ {
+  "q": "Hva er riktig tidsrekkefølge ved kontraksjon av en hjertemuskelcelle?",
+  "options": [
+   "Kraft → økt fritt Ca²⁺ → aksjonspotensial",
+   "Økt fritt Ca²⁺ → aksjonspotensial → kraft",
+   "Aksjonspotensial → økt fritt Ca²⁺ → kraft",
+   "Aksjonspotensial → kraft → økt fritt Ca²⁺"
+  ],
+  "answer": 2,
+  "explanation": "Aksjonspotensialet utløser frigjøring av Ca²⁺ fra SR, og Ca²⁺ gjør at kryssbroene kan danne kraft. Elektrisk aktivitet kommer alltid først.",
+  "source": "V M07-01 00:35:11; lysark s. 35"
+ },
+ {
+  "q": "Hva skjer når hjertemuskelcellen slapper av?",
+  "options": [
+   "Ca²⁺ frigjøres fra sarkoplasmatisk retikulum",
+   "Ca²⁺ pumpes tilbake til SR (blant annet av SERCA, som bruker ATP) og ut av cellen",
+   "Myosin binder seg permanent til aktin",
+   "ATP-produksjonen stopper helt"
+  ],
+  "answer": 1,
+  "explanation": "Når aksjonspotensialet er over, fjernes Ca²⁺ fra cytoplasma, og kryssbrosyklusen stopper. Frigjøring av Ca²⁺ fra SR er det som starter kontraksjonen, ikke avslapningen.",
+  "source": "V M07-01 00:36:08; lysark s. 36"
+ },
+ {
+  "q": "En eldre pasient har uforklarte, trykkende brystsmerter som har vart i 20 minutter. Hva er riktig håndtering?",
+  "options": [
+   "Vente til neste dag, siden bare ¼ av brystsmerter skyldes hjertet",
+   "Starte HLR med en gang",
+   "Gå en trapp for å se om smertene kommer igjen",
+   "Ringe 113; EKG er første undersøkelse"
+  ],
+  "answer": 3,
+  "explanation": "Akutte, uforklarte brystsmerter i over 15 minutter skal føre til at man ringer 113, og EKG er første undersøkelse. Selv om bare ca. ¼ skyldes hjertet, er det ikke trygt å vente, og HLR er bare aktuelt ved hjertestans.",
+  "source": "lysark s. 56; V M07-02 00:21:44–00:22:09"
+ },
+ {
+  "q": "Hvorfor er atrietakykardi sjelden akutt livstruende?",
+  "options": [
+   "Fordi AV-knuten bremser, slik at ventrikkelresponsen sjelden blir over 150/min",
+   "Fordi atriene ikke pumper blod i det hele tatt",
+   "Fordi sinusknuten alltid tar over rytmen",
+   "Fordi ventriklene flimrer samtidig"
+  ],
+  "answer": 0,
+  "explanation": "AV-knuten slipper ikke gjennom alle impulsene, så ventriklene beskyttes. Tilstanden kan likevel slite ut hjertet over tid og gi embolirisiko.",
+  "source": "V M07-01 00:27:04; lysark s. 28"
+ },
+ {
+  "q": "Hvorfor er ventrikkeltakykardi farligere enn atrietakykardi med samme frekvens?",
+  "options": [
+   "Fordi den alltid gir hjerneslag",
+   "Fordi den bare oppstår hos eldre",
+   "Fordi det ikke finnes noen «brems» som AV-knuten, og hjertet raskt kan slutte å pumpe effektivt",
+   "Fordi den gir lavere frekvens enn atrietakykardi"
+  ],
+  "answer": 2,
+  "explanation": "Ved ventrikkeltakykardi sitter rytmen i ventriklene, så AV-knuten kan ikke bremse. Den kan gå over i ventrikkelflimmer. Begge typene har frekvens 100–250/min, og slagrisiko er særlig knyttet til atrieflimmer.",
+  "source": "V M07-01 00:27:28; Canvas: Vanlige sykdommer"
+ },
+ {
+  "q": "Hva kjennetegner ventrikkelflimmer?",
+  "options": [
+   "Frekvens 100–250/min, og ventriklene pumper fortsatt",
+   "Frekvens over 300/min, og ventriklene bare vibrerer uten å pumpe, altså sirkulasjonsstans",
+   "Langsom puls på grunn av AV-blokk",
+   "Rask atrierytme med embolirisiko"
+  ],
+  "answer": 1,
+  "explanation": "Ved ventrikkelflimmer pumper ikke ventriklene, og det er sirkulasjonsstans som krever HLR og hjertestarter. 100–250/min er ventrikkeltakykardi, og embolirisiko hører til atrieflimmer.",
+  "source": "V M07-01 00:27:41; lysark s. 28"
+ },
+ {
+  "q": "Hva skjer som regel ved sinusknutesvikt (sinoatrialt blokk)?",
+  "options": [
+   "Hjertet stopper umiddelbart",
+   "Ventriklene går i flimmer",
+   "Purkinje-fibrene overtar med en frekvens over 100",
+   "AV-knuten overtar som reservepacemaker"
+  ],
+  "answer": 3,
+  "explanation": "AV-knuten fungerer som reservepacemaker, men med lavere frekvens, så pasienten får langsom puls. Erstatningsrytmer fra lavere deler av ledningssystemet er langsommere, ikke raskere.",
+  "source": "V M07-01 00:27:55; lysark s. 28"
+ },
+ {
+  "q": "En bevisstløs pasient uten puls har et EKG som bare viser P-bølger. Hvilken mekanisme for hjertestans er mest sannsynlig?",
+  "options": [
+   "AV-blokk uten erstatningsrytme",
+   "Ventrikkelflimmer",
+   "Mekanisk pumpesvikt med normale QRS-komplekser",
+   "Atrieflimmer"
+  ],
+  "answer": 0,
+  "explanation": "P-bølgene viser at atriene aktiveres, men impulsen når ikke ventriklene, og ingen erstatningsrytme tar over. Ventrikkelflimmer gir kaotisk aktivitet uten P-bølger, og ved pumpesvikt ses QRS-komplekser.",
+  "source": "V M07-01 00:28:49; lysark s. 29"
+ },
+ {
+  "q": "Etter et stort infarkt er en pasient uten puls, men EKG viser fortsatt komplekser. Hvilken mekanisme for hjertestans er dette?",
+  "options": [
+   "Ventrikkelflimmer",
+   "AV-blokk uten erstatningsrytme",
+   "Pumpesvikt av mekanisk, ikke-elektrisk årsak",
+   "Sinusknutesvikt der AV-knuten er reserve"
+  ],
+  "answer": 2,
+  "explanation": "Den elektriske aktiveringen fungerer, men muskelen klarer ikke å pumpe. Ved ventrikkelflimmer ville EKG vært kaotisk, og ved AV-blokk ville det bare vist P-bølger.",
+  "source": "V M07-01 00:28:49; lysark s. 29"
+ },
+ {
+  "q": "Hva er tidsforløpet ved hjertestans?",
+  "options": [
+   "Bevisstløshet etter ca. 1 minutt; hjernecelledød etter ca. 1 time",
+   "Bevisstløshet etter ca. 8 sekunder; hjerneceller begynner å dø etter 5–10 minutter",
+   "Bevisstløshet etter ca. 8 sekunder; hjernecelledød etter ca. 6 timer",
+   "Bevisstløshet etter ca. 5 minutter; hjernecelledød etter ca. 30 minutter"
+  ],
+  "answer": 1,
+  "explanation": "Pasienten blir bevisstløs etter ca. 8 sekunder, og hjerneceller begynner å dø etter 5–10 minutter. Derfor er tidlig HLR avgjørende. 6 timer er tidsvinduet for celledød i hjertemuskelen ved infarkt.",
+  "source": "V M07-01 00:29:55"
+ },
+ {
+  "q": "Hvordan skal hjerte-lunge-redning (HLR) utføres ifølge forelesningen?",
+  "options": [
+   "15 kompresjoner : 2 innblåsninger, ca. 2 cm dybde, 60/min",
+   "30:2, ca. 2 cm dybde, 60/min",
+   "5:1, ca. 5 cm dybde, 150/min",
+   "30:2, ca. 5 cm dybde, ca. 100/min"
+  ],
+  "answer": 3,
+  "explanation": "HLR gjøres med 30 kompresjoner og 2 innblåsninger, ca. 5 cm dybde og takt ca. 100/min, og noen må ringe 113. 2 cm er for grunt, og 60/min er for langsomt.",
+  "source": "lysark; V M07-01 00:30:44"
+ },
+ {
+  "q": "Hva menes med at «i diastole er det aorta som er pumpen»?",
+  "options": [
+   "Aorta utvides i systole og fjærer tilbake i diastole, slik at blodet drives videre mens aortaklaffen er lukket",
+   "Aorta har kraftig muskulatur som kontraherer rytmisk",
+   "Aortaklaffen åpner i diastole, slik at aorta fyller ventrikkelen",
+   "Aorta pumper blod tilbake til venstre atrium"
+  ],
+  "answer": 0,
+  "explanation": "Aorta er en elastisk arterie med lite muskulatur. Den lagrer volum i systole og driver blodet fremover ved tilbakefjæring. Derfor er diastolisk trykk mye høyere i aorta enn i ventrikkelen.",
+  "source": "V M07-02 00:03:47–00:04:35"
+ },
+ {
+  "q": "Hvordan endres blodtrykket når aorta blir stivere med alderen?",
+  "options": [
+   "Lavere systolisk og høyere diastolisk trykk",
+   "Både systolisk og diastolisk trykk faller",
+   "Høyere systolisk og lavere diastolisk trykk",
+   "Uendret trykk, men høyere puls"
+  ],
+  "answer": 2,
+  "explanation": "En stiv aorta utvider seg mindre i systole, så det systoliske trykket blir høyere. Den fjærer også mindre tilbake i diastole, så det diastoliske trykket blir lavere.",
+  "source": "lysark; V M07-02 00:03:42"
+ },
+ {
+  "q": "Hvilken påstand om venene er riktig?",
+  "options": [
+   "De er de viktigste motstandskarene",
+   "De rommer 60–70 % av blodet og kan trekke seg sammen ved blodtap (reservoarfunksjon)",
+   "De har tykkere vegg enn arteriene",
+   "De overfladiske venene er viktigst for tilbakestrømmen til hjertet"
+  ],
+  "answer": 1,
+  "explanation": "Venene er tynnveggede kapasitetskar med lav motstand. Tilbakestrømmen skjer hovedsakelig i de dype venene, hjulpet av muskel-vene-pumpen og veneklaffene, mens de overfladiske er viktigst for varmeavgivelse. Arteriolene er motstandskarene.",
+  "source": "lysark s. 63; V M07-02 00:25:36–00:27:10"
+ },
+ {
+  "q": "Et organ har uendret arterietrykk. Arteriolene i organet utvider seg slik at motstanden halveres. Hva skjer med blodstrømmen til organet ifølge P = R × Q?",
+  "options": [
+   "Den halveres",
+   "Den er uendret, fordi trykket er uendret",
+   "Den faller til null",
+   "Den omtrent dobles"
+  ],
+  "answer": 3,
+  "explanation": "Q = P/R, så når R halveres og P er konstant, dobles Q. Arteriolene virker som kraner: åpner de seg, får organet mer blod.",
+  "source": "lysark s. 44; V M07-02 00:09:41–00:10:20"
+ },
+ {
+  "q": "Hvilken risikofaktor for aterosklerose regnes som kanskje den viktigste enkeltfaktoren?",
+  "options": [
+   "Røyking, som også forsterker effekten av de andre risikofaktorene",
+   "Kvinnelig kjønn",
+   "Høyt fysisk aktivitetsnivå",
+   "Lavt blodtrykk"
+  ],
+  "answer": 0,
+  "explanation": "Røyking er kanskje den viktigste enkeltfaktoren og forsterker de andre. Menn har høyere risiko enn kvinner, og inaktivitet og høyt blodtrykk øker risikoen, mens aktivitet og lavt blodtrykk ikke gjør det.",
+  "source": "lysark s. 52; V M07-02 00:16:14"
+ },
+ {
+  "q": "Hva utløser lokal (metabolsk) karutvidelse i arbeidende skjelettmuskel?",
+  "options": [
+   "Økt pH og redusert K⁺",
+   "Økt oksygenmetning i vevet",
+   "Økt K⁺ og redusert pH når oksygentilførselen er for liten i forhold til behovet",
+   "Økt sympatikusaktivitet til hjernen"
+  ],
+  "answer": 2,
+  "explanation": "Metabolsk regulering i skjelettmuskel og hjerte skjer ved at økt K⁺ og lavere pH utvider karene. Endringene går altså motsatt vei av det første alternativet, og høy oksygenmetning gir ikke behov for utvidelse.",
+  "source": "lysark s. 40, 43; V M07-02 00:05:16"
+ },
+ {
+  "q": "Ved hard fysisk aktivitet øker minuttvolumet fra ca. 5 til ca. 25 l/min. Hva skjer med hjernens blodforsyning?",
+  "options": [
+   "Den faller kraftig, fordi andelen går fra 15 % til 3–4 %",
+   "Andelen faller, men den absolutte mengden er omtrent uendret",
+   "Den øker til ca. 15 % av 25 l/min",
+   "Den stoppes midlertidig for å prioritere musklene"
+  ],
+  "answer": 1,
+  "explanation": "15 % av 5 l/min og 3–4 % av 25 l/min gir omtrent samme absolutte mengde (ca. 0,75–1 l/min). Hjernen autoregulerer blodstrømmen, så det er bare andelen som synker.",
+  "source": "lysark (fordeling av minuttvolum); V M07-02 00:09:16"
+ },
+ {
+  "q": "Hvilken effekt på hjertet gir langvarig hypertensjon?",
+  "options": [
+   "Atrofi (tynnere vegg) fordi hjertet avlastes",
+   "Økt EF fordi hjertet trenes",
+   "Redusert oksygenbehov i hjertemuskelen",
+   "Hypertrofi og senere dilatasjon fordi hjertet må pumpe mot høy motstand"
+  ],
+  "answer": 3,
+  "explanation": "Høy motstand gir først fortykket muskel (hypertrofi) og senere dilatasjon med tap av pumpekraft. Hypertensjon gir i tillegg aterosklerose og mikrovaskulær skade, blant annet synlig i øyebunnen.",
+  "source": "lysark s. 47; V M07-02 00:13:11–00:14:05"
+ },
+ {
+  "q": "Hvorfor strømmer blodet langsomt gjennom kapillærene?",
+  "options": [
+   "Fordi det samlede tverrsnittet av alle kapillærene er svært stort",
+   "Fordi hver kapillær har en høy motstand som stopper blodet",
+   "Fordi trykket i kapillærene er høyere enn i aorta",
+   "Fordi kapillærene har klaffer som bremser strømmen"
+  ],
+  "answer": 0,
+  "explanation": "Det store samlede tverrsnittet gir lav hastighet, og sammen med kort avstand til vevsvæsken gir det gode forhold for utveksling. Trykket i kapillærene er lavt, og kapillærene har ikke klaffer.",
+  "source": "V M07-02 00:22:53; lysark s. 57"
+ },
+ {
+  "q": "Hvilken kapillærtype finnes i lever, benmarg og milt, og slipper gjennom proteiner og til dels celler?",
+  "options": [
+   "Kontinuerlige kapillærer",
+   "Fenestrerte kapillærer",
+   "Sinusoider",
+   "Lymfekapillærer"
+  ],
+  "answer": 2,
+  "explanation": "Sinusoider har store åpninger (30–40 µm) uten basalmembran. Fenestrerte kapillærer (fordøyelsesorganer, nyrer) slipper bare gjennom små molekyler og litt protein, og kontinuerlige kapillærer er tette.",
+  "source": "lysark s. 58"
+ },
+ {
+  "q": "Hvorfor blir filtrasjonen ut av kapillærene mindre mot venesiden?",
+  "options": [
+   "Fordi røde blodlegemer lekker ut og tetter porene",
+   "Fordi proteiner som albumin holdes igjen i blodet mens væske filtreres ut, slik at proteinkonsentrasjonen stiger",
+   "Fordi trykket øker mot venesiden",
+   "Fordi venylene har klaffer"
+  ],
+  "answer": 1,
+  "explanation": "Kapillærene (unntatt sinusoidene) er tette for albumin, så proteinkonsentrasjonen øker langs kapillæren og filtrasjonen avtar. Røde blodlegemer slipper ikke ut, og trykket faller mot venesiden.",
+  "source": "V M07-02 00:23:24–00:24:07; lysark s. 59"
+ },
+ {
+  "q": "Hvorfor undersøkes regionale lymfeknuter ved kreftutredning?",
+  "options": [
+   "Fordi lymfeknutene produserer kreftceller",
+   "Fordi lymfeknutene pumper lymfe tilbake til hjertet",
+   "Fordi kreftceller først sprer seg via blodet til lymfeknuter i hjernen",
+   "Fordi kreftceller ofte sprer seg via lymfeårene, slik at første metastase ofte er i regionale lymfeknuter"
+  ],
+  "answer": 3,
+  "explanation": "Lymfeårene er en vanlig spredningsvei, og lymfeknutene, som filtrerer lymfen, er ofte stedet for første metastase. Lymfesystemet har ingen pumpe.",
+  "source": "Canvas: Lymfesystemet; lysark s. 61"
+ },
+ {
+  "q": "En pasient har blodtrykk 170/105 mmHg. Hva er anbefalt behandling etter ESC/ESH 2018?",
+  "options": [
+   "Medikamenter med en gang, i tillegg til livsstilsråd, med mål om kontroll innen 3 måneder",
+   "Bare livsstilsråd i 3–6 måneder først",
+   "Ingen behandling, siden dette er høyt normalt",
+   "Medikamenter bare hvis pasienten har koronarsykdom"
+  ],
+  "answer": 0,
+  "explanation": "170/105 mmHg er grad 2, og da gis medikamenter straks til alle. Å prøve livsstilstiltak i 3–6 måneder først gjelder grad 1 ved lav risiko, og høyt normalt er 130–139/85–89.",
+  "source": "V M07-02 00:14:30–00:15:19; lysark s. 50"
+ },
+ {
+  "q": "Ved blodtrykksmåling med mansjett slippes trykket gradvis ned. Hva avleses når lyden forsvinner?",
+  "options": [
+   "Systolisk trykk",
+   "Diastolisk trykk i venstre ventrikkel",
+   "Diastolisk arterietrykk",
+   "Middeltrykket i venene"
+  ],
+  "answer": 2,
+  "explanation": "Når mansjettrykket er under diastolisk trykk, er arterien åpen hele tiden, og lyden forsvinner. Systolisk trykk avleses når lyden starter. Metoden måler arterietrykk, ikke ventrikkeltrykk.",
+  "source": "V M07-02 00:10:40–00:12:05"
+ },
+ {
+  "q": "Hvordan klassifiseres et blodtrykk på 145/92 mmHg etter ESC/ESH 2018?",
+  "options": [
+   "Høyt normalt",
+   "Grad 1 hypertensjon",
+   "Grad 2 hypertensjon",
+   "Isolert systolisk hypertensjon"
+  ],
+  "answer": 1,
+  "explanation": "Systolisk 140–159 og/eller diastolisk 90–99 gir grad 1. Det er ikke isolert systolisk hypertensjon, fordi det diastoliske trykket er ≥ 90, og grad 2 krever ≥ 160/100.",
+  "source": "lysark (ESC/ESH 2018, s. 46)"
+ },
+ {
+  "q": "Hvilken påstand om årsakene til hypertensjon er riktig?",
+  "options": [
+   "Ca. 95 % skyldes nyresykdom",
+   "Ca. 50 % er essensiell og 50 % sekundær",
+   "Sekundær hypertensjon har aldri kjent årsak",
+   "Ca. 95 % er essensiell uten kjent enkeltårsak, mens sekundær hypertensjon særlig skyldes nyresykdom eller hormonell sykdom"
+  ],
+  "answer": 3,
+  "explanation": "Essensiell hypertensjon utgjør ca. 95 %. Sekundær hypertensjon (ca. 5 %) har en kjent årsak i andre organer, særlig nyrene eller det endokrine systemet. Mekanismen er at arteriolene trekker seg sammen og øker motstanden.",
+  "source": "V M07-02 00:12:22; Canvas: Vanlige sykdommer"
+ }
+]

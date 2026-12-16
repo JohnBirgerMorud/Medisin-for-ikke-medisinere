@@ -1,0 +1,842 @@
+[
+ {
+  "q": "En forsker analyserer journaldata fra 10 000 pasienter for å kartlegge oppfølgingen etter hjerteinfarkt. Forskeren møter aldri pasientene. Regnes dette som klinisk forskning?",
+  "options": [
+   "Nei, klinisk forskning krever at forskeren møter deltakerne fysisk",
+   "Nei, journaldata regnes som administrative data og ikke som forskningsmateriale",
+   "Ja, klinisk forskning omfatter også forskning på helseopplysninger som journal- og registerdata",
+   "Bare dersom studien også tester et legemiddel"
+  ],
+  "answer": 2,
+  "explanation": "Klinisk forskning er forskning på mennesker, humant biologisk materiale eller helseopplysninger. Fysisk kontakt eller et legemiddel er ikke et krav.",
+  "source": "V M03-01 00:00:10"
+ },
+ {
+  "q": "Hva er forholdet mellom klinisk forskning og kliniske studier?",
+  "options": [
+   "Klinisk forskning er det overordnede begrepet, og kliniske studier er en del av det",
+   "Kliniske studier er det overordnede begrepet, og klinisk forskning er én type klinisk studie",
+   "Begrepene er synonymer og brukes om hverandre",
+   "Klinisk forskning gjelder bare helsedata, mens kliniske studier bare gjelder pasienter"
+  ],
+  "answer": 0,
+  "explanation": "Klinisk forskning omfatter all forskning som involverer pasienter, helsepersonell eller helsedata. Kliniske studier, som utprøvende behandling, er en del av dette. Begrepene er altså ikke likeverdige eller omvendt ordnet.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hva vektlegger helseforskningslovens definisjon av «medisinsk og helsefaglig forskning»?",
+  "options": [
+   "Forskning finansiert av offentlige midler for å forbedre helsetjenesten",
+   "All systematisk innsamling av helsedata i sykehus",
+   "Forskning på legemidler og medisinsk utstyr som skal markedsføres",
+   "Forskning som utføres med vitenskapelig metodikk og har som formål å skaffe ny kunnskap om helse og sykdom"
+  ],
+  "answer": 3,
+  "explanation": "Definisjonen bygger på vitenskapelig metodikk og formålet ny kunnskap om helse og sykdom. Den sier ingenting om finansiering eller markedsføring, og rutinemessig datainnsamling er ikke forskning i seg selv.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvem gjennomførte det som regnes som historiens første kliniske behandlingsstudie, og hva ble undersøkt?",
+  "options": [
+   "Louis Pasteur i 1885, rabiesvaksine",
+   "James Lind i 1747, sitrusfrukter mot skjørbuk",
+   "Edward Jenner i 1796, kukopper som beskyttelse mot kopper",
+   "Ignaz Semmelweis i 1847, håndvask mot barselfeber"
+  ],
+  "answer": 1,
+  "explanation": "Skipslegen James Lind testet i 1747 om sitrusfrukter kunne behandle skjørbuk. De andre er kjente medisinhistoriske personer, men regnes ikke som opphavet til den første kliniske behandlingsstudien.",
+  "source": "lysark, V M03-01 00:00:09"
+ },
+ {
+  "q": "Hva er formålet med klinisk forskning ifølge forelesningen?",
+  "options": [
+   "Å dokumentere helsepersonells arbeidstid og ressursbruk",
+   "Å teste, evaluere eller forbedre metoder, legemidler, utstyr og tjenester",
+   "Å kartlegge biologiske mekanismer i cellekulturer og forsøksdyr",
+   "Å lage økonomiske prioriteringer for helseforetakene"
+  ],
+  "answer": 1,
+  "explanation": "Klinisk forskning gjøres for å teste, evaluere eller forbedre metoder, legemidler, utstyr og tjenester. Forskning på celler og dyr er preklinisk eller basal forskning, ikke klinisk.",
+  "source": "V M03-01 00:00:34"
+ },
+ {
+  "q": "Forskere intervjuer pasienter med lipødem om hvordan de opplever å leve med sykdommen, og om hvordan de blir møtt av helsepersonell. Hvilken studietype er dette?",
+  "options": [
+   "Observasjonsstudie",
+   "Intervensjonsstudie",
+   "Randomisert kontrollert studie",
+   "Kvalitativ studie"
+  ],
+  "answer": 3,
+  "explanation": "Kvalitative studier utforsker erfaringer og behov gjennom samtaler og intervjuer. Det gjøres ingen målinger av sammenhenger eller risikofaktorer, slik som i en observasjonsstudie, og ingen tiltak testes.",
+  "source": "V M03-01 00:04:09"
+ },
+ {
+  "q": "Forskere henter søvn- og pulsdata fra deltakernes egne smartklokker for å se om lite søvn henger sammen med høy hvilepuls. Deltakerne får ingen råd eller behandling. Hvilken studietype er dette?",
+  "options": [
+   "Observasjonsstudie",
+   "Intervensjonsstudie, fordi det brukes teknologi",
+   "Klinisk utprøving av medisinsk utstyr",
+   "Kvalitativ studie"
+  ],
+  "answer": 0,
+  "explanation": "Forskerne observerer og samler data, som søvn og puls, uten å gi aktiv behandling. At teknologi brukes til datainnsamlingen, gjør det ikke til en intervensjonsstudie eller en utstyrsutprøving.",
+  "source": "V M03-01 00:02:00"
+ },
+ {
+  "q": "Hva undersøker en intervensjonsstudie typisk?",
+  "options": [
+   "Bare pasientenes opplevelse av tiltaket",
+   "Bare om tiltaket er billigere enn eksisterende behandling",
+   "Både effekten og sikkerheten til tiltaket",
+   "Bare hvor vanlige risikofaktorer er i befolkningen"
+  ],
+  "answer": 2,
+  "explanation": "Intervensjonsstudier tester et tiltak for å undersøke både effekt og sikkerhet. Opplevelser er tema for kvalitative studier, og risikofaktorer er typisk tema for observasjonsstudier.",
+  "source": "V M03-01 00:04:35"
+ },
+ {
+  "q": "Hvorfor fordeles deltakerne tilfeldig («loddtrekning») i en randomisert kontrollert studie?",
+  "options": [
+   "For å sikre at alle deltakerne får den nye behandlingen etter hvert",
+   "For å gjøre studien raskere å gjennomføre",
+   "For å sikre at de sykeste får behandlingen først",
+   "For at gruppene skal være like i utgangspunktet, slik at forskjeller i resultat kan tilskrives intervensjonen"
+  ],
+  "answer": 3,
+  "explanation": "Tilfeldig fordeling gir sammenlignbare grupper. Derfor kan en forskjell i resultatet tilskrives intervensjonen. Å la forskeren velge, for eksempel de sykeste, ville tvert imot skapt skjeve grupper.",
+  "source": "V M03-01 00:04:49"
+ },
+ {
+  "q": "Hva får kontrollgruppen typisk i en RCT?",
+  "options": [
+   "Den samme intervensjonen, men i høyere dose",
+   "Kontrollgruppen består av pasienter som takket nei til å delta",
+   "Deltakerne lever stort sett som normalt, eller får for eksempel placebo",
+   "Kontrollgruppen velges ut av forskeren blant de friskeste deltakerne"
+  ],
+  "answer": 2,
+  "explanation": "Kontrollgruppen lever stort sett som normalt eller får placebo, og den trekkes tilfeldig. Personer som har takket nei, er ikke randomisert, og de ville gitt skjeve grupper.",
+  "source": "V M03-01 00:04:49; V M03-02 00:03:16"
+ },
+ {
+  "q": "En kommune innfører gratis skolemat, mens nabokommunen ikke gjør det. Forskere sammenligner barnas helse i de to kommunene. Hvordan klassifiseres studien?",
+  "options": [
+   "Som en annen klinisk intervensjonsstudie, fordi et konkret tiltak blir innført",
+   "I utgangspunktet som en observasjonsstudie, fordi det ikke er forskeren som innfører tiltaket",
+   "Som en RCT, fordi kommunene er fordelt tilfeldig",
+   "Som en kvalitativ studie, fordi den studerer en samfunnsendring"
+  ],
+  "answer": 1,
+  "explanation": "Forskeren griper ikke inn. Det er en ytre hendelse som deler befolkningen i to grupper. Studien ligner derfor en intervensjonsstudie, men er i utgangspunktet observasjonell, og det er ingen loddtrekning.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hva er placebo?",
+  "options": [
+   "En «narrebehandling» uten virkestoff, for eksempel en sukkerpille",
+   "Den beste eksisterende behandlingen, som kontrollgruppen alltid får",
+   "En lavere dose av virkestoffet som testes",
+   "En betegnelse på bivirkninger som skyldes deltakernes forventninger"
+  ],
+  "answer": 0,
+  "explanation": "Placebo er en behandling uten virkestoff. Den brukes for å skille den virkelige effekten fra placebo- og forventningseffekter. Placebo er verken en lav dose eller en betegnelse på bivirkninger.",
+  "source": "V M03-02 00:03:16"
+ },
+ {
+  "q": "Hva øker ifølge modulen sjansen for at nye retningslinjer faktisk blir tatt i bruk?",
+  "options": [
+   "Klare, konkrete råd som kan bygges inn i digitale verktøy, kombinert med opplæring, øvelse og løpende tilbakemelding",
+   "At retningslinjene publiseres i internasjonale tidsskrifter",
+   "At journalsystemet låser behandlingsvalgene, slik at klinisk skjønn ikke trengs",
+   "At retningslinjene innføres raskt, uten å involvere de ansatte"
+  ],
+  "answer": 0,
+  "explanation": "God implementering krever konkrete råd i digitale verktøy, opplæring, tilbakemelding, prioritering fra ledelsen og involverte ansatte. Klinisk skjønn skal ivaretas, ikke fjernes.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hva regulerer helseforskningsloven blant annet?",
+  "options": [
+   "Prising og refusjon av nye legemidler",
+   "CE-merking av medisinsk utstyr",
+   "Personvern, taushetsplikt og rapportering av bivirkninger",
+   "Fordelingen av forskningsmidler mellom universitetene"
+  ],
+  "answer": 2,
+  "explanation": "Loven skal sikre etisk, trygg og forsvarlig forskning, blant annet gjennom personvern, taushetsplikt og bivirkningsrapportering. CE-merking hører under MDR, ikke under helseforskningsloven.",
+  "source": "V M03-01 00:06:40"
+ },
+ {
+  "q": "Hvilket krav kom blant annet som en følge av tidligere medisinske skandaler?",
+  "options": [
+   "At alle studier skal være randomiserte",
+   "At medisiner skal testes på dyr før de testes på mennesker",
+   "At alle studier skal finansieres offentlig",
+   "At minst 5 % av pasientene skal delta i studier"
+  ],
+  "answer": 1,
+  "explanation": "Skandalene førte til krav om frivillig samtykke, bedre bivirkningsrapportering og dyrestudier før testing på mennesker. Målet om 5 % kommer fra handlingsplanen fra 2021 og har ingen sammenheng med skandalene.",
+  "source": "V M03-01 00:08:10–00:08:26"
+ },
+ {
+  "q": "Hvilke eksempler brukes i modulen for å forklare hvorfor regelverket for forskning på mennesker er så strengt?",
+  "options": [
+   "Wakefield, Tsjernobyl og Vioxx",
+   "Thalidomid, Generation 100 og THORA",
+   "Vipeholmstudiene, Wakefield og hormonbehandling i overgangsalderen",
+   "Mengeles eksperimenter, Vipeholmstudiene, Thalidomid og Vioxx"
+  ],
+  "answer": 3,
+  "explanation": "Lysarket nevner Mengele, Vipeholm, Thalidomid og Vioxx. Wakefield brukes som eksempel på dårlig forskningskvalitet, hormonbehandling som eksempel på hvorfor vi trenger forskning, og Generation 100 og THORA er vanlige studier.",
+  "source": "lysark, V M03-01 00:07:48"
+ },
+ {
+  "q": "Hormonbehandling for friske kvinner i overgangsalderen ble lenge anbefalt for å beskytte mot hjertesykdom. Hva viste store kliniske studier?",
+  "options": [
+   "At behandlingen beskyttet mot hjertesykdom, men ikke mot brystkreft",
+   "At behandlingen var uten effekt, men ufarlig",
+   "At effekten bare gjaldt kvinner over 70 år",
+   "At behandlingen økte risikoen for hjerteinfarkt og brystkreft"
+  ],
+  "answer": 3,
+  "explanation": "Behandlingen var ikke bare uvirksom, den økte risikoen for både hjerteinfarkt og brystkreft. Eksempelet viser at logiske og populære behandlinger må testes.",
+  "source": "Canvas: Hva er klinisk forskning og hvorfor trenger vi det?"
+ },
+ {
+  "q": "Hvilken begrunnelse for klinisk forskning handler særlig om hvordan helseressursene brukes?",
+  "options": [
+   "Å gi pasienter uten alternativer tilgang til utprøvende behandling",
+   "Å vite hva som ikke virker, slik at vi ikke bruker helsekroner på det",
+   "Å oppfylle myndighetenes krav til universitetene",
+   "Å styrke innovasjon og helsenæring"
+  ],
+  "answer": 1,
+  "explanation": "Forskning viser også hva som ikke virker, og som vi ikke bør bruke helsekroner på. De andre alternativene er også begrunnelser for forskning, men de handler om tilgang, krav fra myndighetene og næringsutvikling.",
+  "source": "V M03-01 00:09:00"
+ },
+ {
+  "q": "Hvorfor kan kliniske studier spare sykehusene for store summer?",
+  "options": [
+   "Fordi deltakerne betaler en egenandel for å delta",
+   "Fordi studiene erstatter behovet for helsepersonell",
+   "Fordi legemiddelfirmaer ofte sponser medisinene som brukes i studiene",
+   "Fordi studier er fritatt for merverdiavgift"
+  ],
+  "answer": 2,
+  "explanation": "Besparelsen skyldes at legemiddelfirmaer ofte sponser medisinene i studiene. Oppstarten koster litt, men det lønner seg ofte på sikt.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hva er forskjellen mellom industriinitierte og forskerinitierte studier?",
+  "options": [
+   "Industriinitierte studier finansieres av legemiddelfirmaer, mens forskerinitierte drives av sykehusenes egne forskere",
+   "Industriinitierte studier gjelder bare medisinsk utstyr, mens forskerinitierte bare gjelder legemidler",
+   "Forskerinitierte studier er alltid fase IV-studier",
+   "Industriinitierte studier følger bare helseforskningsloven"
+  ],
+  "answer": 0,
+  "explanation": "Skillet går på hvem som tar initiativet og finansierer studien, ikke på type produkt eller fase. Legemiddelstudier følger i tillegg CTR og GCP, uansett hvem som har initiert dem.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvor mye har de nordiske leukemistudiene spart de nordiske landene for?",
+  "options": [
+   "65,5 millioner kroner",
+   "655 millioner kroner",
+   "6,55 milliarder kroner",
+   "655 000 kroner"
+  ],
+  "answer": 1,
+  "explanation": "Leukemistudiene, både industri- og forskerinitierte, har spart de nordiske landene for 655 millioner kroner.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvilket kritikknivå brukte Riksrevisjonen i 2021 i undersøkelsen av kliniske behandlingsstudier i helseforetakene?",
+  "options": [
+   "«Kritikkverdig»",
+   "«Sterkt kritikkverdig»",
+   "«Tilfredsstillende»",
+   "«Ikke kritikkverdig, men med forbedringspotensial»"
+  ],
+  "answer": 0,
+  "explanation": "Riksrevisjonen konkluderte med «kritikkverdig». Det strengere nivået «sterkt kritikkverdig» ble ikke brukt.",
+  "source": "V M03-01 00:12:30"
+ },
+ {
+  "q": "Hva var ett av Riksrevisjonens funn i 2021?",
+  "options": [
+   "Antall studier hadde nådd et naturlig tak",
+   "Pasientene hadde for god tilgang til studier sammenlignet med kapasiteten",
+   "Forskningen var for tett integrert i pasientbehandlingen",
+   "Styrene i helseforetakene hadde for lite oppmerksomhet på forskning"
+  ],
+  "answer": 3,
+  "explanation": "Riksrevisjonen fant for dårlig tilgang for pasientene, for svak integrasjon i pasientbehandlingen og for lite oppmerksomhet fra styrene. Den mente også at både antall studier og antall pasienter kunne økes. De andre alternativene sier det motsatte.",
+  "source": "V M03-01 00:11:35"
+ },
+ {
+  "q": "Hvem sammenstiller forskningen, vurderer kvaliteten og lager nasjonale faglige retningslinjer i Norge?",
+  "options": [
+   "Direktoratet for medisinske produkter alene",
+   "Riksrevisjonen",
+   "Helsedirektoratet, ofte i samarbeid med Folkehelseinstituttet og fagmiljøer",
+   "Hvert enkelt sykehus for seg"
+  ],
+  "answer": 2,
+  "explanation": "Helsedirektoratet lager de nasjonale faglige retningslinjene. Kvalitetsvurderingen illustreres med GRADE. Sykehusene gjør retningslinjene om til lokale prosedyrer, men lager dem ikke, og DMP behandler søknader om studier.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvor stor var Norges FoU-andel av BNP i 2022, og hva er EUs mål?",
+  "options": [
+   "3 %, i tråd med EUs mål",
+   "2,24 %, mens EUs mål er 2 %",
+   "1,56 %, mens EUs mål er 3 %",
+   "1,56 %, mens EUs mål er 5 %"
+  ],
+  "answer": 2,
+  "explanation": "Andelen falt fra 2,03–2,24 % i 2013–2016 til 1,56 % i 2022, mens EUs mål er 3 % av BNP. Tallet 5 % er målet for pasientdeltakelse i handlingsplanen.",
+  "source": "lysark, V M03-01 00:12:51"
+ },
+ {
+  "q": "Hvordan kommer Norge ut i FoU-utgifter per innbygger sammenlignet med de andre nordiske landene?",
+  "options": [
+   "Best i Norden",
+   "Nest best i Norden",
+   "Omtrent på nivå med Sverige",
+   "Dårligst i Norden"
+  ],
+  "answer": 3,
+  "explanation": "Ifølge lysarket, med tall for 2021, kommer Norge dårligst ut av de nordiske landene i FoU-utgifter per innbygger.",
+  "source": "lysark, V M03-01 00:13:00"
+ },
+ {
+  "q": "Hva var de to hovedmålene i den nasjonale handlingsplanen for kliniske studier fra 2021?",
+  "options": [
+   "At 5 % av pasientene i spesialisthelsetjenesten skulle delta i studier, og at antall studier skulle dobles innen 2025",
+   "At 10 % av pasientene skulle delta i studier, og at antall studier skulle tredobles",
+   "At 5 % av alle innbyggere skulle delta i studier, og at FoU-midlene skulle dobles",
+   "At 3 % av BNP skulle gå til FoU, og at antall forskere skulle dobles"
+  ],
+  "answer": 0,
+  "explanation": "Målene var 5 % av pasientene i spesialisthelsetjenesten og en dobling av antall kliniske studier i perioden 2021–2025. Tallet 3 % av BNP er EUs FoU-mål.",
+  "source": "V M03-01 00:13:40"
+ },
+ {
+  "q": "Hvor stor andel av pasientene deltok i kliniske studier i 2023, og ble målet i handlingsplanen nådd?",
+  "options": [
+   "2,5 %, og målet om 5 % ble nådd i 2025",
+   "3,57 %, og målet om 5 % ble ikke nådd innen utgangen av 2025",
+   "5,0 %, og målet ble nådd før tiden",
+   "3,19 %, og målet ble nådd i 2025"
+  ],
+  "answer": 1,
+  "explanation": "Andelen var 2,5 % i 2021, 3,19 % i 2022 og 3,57 % i 2023. Målene ble ikke nådd innen utgangen av 2025.",
+  "source": "lysark, V M03-01 00:14:09–00:14:46"
+ },
+ {
+  "q": "Publiseringspress nevnes som en trussel mot forskningskvalitet. Hvorfor?",
+  "options": [
+   "Fordi kvantitet kan gå foran kvalitet",
+   "Fordi publiserte studier ikke kan replikeres",
+   "Fordi negative funn blir publisert for ofte",
+   "Fordi forhåndsregistrering blir umulig"
+  ],
+  "answer": 0,
+  "explanation": "Publiseringspress kan gjøre at antall publikasjoner prioriteres foran kvaliteten. Modulen ønsker tvert imot at flere negative funn blir publisert.",
+  "source": "V M03-03 00:19:33"
+ },
+ {
+  "q": "Hvilken påstand om antall søkte legemiddelstudier i Norge (tall fra DMP) er riktig?",
+  "options": [
+   "2023 var et rekordår med 158 søkte studier",
+   "I 2023 var det flere ikke-kommersielle enn kommersielle studier",
+   "Nedgangen i 2023 skyldtes at helseforskningsloven ble opphevet",
+   "2023 var et «kriseår» med 98 søkte studier, muligens på grunn av overgangen til et nytt godkjenningssystem"
+  ],
+  "answer": 3,
+  "explanation": "Antallet falt fra 158 i 2022 til 98 i 2023, med 59 kommersielle og 39 ikke-kommersielle studier. Én mulig forklaring er det nye godkjenningssystemet. Tallet 158 gjelder 2022.",
+  "source": "lysark, V M03-02 00:03:45–00:04:04"
+ },
+ {
+  "q": "Hvilken prioritering har myndighetene for klinisk forskning fremover?",
+  "options": [
+   "Færre, men større studier, samlet ved universitetssykehusene",
+   "Mindre samarbeid med industrien for å sikre uavhengighet",
+   "Flere kliniske studier i de kommunale helse- og omsorgstjenestene",
+   "At studier skal holdes adskilt fra ordinær pasientbehandling"
+  ],
+  "answer": 2,
+  "explanation": "Myndighetene vil ha flere studier i kommunene, studier som en del av pasientbehandlingen og mer samarbeid med industrien. De andre alternativene sier det motsatte.",
+  "source": "V M03-01 00:15:00–00:15:30"
+ },
+ {
+  "q": "Lungekreftmiljøet ved St. Olavs trekker frem «dobbeltdekning» som en suksessfaktor. Hva betyr det?",
+  "options": [
+   "At hver pasient får to behandlinger samtidig",
+   "At det alltid er noen til stede som kjenner studien, også ved fravær",
+   "At studien finansieres både av industrien og av sykehuset",
+   "At alle målinger utføres to ganger"
+  ],
+  "answer": 1,
+  "explanation": "Dobbeltdekning betyr at noen som kjenner studien, alltid er til stede, for eksempel ved fravær, bivirkninger eller innleggelser. Begrepet handler ikke om finansiering eller dobbeltmålinger.",
+  "source": "V M03-05 00:05:08–00:05:21"
+ },
+ {
+  "q": "Hvorfor blir pasientgruppene i kreftstudier stadig mindre?",
+  "options": [
+   "Fordi færre får kreft enn før",
+   "Fordi biomarkører deler pasientene inn i stadig flere undergrupper",
+   "Fordi pasientene oftere takker nei til å delta",
+   "Fordi helseforskningsloven begrenser antall deltakere"
+  ],
+  "answer": 1,
+  "explanation": "Biomarkørdefinerte undergrupper gir færre aktuelle pasienter per studie, og de blir vanskeligere å fange opp. Det er ikke fordi kreft er blitt sjeldnere, eller fordi loven setter et tak.",
+  "source": "V M03-05 00:03:40–00:03:53"
+ },
+ {
+  "q": "Hvorfor er økte ressurser på kreftavdelingen alene ikke nok til å delta i flere studier?",
+  "options": [
+   "Fordi kreftstudier bare kan gjennomføres i utlandet",
+   "Fordi studiesykepleiere ikke får jobbe på kreftavdelingen",
+   "Fordi resten av sykehuset også må klare studiens krav, for eksempel til CT-evaluering",
+   "Fordi fase III-studier krever egne sykehus"
+  ],
+  "answer": 2,
+  "explanation": "Kapasiteten i resten av sykehuset, blant annet bildediagnostikk, er en flaskehals. Klarer man ikke studiens krav, kan man ikke delta.",
+  "source": "V M03-05 00:03:07–00:03:26"
+ },
+ {
+  "q": "Hva er hovedbudskapet i videoen om hvordan Norge kan styrkes som studienasjon?",
+  "options": [
+   "Målet om dobling kan ikke løses av én avdeling alene, men krever tiltak og ressurser fra høyere hold",
+   "Målet nås best ved at hver avdeling selv rekrutterer flere pasienter",
+   "Det er nok å øke antallet industrifinansierte studier",
+   "Målet er allerede nådd ved St. Olavs"
+  ],
+  "answer": 0,
+  "explanation": "Grønberg understreker at dobling krever overordnede tiltak og ressurser, også fra sykehusledelsen. Én avdeling kan ikke løse dette alene, og målet ble ikke nådd.",
+  "source": "V M03-05 00:02:51–00:03:02"
+ },
+ {
+  "q": "Hvilket er et norsk eksempel på at forskning er gjort om til lokal klinisk praksis?",
+  "options": [
+   "Riksrevisjonens rapport om kliniske studier",
+   "Forhåndsregistrering av studier på clinicaltrials.gov",
+   "CE-merking av pacemakere",
+   "Standardiserte pasientforløp for slag, sepsis og kreft, koblet til varsler i journalsystemet"
+  ],
+  "answer": 3,
+  "explanation": "Standardiserte pasientforløp med støtte i journalsystemet er et eksempel på implementering i praksis. De andre alternativene handler om tilsyn, etterprøvbarhet og godkjenning av utstyr.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvorfor deles kliniske behandlingsstudier inn i tre kategorier: legemidler, medisinsk utstyr og andre intervensjoner?",
+  "options": [
+   "Fordi de har ulike finansieringskilder",
+   "Fordi de varer ulikt lenge",
+   "Fordi de undersøker ulike sykdomsgrupper",
+   "Fordi de må følge ulike regelverk"
+  ],
+  "answer": 3,
+  "explanation": "Inndelingen skyldes at kategoriene følger ulike regelverk: CTR og GCP, MDR og ISO 14155, eller bare helseforskningsloven. Finansiering og varighet kan variere innenfor hver kategori.",
+  "source": "V M03-02 00:00:30"
+ },
+ {
+  "q": "Hvilket regelverk gjelder spesielt for legemiddelutprøvinger?",
+  "options": [
+   "Clinical Trials Regulation og Good Clinical Practice (GCP)",
+   "MDR og ISO 14155",
+   "Bare helseforskningsloven",
+   "CE-merking og ISO 14155"
+  ],
+  "answer": 0,
+  "explanation": "Legemiddelstudier følger Clinical Trials Regulation og GCP. MDR og ISO 14155 gjelder medisinsk utstyr, og bare helseforskningsloven gjelder andre intervensjonsstudier.",
+  "source": "V M03-02 00:03:00"
+ },
+ {
+  "q": "Hvilket regelverk gjelder for klinisk utprøving av medisinsk utstyr?",
+  "options": [
+   "Clinical Trials Regulation og GCP",
+   "MDR og ISO 14155",
+   "Bare helseforskningsloven",
+   "GRADE og KTA-modellen"
+  ],
+  "answer": 1,
+  "explanation": "Utstyrsstudier reguleres av MDR og ISO 14155. GRADE er et system for å vurdere kvaliteten på evidens, og KTA er en implementeringsmodell. Ingen av dem er regelverk.",
+  "source": "V M03-02 00:07:00; lysark"
+ },
+ {
+  "q": "En RCT tester om et middelhavskosthold reduserer depressive symptomer. Hvilken kategori hører studien til, og hvilket regelverk gjelder?",
+  "options": [
+   "Legemiddelutprøving, som følger Clinical Trials Regulation",
+   "Klinisk utprøving av medisinsk utstyr, som følger MDR",
+   "Annen klinisk intervensjonsstudie, som bare følger helseforskningsloven",
+   "Observasjonsstudie, som ikke omfattes av helseforskningsloven"
+  ],
+  "answer": 2,
+  "explanation": "Kostholds-, trenings- og psykologiske intervensjoner har ikke eget regelverk og følger bare helseforskningsloven. Studien er ikke observasjonell, fordi forskeren innfører et tiltak, og all klinisk forskning følger helseforskningsloven.",
+  "source": "V M03-02 00:09:44–00:10:00"
+ },
+ {
+  "q": "Et firma tester en KI-programvare som skal hjelpe radiologer med å oppdage lungesvulster på CT-bilder. Hvilken type behandlingsstudie er dette?",
+  "options": [
+   "Legemiddelutprøving, fordi programvaren påvirker behandlingsvalget",
+   "Observasjonsstudie, fordi programvaren bare analyserer bilder",
+   "Klinisk utprøving av medisinsk utstyr, som også omfatter KI-løsninger og programvare",
+   "Annen klinisk intervensjonsstudie, fordi programvare ikke er fysisk utstyr"
+  ],
+  "answer": 2,
+  "explanation": "Medisinsk utstyr omfatter også KI-løsninger, programvare og apper, og følger MDR og ISO 14155. At utstyret ikke er fysisk, gjør det ikke til en «annen intervensjon».",
+  "source": "V M03-02 00:06:43"
+ },
+ {
+  "q": "Hva kjennetegner fase I i legemiddelutprøving?",
+  "options": [
+   "Effekten testes på flere tusen deltakere",
+   "Sikkerhet testes i svært små grupper, ned mot 5–10 deltakere",
+   "Langtidseffekter studeres etter at legemiddelet er markedsført",
+   "Effekt og sikkerhet testes i store, kontrollerte studier"
+  ],
+  "answer": 1,
+  "explanation": "Fase I handler om sikkerhet i svært små grupper. Store, kontrollerte effektstudier hører til fase III, og langtidseffekter studeres i fase IV.",
+  "source": "V M03-02 00:01:30"
+ },
+ {
+  "q": "Et legemiddel har vært på markedet i fire år. Ved bred bruk oppdages en sjelden bivirkning som ikke ble sett i studiene før godkjenning. I hvilken fase oppdages typisk slike bivirkninger?",
+  "options": [
+   "Fase I",
+   "Fase II",
+   "Fase III",
+   "Fase IV"
+  ],
+  "answer": 3,
+  "explanation": "Fase IV gjennomføres ofte etter at legemiddelet er tatt i bruk, og ser etter langtidseffekter og sjeldne bivirkninger. Sjeldne bivirkninger blir ofte ikke synlige i de mindre studiene før godkjenning.",
+  "source": "V M03-02 00:02:34"
+ },
+ {
+  "q": "I hvilken fase testes effekt og sikkerhet i store, kontrollerte studier som ofte avgjør om et legemiddel kan lanseres?",
+  "options": [
+   "Fase III",
+   "Fase II",
+   "Fase IV",
+   "Fase I"
+  ],
+  "answer": 0,
+  "explanation": "Lykkes fase III, kan legemiddelet ofte lanseres. Fase II har færre deltakere, og fase IV kommer etter lansering.",
+  "source": "V M03-02 00:02:00"
+ },
+ {
+  "q": "Hva kommer før fase I i utviklingen av et legemiddel?",
+  "options": [
+   "Preklinisk forskning, blant annet dyrestudier",
+   "Fase IV-studier ved bred klinisk bruk",
+   "CE-merking",
+   "Kvalitative intervjustudier av pasienter"
+  ],
+  "answer": 0,
+  "explanation": "Preklinisk forskning, blant annet dyrestudier, kommer før legemiddelet testes på mennesker. CE-merking gjelder medisinsk utstyr, ikke legemidler.",
+  "source": "lysark, V M03-02 00:04:48"
+ },
+ {
+  "q": "Omtrent hvor stor andel av legemidlene som testes i fase I, får til slutt markedsføringstillatelse?",
+  "options": [
+   "Ca. 50 %",
+   "Ca. 25 %",
+   "Ca. 10 %",
+   "Ca. 1 %"
+  ],
+  "answer": 2,
+  "explanation": "Bare rundt 10 % når markedet totalt. Tallet ca. 25 % gjelder hematologi, ikke gjennomsnittet.",
+  "source": "V M03-02 00:05:17"
+ },
+ {
+  "q": "Hvordan varierer sjansen for å nå markedet fra fase I mellom kreft (onkologi) og blodsykdommer (hematologi)?",
+  "options": [
+   "Onkologi ca. 26 % og hematologi ca. 5 %",
+   "Begge ligger på ca. 10 %",
+   "Onkologi ca. 50 % og hematologi ca. 10 %",
+   "Onkologi ca. 5 % og hematologi ca. 26 %"
+  ],
+  "answer": 3,
+  "explanation": "Kreftlegemidler har lav suksessrate (5,1 %), mens hematologi har nesten ¼ (26,1 %). Det første alternativet bytter om tallene.",
+  "source": "lysark, V M03-02 00:06:00–00:06:13"
+ },
+ {
+  "q": "Hva betyr det at medisinsk utstyr er CE-merket?",
+  "options": [
+   "At utstyret er produsert i EU",
+   "At utstyret er godkjent for klinisk bruk",
+   "At utstyret er bevist å være bedre enn eksisterende alternativer",
+   "At utstyret er testet i en randomisert kontrollert studie"
+  ],
+  "answer": 1,
+  "explanation": "CE-merking betyr at utstyret er godkjent for klinisk bruk, og det er ofte målet med en klinisk utprøving. Merket sier ikke hvor utstyret er produsert, og det krever ikke at utstyret er bedre enn alternativene.",
+  "source": "V M03-02 00:07:39"
+ },
+ {
+  "q": "Hva er sentralt når medisinsk utstyr skal risikoklassifiseres?",
+  "options": [
+   "Prisen på utstyret",
+   "Hvor invasivt utstyret er, altså hvor mye det går inn i kroppen",
+   "Hvor stor produsenten er",
+   "Hvor mange enheter som forventes solgt"
+  ],
+  "answer": 1,
+  "explanation": "Invasivitet er sentralt for risikoklassen. Pris, markedsstørrelse og produsent har ingen betydning for risikoen.",
+  "source": "V M03-02 00:07:50"
+ },
+ {
+  "q": "Hvilket produkt hører typisk til risikoklasse III?",
+  "options": [
+   "Stetoskop",
+   "Bandasje",
+   "Gjenbrukbart kirurgisk instrument (klasse Ir)",
+   "Hjerteklaff"
+  ],
+  "answer": 3,
+  "explanation": "Klasse III gjelder utstyr som er inne i kroppen hele tiden og opprettholder liv, som pacemakere og hjerteklaffer. Stetoskop og bandasje er klasse I, og Ir er en undergruppe av klasse I.",
+  "source": "V M03-02 00:08:17–00:08:35"
+ },
+ {
+  "q": "Hva betyr undergruppene Is, Im og Ir i klasse I for medisinsk utstyr?",
+  "options": [
+   "Is = implantat, Im = medisinsk, Ir = radiologisk",
+   "Is = stor, Im = middels og Ir = redusert risiko",
+   "Is = steril tilstand, Im = målefunksjon og Ir = gjenbrukbart kirurgisk utstyr. Et meldt organ må vurdere disse delene",
+   "De er undergrupper av klasse III"
+  ],
+  "answer": 2,
+  "explanation": "Is, Im og Ir er klasse I-utstyr med lav risiko. Et meldt organ må likevel vurdere de delene som gjelder sterilisering, målefunksjon og gjenbruk.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "For hvilke risikoklasser kreves samsvarsvurdering av et meldt organ?",
+  "options": [
+   "Klasse IIa, IIb og III, og for Is, Im og Ir de delene som gjelder sterilisering, måling og gjenbruk",
+   "Bare klasse III",
+   "Alle klasse I-produkter uten unntak",
+   "Ingen. Produsenten vurderer alltid selv"
+  ],
+  "answer": 0,
+  "explanation": "Klasse IIa, IIb og III krever samsvarsvurdering av et meldt organ. I klasse I gjelder kravet bare de spesielle undergruppene Is, Im og Ir, ikke for eksempel en vanlig bandasje.",
+  "source": "Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "Hvilken påstand om Generation 100-studien er riktig?",
+  "options": [
+   "Høyintensiv intervalltrening halverte totaldødeligheten",
+   "Studien var en observasjonsstudie av 1567 eldre",
+   "Studien var en legemiddelutprøving",
+   "Studien var en femårig RCT med 1567 eldre i Trondheim, og den fant ingen statistisk signifikant forskjell i totaldødelighet"
+  ],
+  "answer": 3,
+  "explanation": "Generation 100 er et eksempel på en annen klinisk intervensjonsstudie. Den var randomisert, ikke observasjonell, og fant ingen signifikant forskjell i dødelighet.",
+  "source": "lysark, V M03-02 00:09:36"
+ },
+ {
+  "q": "Hva menes med at de kliniske legemiddelstudiene bare er «toppen av isfjellet»?",
+  "options": [
+   "At de kliniske studiene bare er en liten, synlig del av omfattende basalforskning og uttesting som ligger bak",
+   "At bare 10 % av legemidlene når markedet",
+   "At bivirkninger først blir oppdaget i fase IV",
+   "At de fleste studier aldri blir publisert"
+  ],
+  "answer": 0,
+  "explanation": "Uttrykket brukes om translasjonsforskning. Under de kliniske studiene ligger store mengder kunnskap fra laboratoriet. Suksessraten på 10 % er riktig, men er ikke det uttrykket viser til.",
+  "source": "V M03-02 00:10:30"
+ },
+ {
+  "q": "Hvordan virker pembrolizumab, kreftlegemiddelet som brukes som eksempel på translasjonsforskning?",
+  "options": [
+   "Antistoffet stimulerer PD-1, slik at T-cellene blir mindre aktive",
+   "Antistoffet dreper kreftcellene direkte ved å binde seg til PD-1 på kreftcellene",
+   "Antistoffet blokkerer PD-1 på T-cellene. Da oppheves hemmingen, og T-cellene kan angripe kreften",
+   "Antistoffet erstatter kroppens T-celler"
+  ],
+  "answer": 2,
+  "explanation": "PD-1 er en reseptor på T-celler som hemmer dem. Når antistoffet blokkerer PD-1, blir T-cellene aktive igjen. Legemiddelet dreper ikke kreftcellene direkte.",
+  "source": "V M03-02 00:11:30–00:11:50"
+ },
+ {
+  "q": "Pembrolizumab testes nå i nye kreftformer og i kombinasjon med andre behandlinger. Hva kalles det å ta et eksisterende legemiddel i bruk mot nye sykdommer?",
+  "options": [
+   "Datagjenbruk",
+   "Drug repurposing",
+   "Fase I-reformulering",
+   "Preklinisk validering"
+  ],
+  "answer": 1,
+  "explanation": "Drug repurposing betyr å bruke et eksisterende legemiddel mot nye sykdommer eller indikasjoner. Det siste trinnet i pembro-eksempelet heter «videre forskning / drug repurposing».",
+  "source": "V M03-02 00:13:39"
+ },
+ {
+  "q": "Hva er «fun fact» fra lysarket om utprøvingspreparater som støttes av genetiske studier i mennesker?",
+  "options": [
+   "De har halvparten så stor sjanse for å komme gjennom fase I–III",
+   "De har like stor sjanse som andre preparater",
+   "De har 2,5 ganger så stor sjanse for å komme gjennom fase I–III og ende opp i klinikken",
+   "De har 10 ganger så stor sjanse"
+  ],
+  "answer": 2,
+  "explanation": "Genetisk støtte fra mennesker gir 2,5 ganger så stor sjanse for å komme gjennom fase I–III. Funnet viser verdien av å koble basalforskning og klinikk.",
+  "source": "lysark, V M03-02 00:10:24"
+ },
+ {
+  "q": "En studie gjentar en tidligere, liten studie med usikre funn og bekrefter resultatet i en større populasjon. Hva kan man si om originaliteten?",
+  "options": [
+   "Studien mangler originalitet, fordi den ikke gir helt ny kunnskap",
+   "Studien kan ha originalitet, fordi originalitet også omfatter å bekrefte eller avkrefte tidligere usikre funn",
+   "Studien kan bare vurderes på soliditet, ikke på originalitet",
+   "Per definisjon har studien nytte, men ikke originalitet"
+  ],
+  "answer": 1,
+  "explanation": "Originalitet betyr å skape ny kunnskap eller å bekrefte eller avkrefte tidligere usikre funn. Det er derfor feil at bare helt nye funn regnes som originale.",
+  "source": "V M03-03 00:00:42"
+ },
+ {
+  "q": "Hva innebærer forhåndsregistrering, som styrker etterprøvbarheten?",
+  "options": [
+   "At studien registreres i et offentlig register, for eksempel clinicaltrials.gov, før oppstart",
+   "At resultatene registreres i en database etter publisering",
+   "At deltakerne meldes inn i folkeregisteret",
+   "At det søkes om CE-merking før studien starter"
+  ],
+  "answer": 0,
+  "explanation": "Studien skal registreres offentlig før oppstart. Da kan andre i ettertid kontrollere at plan og rapportering stemmer. Registrering etter publisering gir ikke den samme kontrollen.",
+  "source": "V M03-03 00:03:09"
+ },
+ {
+  "q": "Hvorfor er det viktig å publisere negative funn, altså at en intervensjon ikke hadde effekt?",
+  "options": [
+   "For at intervensjonen skal kunne CE-merkes",
+   "Fordi tidsskriftene krever det for alle studier",
+   "For å øke forskerens antall publikasjoner",
+   "For at kunnskapsgrunnlaget skal bli fullstendig, og for at andre ikke skal gjenta den samme studien unødvendig"
+  ],
+  "answer": 3,
+  "explanation": "Negative funn er en del av etterprøvbarheten. Uten dem blir kunnskapsgrunnlaget skjevt, og andre kan bruke ressurser på å gjenta den samme studien.",
+  "source": "V M03-03 00:03:30"
+ },
+ {
+  "q": "Hva innebærer informert samtykke i klinisk forskning?",
+  "options": [
+   "At deltakerne vet hva de sier ja til, og selv velger om de vil delta",
+   "At pårørende samtykker på vegne av alle deltakerne",
+   "At forskeren informerer deltakerne etter at studien er avsluttet",
+   "At samtykke bare er nødvendig i legemiddelstudier"
+  ],
+  "answer": 0,
+  "explanation": "Informert samtykke betyr forhåndsinformasjon og et frivillig valg. Det gjelder i all klinisk forskning, ikke bare i legemiddelstudier.",
+  "source": "V M03-03 00:05:07"
+ },
+ {
+  "q": "Etter en blodtrykksstudie oppdager forskerne at apparatet som ble brukt i intervensjonsgruppen, var ustabilt og viste for lave verdier. Hvilket kvalitetsaspekt er først og fremst truet?",
+  "options": [
+   "Ekstern validitet",
+   "Generaliserbarhet",
+   "Nytte",
+   "Intern validitet"
+  ],
+  "answer": 3,
+  "explanation": "Intern validitet handler om hvorvidt resultatet gjenspeiler det som faktisk skjedde, og skyldes intervensjonen. Her kan blodtrykksfallet skyldes instrumentet. Ekstern validitet og generaliserbarhet gjelder overføring til andre situasjoner og personer.",
+  "source": "V M03-03 00:07:02–00:07:13"
+ },
+ {
+  "q": "Hvorfor er ekstern validitet ofte et større problem enn intern validitet i kliniske studier?",
+  "options": [
+   "Fordi randomiseringen ofte mislykkes",
+   "Fordi studieforholdene ofte er ideelle, med tett oppfølging og spesialtrent personale, slik at effekten kan bli mindre i vanlig praksis",
+   "Fordi måleinstrumentene i studier er dårligere enn i klinikken",
+   "Fordi studiedeltakerne er sykere enn gjennomsnittspasienten"
+  ],
+  "answer": 1,
+  "explanation": "Ideelle forhold med mer tid, ressurser og motivasjon er vanskelige å gjenskape i rutinehelsetjenesten. Deltakerne er dessuten ofte friskere, ikke sykere, enn andre pasienter.",
+  "source": "V M03-03 00:09:15–00:09:38"
+ },
+ {
+  "q": "To radiologer vurderer de samme 50 røntgenbildene og kommer ofte til ulike konklusjoner. Hvilken svakhet viser dette?",
+  "options": [
+   "Lav instrumentvariabilitet (test–retest)",
+   "Lav intern validitet",
+   "Høy observatørvariabilitet, altså lav between-observer-reliabilitet",
+   "Lav generaliserbarhet"
+  ],
+  "answer": 2,
+  "explanation": "Observatørvariabilitet handler om hvorvidt person A og person B får samme resultat. Her er bildene de samme, så forskjellen skyldes hvem som vurderer, ikke instrumentet.",
+  "source": "V M03-03 00:11:51; lysark"
+ },
+ {
+  "q": "En vekt måler den samme pasienten tre ganger i løpet av to minutter og viser 72, 75 og 69 kg. Hvilken egenskap ved målingene er svak?",
+  "options": [
+   "Observatørvariabiliteten",
+   "Instrumentets reliabilitet (test–retest)",
+   "Den eksterne validiteten",
+   "Generaliserbarheten"
+  ],
+  "answer": 1,
+  "explanation": "Det samme instrumentet gir ulike svar ved gjentatte målinger. Det tyder på dårlig presisjon og stabilitet, altså test–retest. Det er ingen ulike observatører involvert.",
+  "source": "V M03-03 00:11:38"
+ },
+ {
+  "q": "Subjektive vurderinger truer reliabiliteten. Hva anbefales derfor når man velger endepunkter?",
+  "options": [
+   "Endepunkter som pasienten selv vurderer fritt",
+   "Så mange endepunkter som mulig",
+   "Endepunkter som kan vurderes og kvantifiseres så entydig som mulig",
+   "Endepunkter som bare forskningslederen måler"
+  ],
+  "answer": 2,
+  "explanation": "Entydige og kvantifiserbare endepunkter reduserer variasjon mellom målinger og mellom observatører. At bare én person måler, fjerner ikke subjektiviteten.",
+  "source": "V M03-03 00:12:58"
+ },
+ {
+  "q": "Et nytt blodtrykksapparat gir nesten identiske verdier ved gjentatte målinger, men alle verdiene ligger rundt 15 mmHg over den sanne verdien. Hvordan beskrives dette?",
+  "options": [
+   "Lav reliabilitet og høy validitet",
+   "Lav reliabilitet og lav validitet",
+   "Høy reliabilitet og høy validitet",
+   "Høy reliabilitet og lav validitet"
+  ],
+  "answer": 3,
+  "explanation": "Dette tilsvarer piler som sitter tett samlet utenfor sentrum på blinkskiven. Målingene er konsistente, altså reliable, men systematisk feil, altså ikke valide. Høy reliabilitet garanterer ikke validitet.",
+  "source": "lysark, V M03-03 00:17:24–00:17:44"
+ },
+ {
+  "q": "Hva er forskjellen mellom ekstern validitet og generaliserbarhet?",
+  "options": [
+   "Ekstern validitet spør om funnene gjelder utenfor studien, mens generaliserbarhet spør hvor langt de kan strekkes",
+   "Begrepene betyr nøyaktig det samme",
+   "Generaliserbarhet handler om hvor stabilt måleinstrumentet er",
+   "Ekstern validitet handler om hvorvidt resultatet skyldes intervensjonen"
+  ],
+  "answer": 0,
+  "explanation": "Begrepene ligner, men er ikke helt like. Generaliserbarhet er en utdyping som spør hvor langt funnene kan strekkes, til andre personer, settinger og tidspunkter. Spørsmålet om resultatet skyldes intervensjonen, gjelder intern validitet.",
+  "source": "V M03-03 00:13:41; Canvas: H5P: Evidensbasert medisin"
+ },
+ {
+  "q": "En app-basert intervensjon testes, og underveis faller de eldste og de med lav digital kompetanse fra. Hva er først og fremst svekket?",
+  "options": [
+   "Reliabiliteten, fordi appen måler ustabilt",
+   "Originaliteten",
+   "Generaliserbarheten, fordi resultatene ikke uten videre kan overføres til eldre eller til grupper med lav digital kompetanse",
+   "Ingenting, så lenge gruppen som er igjen er stor nok"
+  ],
+  "answer": 2,
+  "explanation": "Frafallsskjevhet og digital ekskludering truer generaliserbarheten, akkurat som at deltakerne ofte er friskere og mer motiverte enn de som takker nei. En stor gruppe som er igjen, løser ikke problemet med at utvalget er skjevt.",
+  "source": "V M03-03 00:15:43–00:16:38"
+ },
+ {
+  "q": "Hvilken påstand om Wakefield-skandalen er riktig?",
+  "options": [
+   "Studien ble publisert i 2010 og trukket tilbake i 1998",
+   "Studien hevdet at meslingevaksinen ga diabetes, og den ble trukket tilbake etter to år",
+   "Studien hadde lav reliabilitet, men dataene var korrekte",
+   "Studien fra 1998 bygde på falske data og ble trukket tilbake i 2010. Den bidro til lavere vaksinasjonsdekning og meslingeutbrudd"
+  ],
+  "answer": 3,
+  "explanation": "Wakefield hevdet at MMR-vaksinen ga autisme, basert på falske data. Studien ble trukket tilbake tolv år senere, i 2010. Saken viser at forskningskvalitet også handler om tillit, etikk og samfunnsansvar.",
+  "source": "V M03-03 00:21:48–00:22:18"
+ }
+]

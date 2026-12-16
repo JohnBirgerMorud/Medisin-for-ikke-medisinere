@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvilken historisk forklaringsmodell for sykdom har gitt opphav til ordene «hekseskudd» og «elveblest»?",
+  "options": [
+   "Overnaturlige makter som guder, demoner og svart magi",
+   "Humoralpatologi med ubalanse i kroppsvæskene",
+   "Miasmalæren om sykdomsfremkallende gasser fra jorda",
+   "Troen på at stjernene påvirker helsen"
+  ],
+  "answer": 0,
+  "explanation": "Hekser ble antatt å gi sykdom med svart magi, og elveblest kommer av at alver har «blåst på huden». Humoralpatologien har gitt oss ordet melankoli, og stjernemodellen trolig ordet influensa.",
+  "source": "V M02-01 00:02:30–00:03:09"
+ },
+ {
+  "q": "Hva betyr ordet «malaria», og hvorfor fikk sykdommen dette navnet?",
+  "options": [
+   "«Myrfeber», fordi sykdommen bare forekom hos bønder i myrområder",
+   "«Dårlig luft», fordi feberen ble knyttet til gasser fra myrer",
+   "«Insektstikk», fordi man tidlig forsto at mygg overførte sykdommen",
+   "«Ond skjebne», fordi sykdommen ble sett som straff fra gudene"
+  ],
+  "answer": 1,
+  "explanation": "Mal aria betyr dårlig luft, i tråd med miasmalæren. At sykdommen skyldes en parasitt overført av mygg, ble først kjent senere. Myggen trives i myrområder, og det forklarer den gamle koblingen.",
+  "source": "V M02-01 00:06:53–00:07:29"
+ },
+ {
+  "q": "Galenos knyttet hver av de fire kroppsvæskene til et organ. Hvilken kobling er riktig?",
+  "options": [
+   "Blod – leveren",
+   "Slim – hjertet",
+   "Svart galle – milten",
+   "Galle – hjernen"
+  ],
+  "answer": 2,
+  "explanation": "Galenos koblet slim til hjernen, blod til hjertet, galle til leveren og svart galle til milten. De andre alternativene blander sammen disse parene.",
+  "source": "V M02-01 00:08:37"
+ },
+ {
+  "q": "Hva betyr «dyskrasi» i den galenske kraselæren?",
+  "options": [
+   "Ugunstig stilling mellom stjernene ved fødselen",
+   "En organforandring som kan ses ved obduksjon",
+   "Feil i cellene, sett i mikroskop",
+   "Dårlig blanding av kroppsvæskene, som ga sykdom"
+  ],
+  "answer": 3,
+  "explanation": "Krasis betyr blanding. Eukrasi er god blanding og gir helse, mens dyskrasi er dårlig blanding og gir sykdom. Organforandringer og cellefeil hører til de senere modellene til Morgagni og Virchow.",
+  "source": "V M02-01 00:10:30"
+ },
+ {
+  "q": "Årelating var standardbehandling i Vesten fram til 1800-tallet, og mange pasienter ble friske. Hva er den viktigste lærdommen fra dette?",
+  "options": [
+   "Mange sykdommer går over av seg selv, så bedring etter en behandling beviser ikke at behandlingen virket",
+   "Årelating fjernet bakterier fra blodet og var derfor effektiv mot infeksjoner",
+   "De fleste pasientene hadde faktisk for mye blod, slik diagnosen tilsa",
+   "Årelating reduserte prevalensen av sykdom i befolkningen"
+  ],
+  "answer": 0,
+  "explanation": "Pasientene ble friske fordi sykdommen gikk sin naturlige gang. Det er et klassisk eksempel på at bedring kan skyldes naturlig forløp og ikke behandlingen. Bakterieteorien kom først senere.",
+  "source": "V M02-01 00:11:16"
+ },
+ {
+  "q": "Ordet «melankoli» er en språklig rest fra humoralpatologien. Hva betyr det?",
+  "options": [
+   "Svart sinn",
+   "Svart galle",
+   "Tungt blod",
+   "Kaldt slim"
+  ],
+  "answer": 1,
+  "explanation": "Melas betyr svart og chole betyr galle. Dyp depresjon ble forklart med overskudd av svart galle. De andre alternativene høres plausible ut, men er ikke ordets opprinnelse.",
+  "source": "V M02-01 00:11:53"
+ },
+ {
+  "q": "Hva var det nye ved Morgagnis organpatologi på 1700-tallet?",
+  "options": [
+   "Sykdom ble forklart som feil i cellene, sett i mikroskop",
+   "Sykdom ble forklart som ubalanse mellom de fire kroppsvæskene",
+   "Sykdommen kunne ses med øyet ved obduksjon, og organforandringen var det primære som forårsaket symptomene",
+   "Sykdom ble forklart som invasjon av mikroorganismer"
+  ],
+  "answer": 2,
+  "explanation": "Morgagni satte obduksjon i system. Magesår kunne for eksempel forklare smerte og blødning. Cellefeil var Virchows modell og mikrober Kochs, mens kroppsvæskene hørte til Galenos.",
+  "source": "V M02-01 00:12:23–00:14:33"
+ },
+ {
+  "q": "Hva definerer en sykdom ifølge Virchows cellulærpatologi?",
+  "options": [
+   "Symptomene pasienten forteller om",
+   "Forandringer i organene som kan ses med det blotte øyet",
+   "Hvilken mikroorganisme som kan dyrkes fra pasienten",
+   "Det mikroskopiske bildet: likt bilde betyr samme sykdom, og bildet bestemmer også prognosen"
+  ],
+  "answer": 3,
+  "explanation": "Virchow mente at sykdom skyldes feil i cellene, og at mikroskopibildet definerer sykdommen og prognosen. Synlige organforandringer var Morgagnis modell og mikrober Kochs.",
+  "source": "V M02-01 00:17:03–00:18:44"
+ },
+ {
+  "q": "Hvilke sykdommer knyttes til Robert Kochs oppdagelser i forelesningen?",
+  "options": [
+   "Kolera og tuberkulose",
+   "Malaria og pest",
+   "Influensa og herpes",
+   "Lungebetennelse og kopper"
+  ],
+  "answer": 0,
+  "explanation": "Koch viste at en bestemt bakterie gir kolera, og han fant tuberkelbasillen ved tuberkulose. Malaria skyldes en parasitt, og herpes er et virus som brukes som eksempel på hvorfor man trenger elektronmikroskop.",
+  "source": "V M02-01 00:20:59–00:21:48"
+ },
+ {
+  "q": "Hvilken viktig konsekvens fikk mikroorganismemodellen for diagnosene?",
+  "options": [
+   "Diagnosene ble slått sammen, fordi alle infeksjoner kunne behandles likt",
+   "Diagnosene ble splittet opp, fordi for eksempel lungebetennelse kan skyldes ulike mikrober som krever ulik behandling",
+   "Diagnosene ble heretter stilt bare ut fra symptomer",
+   "Obduksjon og mikroskopi ble overflødige i diagnostikken"
+  ],
+  "answer": 1,
+  "explanation": "Når årsaken kunne være virus eller ulike bakterier, trengte hver årsak sin egen diagnose og behandling. Én felles behandling for alle infeksjoner er derfor feil.",
+  "source": "V M02-01 00:25:05"
+ },
+ {
+  "q": "Hva trengs for å kunne se virus, for eksempel herpesvirus?",
+  "options": [
+   "Et vanlig lysmikroskop av typen Leeuwenhoek brukte",
+   "Dyrking på blodagar, der virusene danner kolonier",
+   "Elektronmikroskop",
+   "Obduksjon av infiserte organer"
+  ],
+  "answer": 2,
+  "explanation": "Virus er så små at de krever elektronmikroskop. Dyrking på blodagar brukes for bakterier, og lysmikroskop er ikke kraftig nok.",
+  "source": "V M02-01 00:23:19"
+ },
+ {
+  "q": "Hvilken påstand om DNA-strukturen som Watson og Crick beskrev er riktig?",
+  "options": [
+   "DNA er en enkelttråd med baseparing A–C og G–T",
+   "DNA er en dobbeltspiral med baseparing A–G og C–T",
+   "DNA har en ryggrad av aminosyrer, og basene danner tverrbindinger",
+   "DNA er en dobbeltspiral med ryggrad av sukker og fosfat og fast baseparing A–T og C–G"
+  ],
+  "answer": 3,
+  "explanation": "DNA er en dobbeltspiral med ryggrad av sukker og fosfat og fast paring A–T og C–G. Aminosyrer bygger proteiner, ikke DNA-ryggraden.",
+  "source": "V M02-01 00:28:05–00:28:44"
+ },
+ {
+  "q": "Hvor skjer transkripsjonen, og hva er produktet?",
+  "options": [
+   "I cellekjernen, der DNA-koden overføres til mRNA",
+   "I ribosomet, der mRNA oversettes til protein",
+   "I cytoplasma, der DNA kopieres til nytt DNA",
+   "I cellekjernen, der aminosyrer kobles sammen til protein"
+  ],
+  "answer": 0,
+  "explanation": "Transkripsjonen skjer i kjernen og gir mRNA. Oversettingen til protein i ribosomet i cytoplasma kalles translasjon, og DNA-kopiering er replikasjon.",
+  "source": "V M02-01 00:31:02–00:32:48"
+ },
+ {
+  "q": "En DNA-sekvens lyder AAA. Hvilken mRNA-sekvens dannes ved transkripsjon (jf. lysarkeksemplet)?",
+  "options": [
+   "AAA",
+   "UUU",
+   "TTT",
+   "GGG"
+  ],
+  "answer": 1,
+  "explanation": "mRNA er komplementært til DNA, og i RNA erstattes T med U. AAA gir derfor UUU, som koder for fenylalanin (Phe). TTT ville vært komplementært DNA, ikke RNA.",
+  "source": "lysark (V M02-01 00:31:53)"
+ },
+ {
+  "q": "Hva bestemmer hvilken aminosyre som kobles på proteinkjeden under translasjonen?",
+  "options": [
+   "Én og én base i DNA-tråden",
+   "To og to baser i mRNA",
+   "Tre og tre baser i mRNA",
+   "Hele genet sett under ett"
+  ],
+  "answer": 2,
+  "explanation": "Under translasjonen i ribosomet leses mRNA tre baser om gangen, og hver triplett bestemmer én aminosyre. Det er mRNA som leses i ribosomet, ikke DNA direkte.",
+  "source": "V M02-01 00:32:48"
+ },
+ {
+  "q": "Hvorfor mener foreleseren at modellen «feil DNA → feil protein → sykdom» er for enkel?",
+  "options": [
+   "Fordi gener ikke har noen betydning for sykdom",
+   "Fordi alle sykdommer egentlig skyldes smitte",
+   "Fordi genuttrykket er likt i alle celletyper, slik at genene ikke kan forklare forskjeller",
+   "Fordi de fleste sykdommer henger sammen med varianter i mange gener, og genuttrykket påvirkes av miljø og reguleres ulikt i ulike celletyper"
+  ],
+  "answer": 3,
+  "explanation": "Gener betyr noe, men samspillet er komplekst: mange gener, regulert genuttrykk, miljøpåvirkning og vekselvirkning mellom organsystemer. Genuttrykket varierer nettopp mellom celletyper.",
+  "source": "V M02-01 00:34:53–00:36:44"
+ },
+ {
+  "q": "Foreleseren påpeker at en ren genetisk sykdomsmodell på et vis bringer oss tilbake til en eldre forestilling. Hvilken?",
+  "options": [
+   "Ideen om en forutbestemt skjebne",
+   "Ideen om ubalanse i kroppsvæskene",
+   "Ideen om sykdomsfremkallende gasser fra jorda",
+   "Ideen om at sykdom sitter i bestemte organer"
+  ],
+  "answer": 0,
+  "explanation": "Når DNA alene skal avgjøre om vi blir syke, har DNA i praksis erstattet skjebnen. Derfor advarer foreleseren mot slik determinisme.",
+  "source": "V M02-01 00:33:44"
+ },
+ {
+  "q": "Under covid-pandemien ble mange smittede ikke syke, et fåtall ble svært syke og noen få døde. Hvilket poeng illustrerer dette i forelesningen?",
+  "options": [
+   "Viruset er ikke årsak til sykdommen",
+   "Smitte alene avgjør ikke utfallet, fordi andre faktorer hos individet spiller inn",
+   "Covid-19 er en endemisk sykdom",
+   "Testene som ble brukt hadde for lav sensitivitet"
+  ],
+  "answer": 1,
+  "explanation": "Eksemplet viser kompleksitet: samme smittestoff gir svært ulikt utfall. Det betyr ikke at viruset er uten betydning, og covid brukes som eksempel på en epidemisk, ikke endemisk, sykdom.",
+  "source": "V M02-01 00:36:14"
+ },
+ {
+  "q": "Hva kjennetegnet Paracelsus?",
+  "options": [
+   "Han grunnla humoralpatologien med de fire kroppsvæskene",
+   "Han fant tuberkelbasillen",
+   "Han forbedret krigskirurgi og sårbehandling, men trodde også at stjernene påvirket helsen",
+   "Han systematiserte obduksjonen i Padova"
+  ],
+  "answer": 2,
+  "explanation": "Paracelsus kombinerte praktiske forbedringer i sårbehandling med astrologisk mystikk. Humoralpatologien var Galenos', tuberkelbasillen Kochs og obduksjonen Morgagnis.",
+  "source": "V M02-01 00:04:25"
+ },
+ {
+  "q": "Hvem var Antoni van Leeuwenhoek?",
+  "options": [
+   "En anatom i Padova som skrev om sykdommers sete og årsaker",
+   "En lege i Berlin som skrev Die Cellularpathologie",
+   "En munk som studerte arv hos erteplanter",
+   "En tekstilhandler i Delft som utnyttet mikroskopet"
+  ],
+  "answer": 3,
+  "explanation": "Leeuwenhoek utnyttet bedre linser til mikroskopi. Anatomen i Padova var Morgagni, legen i Berlin Virchow og munken Mendel.",
+  "source": "V M02-01 00:15:23"
+ },
+ {
+  "q": "Hva er ifølge forelesningen de to viktigste grunnene til at vi grupperer pasienter i diagnoser?",
+  "options": [
+   "Helsestatistikk (oversikt som grunnlag for ressursstyring og beslutninger) og prognose",
+   "Å fastslå den eksakte årsaken hos hver enkelt pasient",
+   "Å gjøre klinisk undersøkelse av pasienten overflødig",
+   "Juridisk ansvar og forsikringsoppgjør"
+  ],
+  "answer": 0,
+  "explanation": "Diagnoser gir oversikt over forekomst, for eksempel smittetall og intensivplasser under covid, og de sier noe om forventet forløp. En diagnose identifiserer ikke nødvendigvis én eksakt årsak.",
+  "source": "V M02-02 00:01:00–00:02:00"
+ },
+ {
+  "q": "Hva betyr ordet «diagnose» etymologisk?",
+  "options": [
+   "Kunnskap på forhånd om hvordan det vil gå",
+   "Kunnskap om hva som skiller én type pasient fra en annen",
+   "Å se gjennom kroppen",
+   "Navnet på en sykdom"
+  ],
+  "answer": 1,
+  "explanation": "Dia betyr mellom og gnosis kunnskap. «Kunnskap på forhånd» er betydningen av prognose (pro = før).",
+  "source": "V M02-02 00:02:07–00:02:22"
+ },
+ {
+  "q": "Hvilken definisjon av diagnose bruker foreleseren?",
+  "options": [
+   "Den eksakte biologiske årsaken til pasientens plager",
+   "Legens subjektive helhetsinntrykk av pasienten",
+   "Akkumulert erfaring om forløp og prognose",
+   "Et statistisk mål på risiko i befolkningen"
+  ],
+  "answer": 2,
+  "explanation": "Foreleseren definerer diagnose som akkumulert erfaring om forløp og prognose, altså en samlebetegnelse på pasienter med noenlunde samme forløp. En diagnose er verken bare subjektiv eller en presis årsaksangivelse.",
+  "source": "lysark (V M02-02 00:04:53)"
+ },
+ {
+  "q": "Hva menes med diagnostiske kriterier?",
+  "options": [
+   "Referanseområdene for laboratorieprøver",
+   "En liste over anbefalte behandlinger for en sykdom",
+   "Kodene i ICD-systemet",
+   "Ett eller flere karakteristiske trekk i sykdomsbildet som til sammen gir grunnlag for å stille diagnosen"
+  ],
+  "answer": 3,
+  "explanation": "Oppfyller pasienten kriteriene, tilhører hen diagnosegruppen. ICD-koder er et kodeverk for å registrere diagnoser, ikke kriteriene for å stille dem.",
+  "source": "V M02-02 00:05:17"
+ },
+ {
+  "q": "Hvilken påstand om medisinske kodeverk er riktig?",
+  "options": [
+   "SNOMED er et hierarkisk system med tallkoder for blant annet diagnoser og diagnostiske prosedyrer",
+   "ICD brukes lite i Norge og mest i USA",
+   "ICD omfatter bare infeksjonssykdommer",
+   "Dagens kodeverk har færre diagnoser enn pionerene på 1700-tallet"
+  ],
+  "answer": 0,
+  "explanation": "SNOMED beskrives som hierarkisk med tallkoder. ICD er svært utbredt og mye brukt i norske sykehus, og dagens kodeverk har mange tusen diagnoser mot 2000–3000 på 1700-tallet.",
+  "source": "V M02-02 00:05:49–00:06:47"
+ },
+ {
+  "q": "Et EKG som viser hjertets elektriske aktivitet, er eksempel på hvilken type sykdomsmanifestasjon?",
+  "options": [
+   "Klinisk funn",
+   "Fysiologisk funn",
+   "Biokjemisk funn",
+   "Bildeundersøkelse"
+  ],
+  "answer": 1,
+  "explanation": "EKG nevnes eksplisitt som fysiologisk funn. Kliniske funn gjør legen med hendene og enkle redskaper, biokjemiske funn er laboratorieprøver, og bildeundersøkelser er røntgen, ultralyd og MR.",
+  "source": "V M02-02 00:07:20"
+ },
+ {
+  "q": "Malaria brukes i forelesningen som eksempel på en sykdom som er ...",
+  "options": [
+   "epidemisk, fordi den feier over folket i en kort periode",
+   "residiverende, fordi den kommer og går",
+   "endemisk, fordi den er mer konstant til stede i befolkningen over lang tid",
+   "akutt, fordi den starter brått"
+  ],
+  "answer": 2,
+  "explanation": "Endemisk (en = i) betyr at sykdommen er i befolkningen over tid, som malaria. Epidemisk (epi = over) brukes om sykdom som sprer seg i en periode, som covid-19.",
+  "source": "V M02-02 00:08:16–00:10:06"
+ },
+ {
+  "q": "En pasients symptomer når en topp, klinger nesten helt av og kommer så tilbake igjen, flere ganger. Hvilket forløp er dette?",
+  "options": [
+   "Akutt",
+   "Subakutt",
+   "Kronisk",
+   "Residiverende"
+  ],
+  "answer": 3,
+  "explanation": "Residiv betyr gjenganger, altså et svingende forløp med tilbakefall. Akutt er brått og kortvarig, og kronisk er snikende og langvarig uten nødvendigvis å svinge.",
+  "source": "V M02-02 00:11:20"
+ },
+ {
+  "q": "Hva kjennetegner et kronisk sykdomsforløp?",
+  "options": [
+   "Snikende start og lang varighet",
+   "Brå start, rask topp og kort varighet",
+   "Varighet mellom akutt og langvarig",
+   "Gjentatte topper med symptomfrie perioder"
+  ],
+  "answer": 0,
+  "explanation": "Kronisk kommer av kronos (tid): starten er snikende og sykdommen varer lenge. Brå start beskriver akutt forløp, mellomvarighet subakutt og gjentatte topper residiverende forløp.",
+  "source": "V M02-02 00:10:18–00:11:20"
+ },
+ {
+  "q": "Hva betyr det at en svulst er ondartet (malign)?",
+  "options": [
+   "At den er langvarig, men ufarlig",
+   "At den ender med død, i hvert fall uten effektiv behandling",
+   "At den sprer seg som en epidemi i befolkningen",
+   "At den har brå start og kort forløp"
+  ],
+  "answer": 1,
+  "explanation": "Skillet benign/malign er et prognostisk skille: ved benign sykdom forventes pasienten å overleve, ved malign dør pasienten uten effektiv behandling. Det sier ikke noe om spredning i befolkningen eller om forløpstype.",
+  "source": "V M02-02 00:12:57"
+ },
+ {
+  "q": "Hva er forskjellen på et symptom og et klinisk funn?",
+  "options": [
+   "Symptomer er laboratoriesvar, kliniske funn er det pasienten forteller",
+   "Kliniske funn er alltid bildeundersøkelser",
+   "Symptomer er det pasienten forteller, kliniske funn er det legen finner med hendene og enkle redskaper",
+   "Det er ingen forskjell, begrepene brukes om hverandre"
+  ],
+  "answer": 2,
+  "explanation": "Symptomer er pasientens egen beskrivelse, mens kliniske funn gjøres av legen ved undersøkelse. Laboratoriesvar er biokjemiske funn, og bildediagnostikk er en egen kategori.",
+  "source": "V M02-02 00:07:20"
+ },
+ {
+  "q": "Hvilket klassifikasjonskriterium sier foreleseren at vi aller helst vil kunne klassifisere sykdom etter?",
+  "options": [
+   "Manifestasjoner",
+   "Forekomst",
+   "Forløp",
+   "Årsak"
+  ],
+  "answer": 3,
+  "explanation": "Årsak er det mest ettertraktede kriteriet, fordi det leder til risikofaktorer, forebygging og målrettet behandling. De andre kriteriene brukes også, men beskriver hvordan sykdommen ser ut og oppfører seg, ikke hvorfor den oppstår.",
+  "source": "V M02-02 00:13:27"
+ },
+ {
+  "q": "Hva er prevalens?",
+  "options": [
+   "Hvor mange som har en tilstand på et gitt tidspunkt",
+   "Hvor mange nye tilfeller som oppstår over tid",
+   "Sannsynligheten for at en positiv test er riktig",
+   "Andelen syke som dør av sykdommen"
+  ],
+  "answer": 0,
+  "explanation": "Prevalens er et øyeblikksbilde av sykdomsbyrden. Nye tilfeller over tid er insidens, og sannsynligheten for at en positiv test er riktig er PPV.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "En ny behandling gjør at pasienter med en kronisk sykdom lever mye lenger, men antallet nye tilfeller per år er uendret. Hva skjer mest sannsynlig over tid?",
+  "options": [
+   "Insidensen øker, mens prevalensen er uendret",
+   "Prevalensen øker, mens insidensen er uendret",
+   "Både prevalens og insidens synker",
+   "Insidensen synker fordi færre dør"
+  ],
+  "answer": 1,
+  "explanation": "Når færre dør og like mange nye tilfeller kommer til, lever flere med sykdommen, og prevalensen øker. Insidensen er antall nye tilfeller, og det påvirkes ikke av overlevelse.",
+  "source": "quiz (prevalens/insidens); Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Hvilken observasjon er alene tilstrekkelig til å fastslå at insidensen av en sykdom har gått ned?",
+  "options": [
+   "Prevalensen har sunket",
+   "Flere dør av sykdommen enn før",
+   "Færre nye tilfeller oppstår per år enn tidligere",
+   "Færre personer lever med sykdommen nå"
+  ],
+  "answer": 2,
+  "explanation": "Insidens er definert som nye tilfeller over tid. Lavere prevalens eller færre som lever med sykdommen kan skyldes at flere dør, uten at insidensen har endret seg.",
+  "source": "quiz (prevalens/insidens); Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Prevalens og insidens kan sammenlignes med et badekar. Hva tilsvarer insidensen?",
+  "options": [
+   "Vannet som står i karet",
+   "Vannet som renner ut gjennom sluket",
+   "Størrelsen på badekaret",
+   "Vannet som renner inn fra kranen"
+  ],
+  "answer": 3,
+  "explanation": "Insidens er tilstrømningen av nye tilfeller, altså kranen. Vannmengden i karet er prevalensen, og sluket tilsvarer at folk blir friske eller dør.",
+  "source": "Canvas: Epidemiologiske studietyper (prevalens og insidens)"
+ },
+ {
+  "q": "Hvilket mål kan en kohortstudie beregne som en tverrsnittsstudie ikke kan?",
+  "options": [
+   "Insidens",
+   "Prevalens",
+   "Korrelasjon mellom to variabler",
+   "Antall deltakere i utvalget"
+  ],
+  "answer": 0,
+  "explanation": "Kohortstudien følger deltakere fremover i tid og kan derfor telle nye tilfeller, altså insidens og risiko. Tverrsnittsstudien måler alt på ett tidspunkt og gir typisk prevalens.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Hvilken kobling mellom risikofaktor og type risikofaktor er FEIL?",
+  "options": [
+   "Radon i boliger – miljømessig",
+   "FH-mutasjon (familiær hyperkolesterolemi) – livsstilsrelatert",
+   "Lav fysisk aktivitet – livsstilsrelatert",
+   "Asbest på arbeidsplassen – miljømessig"
+  ],
+  "answer": 1,
+  "explanation": "FH-mutasjoner er arvelige og dermed genetiske risikofaktorer. Radon og asbest er miljøfaktorer, og lav fysisk aktivitet er en livsstilsfaktor.",
+  "source": "Canvas: Risikofaktorer for sykdom"
+ },
+ {
+  "q": "BRCA1/2-mutasjoner er et eksempel på hvilken type risikofaktor?",
+  "options": [
+   "En miljømessig risikofaktor for mesoteliom",
+   "En livsstilsfaktor som kan endres av individet",
+   "En genetisk enkeltmutasjon som øker risikoen for brystkreft",
+   "En kombinasjon av mange genvarianter som øker risikoen for diabetes"
+  ],
+  "answer": 2,
+  "explanation": "BRCA1/2 er enkeltmutasjoner som øker risikoen for brystkreft. Mesoteliom knyttes til asbest, og diabetes er eksempel på sykdom der mange genvarianter i kombinasjon spiller inn.",
+  "source": "Canvas: Risikofaktorer for sykdom"
+ },
+ {
+  "q": "Hvilken påstand om livsstilsfaktorer stemmer med emnets fremstilling?",
+  "options": [
+   "De er utelukkende et resultat av individets frie valg",
+   "De har bare betydning for akutte sykdommer",
+   "De kan ikke påvirkes og er derfor uinteressante for forebygging",
+   "De kan i stor grad påvirkes av individet, men formes også av strukturelle forhold som økonomi, sosial støtte og tilgang til trygge uteområder"
+  ],
+  "answer": 3,
+  "explanation": "Emnet understreker at livsstil både er individuell og strukturelt betinget. Derfor er det feil å se den som rent individuelt valg, og den er sentral i forebygging av kroniske sykdommer.",
+  "source": "Canvas: Risikofaktorer for sykdom"
+ },
+ {
+  "q": "Hvordan kan miljøfaktorer, som oppvekstmiljøet i barndommen, påvirke helsen ifølge emnet?",
+  "options": [
+   "Både direkte på kroppen og indirekte ved å forme atferd, muligheter og tilgang til helse",
+   "Bare direkte, gjennom fysisk påvirkning av organene",
+   "Bare ved å endre arvestoffet",
+   "Bare i voksen alder, når eksponeringen er størst"
+  ],
+  "answer": 0,
+  "explanation": "Miljøfaktorer kan virke direkte, men også indirekte ved å forme stress og senere helsevaner. Alternativene med «bare» begrenser virkningen feilaktig.",
+  "source": "Canvas: Risikofaktorer for sykdom"
+ },
+ {
+  "q": "To personer har samme kosthold, men bare den ene får høyt kolesterol. Hvilken forklaring passer best med emnets syn på risikofaktorer?",
+  "options": [
+   "Kosthold er ikke en risikofaktor for noen sykdom",
+   "Genetiske faktorer kan påvirke hvordan individet responderer på miljø og livsstil",
+   "Gener og miljø virker helt uavhengig av hverandre",
+   "Forskjellen må skyldes målefeil"
+  ],
+  "answer": 1,
+  "explanation": "Emnet påpeker at genetikk kan påvirke hvordan vi reagerer på for eksempel kosthold. Gener virker altså ikke uavhengig av miljø, og ulik respons er forventet, ikke målefeil.",
+  "source": "Canvas: Risikofaktorer for sykdom; quiz"
+ },
+ {
+  "q": "Hva skal til for at vi kan snakke om kausalitet og ikke bare korrelasjon?",
+  "options": [
+   "At sammenhengen er statistisk signifikant",
+   "At to fenomener opptrer samtidig",
+   "At én faktor faktisk forårsaker, altså direkte påvirker, den andre",
+   "At sammenhengen er vist i en stor tverrsnittsstudie"
+  ],
+  "answer": 2,
+  "explanation": "Kausalitet betyr at én ting forårsaker en annen. Samtidighet og statistisk signifikans viser bare en sammenheng, og en tverrsnittsstudie kan ikke vise retning.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hva er en confounder (forvekslingsfaktor)?",
+  "options": [
+   "En faktor som bare påvirker utfallet, men ikke henger sammen med eksponeringen",
+   "En målefeil i den diagnostiske testen",
+   "At sykdommen påvirker eksponeringen i stedet for omvendt",
+   "En tredje faktor som henger sammen med både eksponeringen og utfallet"
+  ],
+  "answer": 3,
+  "explanation": "En confounder er knyttet til både eksponering og utfall, som røyking i kaffe–hjerteinfarkt-eksemplet. At sykdommen påvirker eksponeringen kalles omvendt kausalitet.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "En studie viser at folk som tar vitamintilskudd har mindre hjertesykdom. Det viser seg at de samme personene også røyker mindre og trener mer. Hvilket problem er dette først og fremst et eksempel på?",
+  "options": [
+   "Confounding",
+   "Omvendt kausalitet",
+   "Lav spesifisitet",
+   "Dose–respons"
+  ],
+  "answer": 0,
+  "explanation": "Røyking og trening henger sammen både med vitaminbruk og med hjertesykdom, og kan forklare sammenhengen. Det er ikke holdepunkter for at hjertesykdom påvirker vitaminbruken, så omvendt kausalitet er mindre aktuelt.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Studenter som drikker mye energidrikk har oftere søvnproblemer. Hvilken alternativ forklaring trekker emnet fram?",
+  "options": [
+   "Confounding via røyking",
+   "Omvendt kausalitet: dårlig søvn kan føre til økt inntak av energidrikk",
+   "Selektiv publisering av positive funn",
+   "Lav prevalens av søvnproblemer"
+  ],
+  "answer": 1,
+  "explanation": "Pilen kan gå motsatt vei: trøtte studenter drikker mer energidrikk. Det er omvendt kausalitet, ikke en tredje faktor (confounding).",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Hvorfor bruker man randomiserte kontrollerte studier når man vil vite om en behandling virker?",
+  "options": [
+   "Fordi de er billigere enn observasjonsstudier",
+   "For å måle prevalensen av sykdommen",
+   "For å isolere effekten av selve tiltaket fra placeboeffekt, naturlig sykdomsforløp og tilfeldigheter",
+   "Fordi de er spesielt egnet for sjeldne sykdommer"
+  ],
+  "answer": 2,
+  "explanation": "Bedring kan skyldes placebo, naturlig forløp eller tilfeldigheter, og randomisering med kontrollgruppe skiller disse fra effekten av behandlingen. Sjeldne sykdommer studeres helst med case–control-design.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hvilken påstand om Bradford Hill-kriteriene er riktig?",
+  "options": [
+   "Alle kriteriene må være oppfylt før man kan anta kausalitet",
+   "Ett oppfylt kriterium er nok til å bevise kausalitet",
+   "De er en statistisk test som gir en p-verdi for kausalitet",
+   "De er et rammeverk og ikke en fasit, og ingen av kriteriene er tilstrekkelige alene"
+  ],
+  "answer": 3,
+  "explanation": "Kriteriene er en strukturert måte å tenke på, der den samlede vurderingen gir grunnlag for å anta sannsynlig kausalitet. De er verken en sjekkliste som må oppfylles fullt ut eller en statistisk test.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hvilket Bradford Hill-kriterium handler om at årsaken må komme før effekten?",
+  "options": [
+   "Tidsrekkefølge",
+   "Konsistens",
+   "Styrke",
+   "Reversibilitet"
+  ],
+  "answer": 0,
+  "explanation": "Tidsrekkefølge betyr at eksponeringen må komme før utfallet, for eksempel at røyking starter før lungekreften oppstår. Konsistens handler om gjentatte funn, og reversibilitet om at effekten avtar når eksponeringen fjernes.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Studier viser at risikoen for lungekreft synker gradvis etter røykeslutt. Hvilket Bradford Hill-kriterium støtter dette mest direkte?",
+  "options": [
+   "Konsistens",
+   "Reversibilitet",
+   "Biologisk plausibilitet",
+   "Tidsrekkefølge"
+  ],
+  "answer": 1,
+  "explanation": "Reversibilitet spør om effekten reduseres når eksponeringen fjernes. Konsistens ville krevd at funnet var gjentatt i flere studier, og biologisk plausibilitet krever en kjent mekanisme.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hvilket funn ville best støtte en kausal sammenheng mellom alkohol og leversykdom ut fra dose–respons-kriteriet?",
+  "options": [
+   "Risikoen er den samme uansett hvor mye man drikker",
+   "Sammenhengen er vist i én enkelt studie",
+   "Risikoen for leversykdom øker med økende alkoholinntak",
+   "Personer som drikker rapporterer flere symptomer"
+  ],
+  "answer": 2,
+  "explanation": "Dose–respons betyr at mer eksponering gir mer effekt. Lik risiko uansett dose taler mot kausalitet, og én studie sier noe om konsistens, ikke dose–respons.",
+  "source": "Canvas: Årsakssammenhenger; quiz"
+ },
+ {
+  "q": "Hvilket funn taler MOT at en sammenheng er kausal?",
+  "options": [
+   "Sammenhengen er gjentatt i studier fra flere land",
+   "Eksponeringen kommer før sykdommen",
+   "Det finnes en kjent biologisk mekanisme",
+   "Effekten er lik uansett eksponeringsnivå, og funnet er vist i bare én studie"
+  ],
+  "answer": 3,
+  "explanation": "Manglende dose–respons og manglende konsistens svekker en kausal tolkning. De tre andre alternativene er Bradford Hill-kriterier som styrker den.",
+  "source": "Canvas: Årsakssammenhenger; quiz"
+ },
+ {
+  "q": "Personer som trener lever ofte lenger. Hvorfor regner emnet likevel sammenhengen mellom fysisk aktivitet og helse som mer uklar enn røyking–lungekreft?",
+  "options": [
+   "Fordi det er vanskelig å avgjøre om folk er friske fordi de trener, eller trener fordi de er friske",
+   "Fordi det ikke finnes noen biologisk mekanisme for at trening påvirker helsen",
+   "Fordi ingen studier har undersøkt sammenhengen",
+   "Fordi sammenhengen er for sterk til å være troverdig"
+  ],
+  "answer": 0,
+  "explanation": "Hovedproblemet er omvendt kausalitet: god helse kan føre til mer trening. Emnet sier ikke at mekanisme eller studier mangler.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Et legemiddelfirma gjennomfører fem studier av et nytt medikament, men publiserer bare de to som viste statistisk signifikant effekt. Hva er hovedproblemet?",
+  "options": [
+   "Resultatene blir mindre generaliserbare fordi utvalgene var små",
+   "Kunnskapsgrunnlaget blir skjevt fordi negative funn forsvinner, og det bryter med etterprøvbarhet og åpen rapportering",
+   "Deltakerne har ikke gitt informert samtykke",
+   "Randomiseringen i de publiserte studiene blir ugyldig"
+  ],
+  "answer": 1,
+  "explanation": "Selektiv publisering gir en for gunstig samlet effekt, fordi andre ikke kan etterprøve hele bildet. Det handler ikke primært om generaliserbarhet, randomisering eller samtykke.",
+  "source": "quiz; Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hvorfor regnes sammenhengen mellom røyking og lungekreft som kausal?",
+  "options": [
+   "Fordi den er vist i én stor tverrsnittsstudie",
+   "Fordi alle som røyker får lungekreft",
+   "Fordi sammenhengen er sterk, reprodusert i mange studier og har en klar biologisk forklaring",
+   "Fordi det er bevist at det ikke finnes noen confoundere"
+  ],
+  "answer": 2,
+  "explanation": "Sammenhengen oppfyller flere Bradford Hill-kriterier: styrke, konsistens og biologisk plausibilitet, i tillegg til dose–respons og tidsrekkefølge. Kausalitet krever ikke at alle eksponerte blir syke.",
+  "source": "Canvas: Årsakssammenhenger"
+ },
+ {
+  "q": "Hvordan beregnes sensitivitet ut fra en firefeltstabell (SP = sant positive, FN = falskt negative, SN = sant negative, FP = falskt positive)?",
+  "options": [
+   "SN / (SN + FP)",
+   "SP / (SP + FP)",
+   "SN / (SN + FN)",
+   "SP / (SP + FN)"
+  ],
+  "answer": 3,
+  "explanation": "Sensitivitet er andelen syke som tester positivt: SP/(SP+FN). SN/(SN+FP) er spesifisitet, SP/(SP+FP) er PPV og SN/(SN+FN) er NPV.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "En test prøves på 200 syke og 800 friske. Testen er positiv hos 180 av de syke og negativ hos 760 av de friske. Hva er sensitivitet og spesifisitet?",
+  "options": [
+   "Sensitivitet 90 %, spesifisitet 95 %",
+   "Sensitivitet 95 %, spesifisitet 90 %",
+   "Sensitivitet 90 %, spesifisitet 90 %",
+   "Sensitivitet 80 %, spesifisitet 95 %"
+  ],
+  "answer": 0,
+  "explanation": "Sensitivitet = 180/200 = 90 % og spesifisitet = 760/800 = 95 %. Det vanligste feilsvaret er å bytte om de to målene.",
+  "source": "Canvas: Diagnostiske tester (firefeltstabell)"
+ },
+ {
+  "q": "En test prøves på 200 syke og 800 friske. Testen er positiv hos 180 av de syke og hos 40 av de friske. Hva er omtrent den positive prediktive verdien (PPV)?",
+  "options": [
+   "90 %",
+   "Ca. 82 %",
+   "Ca. 95 %",
+   "Ca. 18 %"
+  ],
+  "answer": 1,
+  "explanation": "PPV = SP/(SP+FP) = 180/(180+40) ≈ 82 %. 90 % er sensitiviteten og 95 % spesifisiteten, ikke PPV.",
+  "source": "Canvas: Diagnostiske tester (firefeltstabell)"
+ },
+ {
+  "q": "En test med sensitivitet 80 % og spesifisitet 90 % brukes på 1000 personer der prevalensen er 10 %. Hva er omtrent PPV?",
+  "options": [
+   "80 %",
+   "90 %",
+   "Ca. 47 %",
+   "Ca. 98 %"
+  ],
+  "answer": 2,
+  "explanation": "Det er 100 syke, som gir 80 sant positive, og 900 friske, som gir 90 falskt positive. PPV = 80/170 ≈ 47 %. Ca. 98 % er omtrent NPV (810/830), og 80 % og 90 % er testens egenskaper.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "I hvilken situasjon er en test med høy sensitivitet særlig godt egnet?",
+  "options": [
+   "Når et positivt svar skal bety at pasienten med sikkerhet er syk",
+   "Når man vil unngå falskt positive svar hos friske",
+   "Når man vil måle prevalensen i befolkningen",
+   "Når det er viktig ikke å overse sykdom, fordi testen gir få falskt negative"
+  ],
+  "answer": 3,
+  "explanation": "Høy sensitivitet betyr at testen finner de syke og gir få falskt negative. Å unngå falskt positive og å kunne stole på et positivt svar er derimot styrken ved høy spesifisitet.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "Et positivt testsvar vil føre til en omfattende og risikabel operasjon. Hvilken testegenskap er da viktigst for å unngå at friske opereres?",
+  "options": [
+   "Høy spesifisitet",
+   "Høy sensitivitet",
+   "Høy NPV",
+   "Lav prevalens i gruppen"
+  ],
+  "answer": 0,
+  "explanation": "Høy spesifisitet gir få falskt positive, så friske får sjelden positivt svar. Høy sensitivitet beskytter mot å overse syke, men ikke mot unødvendige operasjoner. Lav prevalens ville gitt flere falske positive.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "Samme test brukes i en gruppe der sykdommen er vanligere enn før. Hva skjer typisk?",
+  "options": [
+   "PPV synker og NPV øker",
+   "PPV øker og NPV synker",
+   "Sensitiviteten øker",
+   "Spesifisiteten synker"
+  ],
+  "answer": 1,
+  "explanation": "Høyere prevalens gir flere sant positive i forhold til falskt positive, så PPV øker, mens flere syke blant de negative gjør at NPV synker. Sensitivitet og spesifisitet er egenskaper ved testen og endres ikke.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "Hvilke mål beskriver egenskaper ved selve testen, uavhengig av hvor vanlig sykdommen er?",
+  "options": [
+   "PPV og NPV",
+   "Prevalens og insidens",
+   "Sensitivitet og spesifisitet",
+   "PPV og sensitivitet"
+  ],
+  "answer": 2,
+  "explanation": "Sensitivitet og spesifisitet beskriver hvordan testen fungerer. PPV og NPV handler om tolkningen hos pasienten og avhenger av prevalensen.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "Hva uttrykker den negative prediktive verdien (NPV)?",
+  "options": [
+   "Andelen syke som testen fanger opp",
+   "Andelen friske som får negativ test",
+   "Sannsynligheten for sykdom når testen er positiv",
+   "Sannsynligheten for at en pasient er frisk når testen er negativ"
+  ],
+  "answer": 3,
+  "explanation": "NPV = SN/(SN+FN), altså hvor trygt et negativt svar er. Andelen friske som får negativ test er spesifisitet, og andelen syke som fanges opp er sensitivitet. Begge er vanlige forvekslinger.",
+  "source": "Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "En test med sensitivitet 90 % og spesifisitet 90 % brukes til screening for en sykdom med prevalens 1 %. Omtrent hvor stor andel av de positive testsvarene er hos personer som faktisk er syke?",
+  "options": [
+   "Under 10 %",
+   "Ca. 50 %",
+   "Ca. 90 %",
+   "Ca. 99 %"
+  ],
+  "answer": 0,
+  "explanation": "Blant 10 000 personer gir testen 90 sant positive og 990 falskt positive, så PPV ≈ 90/1080 ≈ 8 %. Det vanligste feilsvaret er å forveksle PPV med sensitiviteten på 90 %.",
+  "source": "Canvas: Diagnostiske tester (Case 1)"
+ },
+ {
+  "q": "En kollega sier: «Denne testen er god, den har spesifisitet 95 %.» Hvilken innvending er mest treffende?",
+  "options": [
+   "Spesifisitet kan bare tolkes hvis man også kjenner NPV",
+   "Hvor mye et positivt svar betyr for pasienten, avhenger også av prevalensen i gruppen testen brukes på",
+   "Spesifisiteten endrer seg når prevalensen endres",
+   "Spesifisitet 95 % betyr at 95 % av de positive faktisk er syke"
+  ],
+  "answer": 1,
+  "explanation": "En test er aldri god eller dårlig i seg selv. PPV avhenger av prevalensen, mens spesifisiteten er konstant. At 95 % av de positive er syke beskriver PPV, ikke spesifisitet.",
+  "source": "Canvas: Innledning; Canvas: Diagnostiske tester"
+ },
+ {
+  "q": "Du vil undersøke mulige årsaker til en svært sjelden kreftform. Hvilket studiedesign er best egnet?",
+  "options": [
+   "Kohortstudie",
+   "Tverrsnittsstudie",
+   "Case–control-studie",
+   "Randomisert kontrollert studie"
+  ],
+  "answer": 2,
+  "explanation": "Case–control-studier starter med personer som allerede er syke, og egner seg derfor ved sjeldne sykdommer og lang utviklingstid. En kohort måtte vært enorm og fulgt deltakerne i svært lang tid for å få nok tilfeller.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Personer med en sykdom husker sin tidligere eksponering annerledes enn friske kontroller. Hvilket studiedesign er mest sårbart for denne typen skjevhet?",
+  "options": [
+   "Kohortstudie",
+   "Tverrsnittsstudie",
+   "Randomisert kontrollert studie",
+   "Case–control-studie"
+  ],
+  "answer": 3,
+  "explanation": "Case–control-studier ser bakover i tid og er derfor sårbare for bias som unøyaktig hukommelse og skjev seleksjon. I en kohortstudie registreres eksponeringen før sykdommen oppstår.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "En kommune vil vite hvor stor andel av innbyggerne som har astma akkurat nå. Hvilket design er best egnet?",
+  "options": [
+   "Tverrsnittsstudie",
+   "Kohortstudie",
+   "Case–control-studie",
+   "Randomisert kontrollert studie"
+  ],
+  "answer": 0,
+  "explanation": "Tverrsnittsstudien er et øyeblikksbilde og brukes ofte til å måle prevalens. Kohortstudier er dyrere og passer best for insidens og risiko over tid.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ },
+ {
+  "q": "Hvilken påstand om kohort-, case–control- og tverrsnittsstudier er riktig?",
+  "options": [
+   "Kohortstudien er en intervensjonsstudie der forskeren tildeler eksponeringen",
+   "Alle tre er observasjonsstudier, og av dem gir kohortstudien best grunnlag for å vurdere kausalitet",
+   "Tverrsnittsstudien kan fastslå hva som kom først, eksponering eller sykdom",
+   "Case–control-studien følger friske deltakere fremover i tid"
+  ],
+  "answer": 1,
+  "explanation": "I alle tre observerer forskeren uten å gripe inn, og kohortstudien er sterkest for kausalitet fordi den viser tidsrekkefølgen. Tverrsnittsstudien viser ikke retning, og case–control-studien ser bakover fra sykdom.",
+  "source": "Canvas: Epidemiologiske studietyper"
+ }
+]

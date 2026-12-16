@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvilke strukturer omfattes av samlebetegnelsen muskel- og skjelettlidelser (MSK-lidelser)?",
+  "options": [
+   "Bare muskler og sener",
+   "Muskler, sener, ledd, nerver, brusk og bein",
+   "Bare ledd og bein",
+   "Muskler, bein og indre organer som hjerte og lunger"
+  ],
+  "answer": 1,
+  "explanation": "MSK-lidelser rammer hele støtte- og bevegelsesapparatet, også nerver og brusk. Indre organer hører ikke med, og avgrensning til bare muskler eller bare ledd blir for snevert.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Hvilken beskrivelse passer best på årsakskategorien «overbelastning» ved MSK-lidelser?",
+  "options": [
+   "Naturlige degenerative forandringer i sener, brusk og ledd",
+   "Immunforsvaret skaper betennelse i vev og ledd",
+   "Et enkelt fall, en vridning eller et slag",
+   "For mye, for ofte eller for rask progresjon, typisk ved trening eller arbeid"
+  ],
+  "answer": 3,
+  "explanation": "Overbelastning betyr at vevet belastes for mye, for ofte eller med for rask progresjon. De andre alternativene beskriver slitasje og aldring, inflammasjon og akutte skader.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Hvilken rekkefølge beskriver den trinnvise tilnærmingen til utredning av MSK-plager?",
+  "options": [
+   "Klinisk vurdering → røntgen ved behov → ultralyd for dynamiske og overfladiske strukturer → MR for detaljer",
+   "MR → røntgen → ultralyd → klinisk vurdering",
+   "Røntgen → klinisk vurdering → MR → ultralyd",
+   "Ultralyd → MR → klinisk vurdering → røntgen"
+  ],
+  "answer": 0,
+  "explanation": "Klinisk vurdering er alltid grunnlaget. Deretter brukes enklere bildediagnostikk, og MR kommer sist når man trenger detaljer. Å starte med MR snur logikken på hodet.",
+  "source": "Canvas: Innledning: Muskel- og skjelettlidelser og moderne bildediagnostikk"
+ },
+ {
+  "q": "Hvilken egenskap gjør ultralyd særlig nyttig ved mange MSK-plager?",
+  "options": [
+   "Den gir best bløtvevskontrast av alle modaliteter",
+   "Den viser benmarg mer presist enn MR",
+   "Den er dynamisk, rask og rimelig, og gir ofte svar i samme konsultasjon",
+   "Den fremstiller dype intraartikulære strukturer bedre enn MR"
+  ],
+  "answer": 2,
+  "explanation": "Ultralyd kan vise strukturer i bevegelse og gir raske svar uten stråling. Best bløtvevskontrast, benmarg og dype strukturer er MRs styrker, ikke ultralydens.",
+  "source": "Canvas: Innledning: Muskel- og skjelettlidelser og moderne bildediagnostikk"
+ },
+ {
+  "q": "Hva er en viktig svakhet ved ultralyd i muskel- og skjelettdiagnostikk?",
+  "options": [
+   "Den gir ioniserende stråling",
+   "Den er dyr og har lang ventetid",
+   "Den er sterkt operatøravhengig og når ikke dype strukturer",
+   "Den kan ikke fremstille sener"
+  ],
+  "answer": 2,
+  "explanation": "Ultralyd avhenger mye av den som undersøker, og den når ikke dypt inn i ledd. Den er rimelig, gir ingen stråling og er nettopp god for sener.",
+  "source": "Kasus kne.pdf; Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Hva er den grunnleggende forskjellen mellom CT og MR?",
+  "options": [
+   "CT måler hvordan røntgenstråler svekkes gjennom kroppen, mens MR registrerer signaler fra hydrogenkjerner i et magnetfelt",
+   "CT bruker magnetfelt, mens MR bruker røntgenstråler",
+   "Begge bruker ioniserende stråling, men MR bruker lavere dose",
+   "CT registrerer signaler fra hydrogenkjerner, mens MR måler svekking av lydbølger"
+  ],
+  "answer": 0,
+  "explanation": "CT bygger på svekking av røntgenstråler, mens MR bruker magnetfelt og radiobølger og gir ingen ioniserende stråling. De andre alternativene blander prinsippene.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvilken påstand om bildedannelse i CT og MR er riktig?",
+  "options": [
+   "MR må alltid rekonstruere bildene fra et 3D-volum, på samme måte som CT",
+   "CT kan ta bilder direkte i alle plan uten databehandling",
+   "Verken CT eller MR krever databehandling før bildene vises",
+   "MR kan ta bilder direkte i alle plan uten å rekonstruere volumdata, men krever likevel omfattende databehandling"
+  ],
+  "answer": 3,
+  "explanation": "MR kan avbilde direkte i valgfritt plan, mens CT rekonstruerer et 3D-volum. Begge metodene krever omfattende databehandling før bildene kan vises.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva skjer med hydrogenprotonene når pasienten legges inn i hovedmagnetfeltet B₀?",
+  "options": [
+   "Alle protonene legger seg nøyaktig parallelt med feltet og slutter å rotere",
+   "En liten overvekt av protonene legger seg i feltets retning og danner en nettomagnetisering parallelt med B₀",
+   "Protonene vippes straks ut i tverrplanet og gir et målbart signal",
+   "Protonene mister sitt magnetiske moment"
+  ],
+  "answer": 1,
+  "explanation": "Bare en liten overvekt av protonene retter seg inn, og samtidig begynner protonene å presesere. Det er RF-pulsen, ikke B₀, som vipper magnetiseringen og gir signal.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva menes med at protonene «preseserer» i magnetfeltet?",
+  "options": [
+   "At de roterer rundt magnetfeltets akse, omtrent som en snurrebass som vingler",
+   "At de mister synkroniseringen i tverrplanet",
+   "At nettomagnetiseringen vokser tilbake langs B₀",
+   "At de sender ut røntgenstråling"
+  ],
+  "answer": 0,
+  "explanation": "Presesjon er rotasjonen rundt feltaksen med Larmor-frekvensen. Tap av synkronisering er T2-relaksasjon, og tilbakevekst langs B₀ er T1-relaksasjon.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Et gradientfelt gjør magnetfeltstyrken svakt avhengig av posisjon. Hva skjer da med Larmor-frekvensen?",
+  "options": [
+   "Den blir lik overalt i kroppen",
+   "Den blir null i snittet som avbildes",
+   "Den varierer litt fra sted til sted, slik at signalets posisjon kan kodes",
+   "Den bestemmes av hvor mye kontrastmiddel som er gitt"
+  ],
+  "answer": 2,
+  "explanation": "Larmor-frekvensen avhenger av feltstyrken. Når feltet varierer med posisjon, varierer også frekvensen, og det brukes til romlig koding. Frekvensen blir verken null eller lik overalt.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva betyr resonans i MR-sammenheng?",
+  "options": [
+   "At magneten vibrerer og lager bankelyder",
+   "At protonene bare tar opp energi effektivt når radiobølgen har samme frekvens som presesjonen",
+   "At signalet forsterkes av gradientfeltene",
+   "At fettsignalet undertrykkes"
+  ],
+  "answer": 1,
+  "explanation": "Resonans betyr effektivt energiopptak når RF-frekvensen er lik Larmor-frekvensen. Bankelydene kommer fra gradientene, og fettsuppresjon er en egen teknikk.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvilke to effekter har RF-pulsen (B₁) på protonene?",
+  "options": [
+   "Den øker B₀ og senker presesjonsfrekvensen",
+   "Den slår av gradientene og starter T1-relaksasjonen",
+   "Den undertrykker fett og fremhever væske",
+   "Den vipper nettomagnetiseringen bort fra B₀ og får protonene til å svinge i fase i tverrplanet"
+  ],
+  "answer": 3,
+  "explanation": "RF-pulsen vipper magnetiseringen og synkroniserer protonene, og det gir et målbart signal. Den endrer verken hovedmagneten eller presesjonsfrekvensen.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvorfor registrerer ikke spolen noe nyttig signal før RF-pulsen er sendt inn?",
+  "options": [
+   "Fordi protonene ikke har magnetisk moment før RF-pulsen",
+   "Fordi gradientene er avslått",
+   "Fordi B₀ er for svakt til å gi presesjon",
+   "Fordi nettomagnetiseringen peker langs B₀ og protonene ikke er synkronisert i tverrplanet"
+  ],
+  "answer": 3,
+  "explanation": "Så lenge magnetiseringen ligger langs B₀ i likevekt, gir den ikke noe målbart signal. Protonene har magnetisk moment og preseserer allerede, og gradientene gir bare lokalisasjon.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva beskriver T1-relaksasjon?",
+  "options": [
+   "Tap av synkronisering mellom protonene i tverrplanet",
+   "Hvor raskt nettomagnetiseringen vokser tilbake langs B₀-retningen",
+   "Hvor lett vannmolekyler diffunderer i vevet",
+   "Endring i protondensitet etter kontrastmiddel"
+  ],
+  "answer": 1,
+  "explanation": "T1 handler om tilbakevekst i lengderetningen langs B₀. Tap av fase i tverrplanet er T2, og vannets bevegelighet måles med DWI.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva er hovedgrunnen til at ulike vev får ulik kontrast i MR-bildet?",
+  "options": [
+   "MR bruker ulik røntgendose i ulike vev",
+   "Gradientene har ulik styrke i ulike vev",
+   "T1- og T2-egenskapene varierer mellom vevstyper",
+   "RF-pulsen eksiterer bare protoner i fett"
+  ],
+  "answer": 2,
+  "explanation": "Forskjeller i T1- og T2-relaksasjon mellom vev gir kontrasten. MR bruker ikke røntgen, og gradientene står for lokalisering, ikke kontrast.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva er gradientfeltenes hovedfunksjon i MR?",
+  "options": [
+   "Å gi hvert punkt i snittet en unik kombinasjon av frekvens og fase (romlig koding)",
+   "Å vippe nettomagnetiseringen ut av likevekt",
+   "Å undertrykke signal fra fett",
+   "Å øke hovedmagnetens feltstyrke for å få sterkere signal"
+  ],
+  "answer": 0,
+  "explanation": "Gradientene gjør det mulig å velge snitt og lokalisere signalet. Det er RF-pulsen som vipper magnetiseringen, og gradientene forsterker ikke B₀.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvilken rolle har Fourier-transformasjonen i MR?",
+  "options": [
+   "Den beregner T1-tiden for hvert vev",
+   "Den gjør det tidsvarierende signalet om til et bilde",
+   "Den velger hvilket snitt som skal eksiteres",
+   "Den kjøler ned magneten med helium"
+  ],
+  "answer": 1,
+  "explanation": "Fourier-transformasjonen omdanner det registrerte signalet, som inneholder frekvens- og faseinformasjon, til et bilde. Snittvalg gjøres med gradienter.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva skyldes de høye, rytmiske bankelydene under en MR-undersøkelse?",
+  "options": [
+   "Helium som koker i magneten",
+   "RF-pulsen som treffer pasientens vev",
+   "Protoner som preseserer raskt",
+   "Gradientspoler som raskt slås av og på og gir mekaniske vibrasjoner"
+  ],
+  "answer": 3,
+  "explanation": "Lyden kommer fra mekaniske vibrasjoner når gradientspolene skrus av og på. Det er grunnen til at pasienten alltid får ørepropper eller hodetelefoner.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Tenk deg at hovedmagnetfeltet B₀ manglet, mens RF-pulser og gradienter fungerte. Hva ville være hovedproblemet?",
+  "options": [
+   "Det ville ikke dannes noen nettomagnetisering som kunne vippes, og dermed ikke noe nyttig signal",
+   "Det ville registreres signal, men uten informasjon om hvor det kom fra",
+   "Bare kontrasten ville bli noe dårligere",
+   "Pasienten ville få økt stråledose"
+  ],
+  "answer": 0,
+  "explanation": "B₀ retter inn protonene og skaper nettomagnetiseringen som RF-pulsen vipper. Signal uten lokalisering er det som skjer når gradientene mangler, og MR gir ingen stråledose.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvordan fremstår fett og væske på et T1-vektet bilde?",
+  "options": [
+   "Væske lys, fett mørkt",
+   "Både fett og væske mørkt",
+   "Fett lyst og væske mørk, som gir et godt anatomisk oversiktsbilde",
+   "Bare benmargsødem er lyst"
+  ],
+  "answer": 2,
+  "explanation": "T1 viser fett lyst og væske mørk og egner seg til anatomi, benmarg og muskler. Lys væske kjennetegner T2-vektede bilder.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "En radiolog leter etter betennelse og væskeansamling rundt en skadet sene. Hvilken vekting er mest nyttig?",
+  "options": [
+   "T1-vektet uten fettsuppresjon",
+   "DWI",
+   "T2-vektet, gjerne kombinert med fettsuppresjon",
+   "En ren gradientfeltsekvens"
+  ],
+  "answer": 2,
+  "explanation": "T2 gjør væske og ødem lyst, og fettsuppresjon gjør det enda tydeligere. På T1 er væske mørk, og DWI brukes særlig ved slag, infeksjon og enkelte svulster.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "En radiolog skal vurdere detaljer i brusk og menisk i et kne. Hvilken sekvens er særlig godt egnet?",
+  "options": [
+   "PD (protondensitet), ofte med fettsuppresjon",
+   "DWI",
+   "T1-vektet, fordi væske blir lys",
+   "Gadolinium alene, uten andre sekvenser"
+  ],
+  "answer": 0,
+  "explanation": "PD egner seg spesielt godt i ledd for sener, brusk og menisk. På T1 er væske mørk, ikke lys, og kontrast alene gir ikke denne detaljvurderingen.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva viser diffusjonsvektet avbildning (DWI)?",
+  "options": [
+   "Hvor mye fett vevet inneholder",
+   "Hvor raskt magnetiseringen vokser tilbake langs B₀",
+   "Blodtilførselen etter gadolinium",
+   "Hvor lett vannmolekyler beveger seg i vevet"
+  ],
+  "answer": 3,
+  "explanation": "DWI måler vannets bevegelighet og brukes blant annet ved akutt hjerneslag, infeksjoner og enkelte svulster. Tilbakevekst langs B₀ er T1-relaksasjon.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Når gis gadoliniumbasert kontrastmiddel ved MR?",
+  "options": [
+   "For å fremstille kortikalt bein bedre",
+   "Ved behov for å vurdere blodkar, betennelse, kontrastlekkasje eller tumoraktivitet",
+   "For å redusere bevegelsesartefakter",
+   "For å erstatte RF-pulsen"
+  ],
+  "answer": 1,
+  "explanation": "Gadolinium gis ved behov for å vurdere kar, betennelse og tumoraktivitet. Det bedrer ikke visningen av kortikalt bein og påvirker ikke bevegelsesartefakter.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "En 35 år gammel løper har belastningssmerter i leggen, og røntgen er normal. Radiologen mistenker en tidlig stressreaksjon. Hvilken sekvens er mest sentral?",
+  "options": [
+   "STIR",
+   "T1-vektet uten fettsuppresjon",
+   "DWI",
+   "PD uten fettsuppresjon"
+  ],
+  "answer": 0,
+  "explanation": "STIR undertrykker fett effektivt og fremhever tidlig, subtilt benmargsødem. T1 og PD uten fettsuppresjon gjør ikke ødemet like tydelig.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Hva er hensikten med fettsuppresjon i MR?",
+  "options": [
+   "Å gjøre fett lysere slik at anatomien kommer tydeligere frem",
+   "Å korte ned undersøkelsestiden",
+   "Å undertrykke fettsignalet slik at væske og ødem blir tydeligere",
+   "Å beskytte pasienten mot oppvarming"
+  ],
+  "answer": 2,
+  "explanation": "Når fettsignalet dempes, skiller væske- og ødemsignal seg bedre ut. Lyst fett er et kjennetegn ved T1, og fettsuppresjon har ingen sikkerhetsfunksjon.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvorfor avdekker MR mange incidentalomer, og hva kan det føre til?",
+  "options": [
+   "MR har lav oppløsning, så funnene fører sjelden til noe",
+   "MR er svært sensitiv, og funnene kan gi bekymring, nye undersøkelser og unødvendige tiltak",
+   "MR bruker stråling, så funnene gir økt kreftrisiko",
+   "Gradientene svikter, så funnene er egentlig bevegelsesartefakter"
+  ],
+  "answer": 1,
+  "explanation": "Den høye sensitiviteten gjør at MR finner tilfeldige funn uten klinisk betydning, og disse kan sette i gang unødvendige utredninger. MR gir ingen stråling.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hvorfor består en MSK-MR-undersøkelse vanligvis av flere sekvenser?",
+  "options": [
+   "For å øke magnetfeltstyrken",
+   "Fordi én T1-sekvens normalt er nok, og de øvrige bare er rutine",
+   "For å redusere stråledosen",
+   "Fordi sekvensene viser ulike vevsegenskaper, for eksempel T1 for anatomi og PD eller T2 med fettsuppresjon for sener, menisk og ødem"
+  ],
+  "answer": 3,
+  "explanation": "Hver sekvens fremhever ulike egenskaper: T1 gir anatomi, PD eller T2 med fettsuppresjon viser væske og skade, og STIR viser benmargsødem. MR har ingen stråledose som skal reduseres.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "MR-bilder tas ofte aksialt, koronalt og sagittalt. Hva betyr sagittalt?",
+  "options": [
+   "Tverrsnitt",
+   "Sett forfra",
+   "Sett ovenfra med 45° vinkel",
+   "Sett fra siden"
+  ],
+  "answer": 3,
+  "explanation": "Sagittalt plan viser strukturene fra siden. Aksialt er tverrsnitt og koronalt er forfra. Flere plan gir en mer komplett romlig forståelse.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Når gir MR vanligvis mer enn ultralyd ved seneskader?",
+  "options": [
+   "Når skaden sitter overfladisk og man vil ha svar i samme konsultasjon",
+   "Når skaden sitter dypt eller man trenger helhetlig oversikt",
+   "Når man ønsker å se senen i bevegelse",
+   "Når pasienten har en pacemaker"
+  ],
+  "answer": 1,
+  "explanation": "MR gir mer detalj ved dype skader og når man trenger helhetlig oversikt. Overfladiske og dynamiske vurderinger er ultralydens styrke, og pacemaker krever særlig vurdering før MR.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Hva menes med intraartikulære strukturer?",
+  "options": [
+   "Strukturer utenfor leddkapselen, som slimposer",
+   "Det harde, ytre laget av beinet",
+   "Strukturer inne i leddet, som menisk og brusk",
+   "Nerverøtter i ryggmargskanalen"
+  ],
+  "answer": 2,
+  "explanation": "Intraartikulær betyr inne i leddet. Slike strukturer vises dårlig på røntgen, og derfor er MR gullstandard. Det ytre, harde beinlaget kalles kortikalt bein.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Hvilken påstand om benmarg og MR er riktig?",
+  "options": [
+   "MR viser stressfrakturer og benmargsødem ofte lenge før de syns på røntgen eller CT",
+   "CT viser tidlige stressreaksjoner bedre enn MR",
+   "Benmargsødem vises best på røntgen",
+   "MR viser bare benmarg etter at det er gitt gadolinium"
+  ],
+  "answer": 0,
+  "explanation": "Benmarg er en av MRs største styrker, og tidlige forandringer vises som ødem før røntgen og CT ser dem. Kontrast er ikke nødvendig for å se benmargsødem.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Hva er entesitt?",
+  "options": [
+   "Betennelse i leddhinnen",
+   "Betennelse der en sene fester til bein",
+   "Betennelse i iliosakralleddet",
+   "Infeksjon i en mellomvirvelskive"
+  ],
+  "answer": 1,
+  "explanation": "Entesitt er betennelse i senefestet. Betennelse i leddhinnen heter synovitt, og betennelse i iliosakralleddet heter sakroiliitt.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "Hvilken påstand om MR ved revmatologiske tilstander er riktig?",
+  "options": [
+   "MR viser bare strukturelle skader etter at de har oppstått",
+   "Røntgen er bedre enn MR for å påvise tidlig sakroiliitt",
+   "MR er uegnet ved betennelse fordi betent vev ikke inneholder vann",
+   "MR kan vise aktiv betennelse, som synovitt og tidlig sakroiliitt, ofte før strukturelle skader syns med andre metoder"
+  ],
+  "answer": 3,
+  "explanation": "MR viser både struktur og biologisk aktivitet og fanger opp betennelse tidlig. Betent vev har ofte økt væskeinnhold, og det er derfor MR ser det godt.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE en av MRs tre store styrker i MSK-diagnostikk?",
+  "options": [
+   "Den viser detaljerte strukturer som brusk, menisk, leddbånd og sener",
+   "Den viser hvordan vevet reagerer, for eksempel med ødem og betennelse",
+   "Den viser benmarg mer presist enn andre modaliteter",
+   "Den viser kortikalt bein og forkalkninger bedre enn CT"
+  ],
+  "answer": 3,
+  "explanation": "Kortikalt bein og kalk inneholder lite hydrogen og vises dårlig på MR, så CT er bedre her. De tre andre alternativene er nettopp MRs styrker.",
+  "source": "Canvas: Hvordan MR brukes i vurdering av sener, ledd og benmarg"
+ },
+ {
+  "q": "En 72 år gammel mann har i flere år hatt gradvis økende hoftesmerter ved belastning, som lindres i hvile. Hvilken bildediagnostikk er naturlig første steg?",
+  "options": [
+   "MR med STIR",
+   "Ultralyd",
+   "Røntgen, for å avklare artrose eller fraktur",
+   "DWI"
+  ],
+  "answer": 2,
+  "explanation": "Røntgen er førstevalg ved hoftesmerter og er godt egnet til å vise artrose. MR kommer først på tale når røntgen ikke forklarer plagene.",
+  "source": "Kasus hofte.pdf"
+ },
+ {
+  "q": "Hvilket symptombilde passer best med prolaps med nerverotsaffeksjon?",
+  "options": [
+   "Smertebue ved løft av armen",
+   "Låsning av kneet etter vridning",
+   "Smerter som stråler ned i ett bein og forverres ved hoste og nys",
+   "Gradvis belastningssmerte i kneet over flere år"
+  ],
+  "answer": 2,
+  "explanation": "Isjias og forverring ved hoste og nys er typisk for prolaps. Smertebue passer med rotatorcuff, låsning med menisk og gradvis knesmerte med artrose.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Per (42) har akutt korsryggsmerte med utstråling til leggen etter et tungt løft, men ingen røde flagg. Hvorfor tok fastlegen ingen bildediagnostikk i starten?",
+  "options": [
+   "Plagene var nyoppståtte, og det var ingen røde flagg",
+   "MR-maskinen var opptatt",
+   "Røntgen hadde allerede vist prolaps",
+   "Han hadde cauda equina-syndrom"
+  ],
+  "answer": 0,
+  "explanation": "De fleste prolaps diagnostiseres klinisk, og tidlig MR uten indikasjon gir sjelden gevinst. Cauda equina ville vært et rødt flagg, og røntgen viser lite ved prolaps.",
+  "source": "Kasus prolaps.pdf"
+ },
+ {
+  "q": "Hva var grunnlaget for at Per til slutt ble henvist til MR av korsryggen?",
+  "options": [
+   "Han ønsket en objektiv fasit",
+   "Smertene hadde startet etter et løft",
+   "Positiv Straight Leg Raise ved første konsultasjon",
+   "Vedvarende symptomer i over 6 uker med nevrologiske utfall"
+  ],
+  "answer": 3,
+  "explanation": "MR er indisert ved vedvarende plager, nevrologiske utfall eller når behandlingsvalg skal avklares. Pasientens ønske eller et positivt klinisk funn alene er ikke nok.",
+  "source": "Kasus prolaps.pdf"
+ },
+ {
+  "q": "Hva viste MR hos Per?",
+  "options": [
+   "Spinal stenose på nivå L3–L4",
+   "Skiveprolaps L4–L5 med kompresjon av høyre L5-nerverot",
+   "Metastase i L5-virvelen",
+   "Kompresjonsbrudd i L4"
+  ],
+  "answer": 1,
+  "explanation": "MR bekreftet den kliniske mistanken om påvirkning av L5-roten fra et prolaps L4–L5. MR viste ingen spinal stenose og ingen alvorlige differensialdiagnoser.",
+  "source": "Kasus prolaps.pdf"
+ },
+ {
+  "q": "Når vurderes kirurgi ved prolaps som i kasuset med Per?",
+  "options": [
+   "Ved forverring av nevrologiske utfall eller manglende effekt av konservativ behandling",
+   "Ved alle prolaps som syns på MR",
+   "Straks MR bekrefter kompresjon av en nerverot",
+   "Bare hvis røntgen også viser prolapset"
+  ],
+  "answer": 0,
+  "explanation": "Planen var fysioterapi og tverrfaglig oppfølging. Kirurgi er forbeholdt forverring eller manglende bedring. Et MR-funn alene er ikke operasjonsindikasjon.",
+  "source": "Kasus prolaps.pdf"
+ },
+ {
+  "q": "Anne (63) har en smertebue i skulderen. Omtrent i hvilket bevegelsesutslag gir den smerte?",
+  "options": [
+   "0–30 grader",
+   "Over 150 grader",
+   "Ca. 60–120 grader",
+   "Bare ved innoverrotasjon"
+  ],
+  "answer": 2,
+  "explanation": "Smertebue er smerte når armen løftes mellom ca. 60 og 120 grader, og er typisk ved senelidelser i skulderen.",
+  "source": "Kasus Skulder Rotatorcuff.pdf"
+ },
+ {
+  "q": "En 50 år gammel mann har smerter når han løfter armen over skulderhøyde og når han ligger på skulderen. Hvilken bildediagnostikk er vanligvis førstevalg?",
+  "options": [
+   "MR",
+   "Ultralyd",
+   "CT",
+   "Røntgen av hele armen"
+  ],
+  "answer": 1,
+  "explanation": "Ved mistanke om rotatorcuff-tendinopati er ultralyd førstevalg fordi den er rask, rimelig og dynamisk. MR brukes ved usikkerhet eller mistanke om større ruptur.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "MR hos Anne viste lett fettinfiltrasjon i muskelen, Goutallier grad 1. Hva betyr dette?",
+  "options": [
+   "Komplett muskelatrofi og dårlig utgangspunkt for kirurgi",
+   "At det ikke finnes noen ruptur",
+   "Kalkavleiring i senen",
+   "Et tidlig tegn på muskelforandring, men fortsatt et godt utgangspunkt for kirurgi"
+  ],
+  "answer": 3,
+  "explanation": "Grad 1 er en lett, tidlig forandring, og kirurgi ble anbefalt nettopp fordi utgangspunktet fortsatt var godt. MR viste en fulltykkelsesruptur, ikke fravær av ruptur.",
+  "source": "Kasus Skulder Rotatorcuff.pdf"
+ },
+ {
+  "q": "Hvorfor ble Anne henvist videre til MR etter ultralyd?",
+  "options": [
+   "Ultralyd er kontraindisert hos personer over 60 år",
+   "Røntgen hadde vist et brudd",
+   "MR skal alltid tas før ultralyd ved skuldersmerter",
+   "Ultralyden ga usikre funn med mistanke om partiell ruptur, og funnene skulle avgjøre behovet for kirurgi"
+  ],
+  "answer": 3,
+  "explanation": "MR er best til detaljert kartlegging av rotatorcuff-skader når funnene skal avgjøre kirurgi. Ultralyd er nettopp førstevalg ved skulder og har ingen aldersgrense.",
+  "source": "Kasus Skulder Rotatorcuff.pdf"
+ },
+ {
+  "q": "Hvilket symptom er særlig typisk for meniskskade?",
+  "options": [
+   "Smerter som stråler ned i ett bein",
+   "Låsningstendens i kneet",
+   "Smertebue ved abduksjon av armen",
+   "Feber og nattesvette"
+  ],
+  "answer": 1,
+  "explanation": "Låsning er et mekanisk symptom som peker mot menisk. Utstråling til beinet passer med prolaps, smertebue med rotatorcuff, og feber tyder på infeksjon.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Silje (29) vred kneet i en håndballkamp. Hvorfor ble hun først henvist til røntgen?",
+  "options": [
+   "For å påvise meniskskaden",
+   "For å vurdere korsbåndene",
+   "For å utelukke fraktur",
+   "For å måle mengden leddvæske"
+  ],
+  "answer": 2,
+  "explanation": "Røntgen er førstelinjeundersøkelse ved akutt knetraume for å utelukke brudd. Menisk og korsbånd vises ikke på røntgen.",
+  "source": "Kasus kne.pdf"
+ },
+ {
+  "q": "Hvorfor valgte man artroskopisk meniskreparasjon hos Silje?",
+  "options": [
+   "Hun var ung, hadde en traumemekanisme og en vertikal ruptur med godt reparasjonspotensial",
+   "Hun hadde høy alder og en degenerativ ruptur",
+   "Hun hadde også en korsbåndsruptur",
+   "Røntgen viste en intraartikulær fraktur"
+  ],
+  "answer": 0,
+  "explanation": "Alder, skademekanisme og rupturtype gjorde reparasjon aktuelt. Korsbåndene var intakte, og røntgen viste ingen fraktur.",
+  "source": "Kasus kne.pdf"
+ },
+ {
+  "q": "Hvilken struktur i kneet er ultralyd minst egnet til å vurdere?",
+  "options": [
+   "Mediale kollateralligament (MCL)",
+   "Bakre horn av mediale menisk",
+   "Baker's cyste",
+   "Patellarsenen"
+  ],
+  "answer": 1,
+  "explanation": "Bakre horn av menisken ligger dypt inne i leddet og er delvis skjult av bein, så ultralyd har lav sensitivitet her. MCL, Baker's cyste og patellarsenen vurderes godt med ultralyd.",
+  "source": "Kasus kne.pdf"
+ },
+ {
+  "q": "Hvorfor kan ikke ultralyd erstatte MR ved mistanke om meniskskade?",
+  "options": [
+   "Ultralyd gir ioniserende stråling",
+   "Menisken inneholder ikke vann",
+   "Ultralyd er dyrere enn MR",
+   "Menisken er en dyp struktur inne i leddet, delvis skjult av bein, og ultralyd er operatøravhengig og har lav sensitivitet for slike skader"
+  ],
+  "answer": 3,
+  "explanation": "Ultralyd kan ikke pålitelig klassifisere rupturtype eller reparasjonsbehov. Ultralyd gir ingen stråling og er billig, så de alternativene er feil.",
+  "source": "Kasus kne.pdf"
+ },
+ {
+  "q": "Hva er mekanismen bak en stressfraktur?",
+  "options": [
+   "Gjentatt belastning gir mikroskader og benmargsødem",
+   "Ett enkelt høyenergitraume gir et komplett brudd",
+   "Autoimmun betennelse i leddhinnen",
+   "Infeksjon i benmargen"
+  ],
+  "answer": 0,
+  "explanation": "En stressfraktur er et belastningsbrudd etter gjentatt belastning. Et akutt traume gir et vanlig brudd, og betennelse i leddhinnen er synovitt.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Hva er labrum i hofteleddet?",
+  "options": [
+   "En sene som fester på lårbeinet",
+   "En nerve i bekkenet",
+   "Bruskleppen rundt hofteleddet",
+   "En slimpose ved trochanter"
+  ],
+  "answer": 2,
+  "explanation": "Labrum er bruskleppen rundt hofteleddet. Rifter i labrum gir dype, stikkende smerter, og MR er avgjørende for å påvise dem.",
+  "source": "Canvas: Hva menes med muskel- og skjelettlidelser?"
+ },
+ {
+  "q": "Hva er FADIR-testen?",
+  "options": [
+   "En test for nerverotsaffeksjon i korsryggen",
+   "En test der hoften bøyes til 90°, føres innover og roteres innover for å avdekke inneklemming og labrumskade",
+   "En test for meniskskade i kneet",
+   "En test for rotatorcuff-skade"
+  ],
+  "answer": 1,
+  "explanation": "FADIR står for Flexion-ADduction-Internal Rotation og tester for hofteimpingement og labrumskader. Nerverotstesten er Straight Leg Raise, og meniskskade testes med McMurray.",
+  "source": "Kasus hofte.pdf"
+ },
+ {
+  "q": "Thomas (42) løper ofte og har hatt gradvis økende hoftesmerter i 6–8 uker. Hvilken bildediagnostikk bestilte fastlegen først?",
+  "options": [
+   "MR",
+   "CT",
+   "Ultralyd",
+   "Røntgen av hoften for å avklare artrose eller fraktur"
+  ],
+  "answer": 3,
+  "explanation": "Røntgen er førstevalg ved hoftesmerter. MR ble først aktuelt da røntgen var normal og plagene vedvarte.",
+  "source": "Kasus hofte.pdf"
+ },
+ {
+  "q": "Hvilken av følgende var IKKE en grunn til at Thomas ble henvist til MR?",
+  "options": [
+   "Symptomer i over 8 uker",
+   "Nattesmerter",
+   "Negativ røntgen og begrenset effekt av behandlingen",
+   "Røntgen viste et komplett brudd i lårhalsen"
+  ],
+  "answer": 3,
+  "explanation": "Røntgen var helt normal, og det var nettopp derfor MR var nødvendig. Lang varighet, nattesmerter og dårlig behandlingsrespons var de faktiske grunnene.",
+  "source": "Kasus hofte.pdf"
+ },
+ {
+  "q": "Hvorfor var MR avgjørende i kasuset med Thomas?",
+  "options": [
+   "MR var unødvendig fordi han ville blitt bra uansett",
+   "MR påvirket behandlingen: avlastning gjorde at han unngikk et fullt brudd",
+   "MR viste en labrumruptur som måtte opereres",
+   "MR bekreftet artrose"
+  ],
+  "answer": 1,
+  "explanation": "MR viste benmargsødem og en stressreaksjon i lårhalsen, og avlastning forhindret et komplett brudd. Det var ingen labrumruptur og ingen artrose.",
+  "source": "Kasus hofte.pdf"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE et rødt flagg ved ryggsmerter?",
+  "options": [
+   "Feber og ryggsmerter",
+   "Akutt kraftsvikt",
+   "Lette korsryggsmerter etter hagearbeid hos en ellers frisk 35-åring",
+   "Vannlatingsforstyrrelser som tegn på cauda equina"
+  ],
+  "answer": 2,
+  "explanation": "Ukompliserte belastningssmerter hos en frisk person er vanlige og ufarlige. Feber, kraftsvikt og cauda equina-symptomer krever rask utredning.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "En 70 år gammel kvinne som tidligere har hatt brystkreft, får nye, vedvarende ryggsmerter og ufrivillig vekttap. Hvorfor er rask bildediagnostikk aktuelt her, i motsetning til ved vanlig prolaps?",
+  "options": [
+   "Kjent kreft og vekttap er røde flagg som gir mistanke om spredning til skjelettet",
+   "Alle ryggsmerter hos eldre krever MR",
+   "Degenerative forandringer må dokumenteres før fysioterapi",
+   "MR er raskere enn CT"
+  ],
+  "answer": 0,
+  "explanation": "Mistanke om svulst eller metastaser er en klar indikasjon for utredning. Alder alene og degenerative funn er ikke grunn til MR, og MR er ikke raskere enn CT.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hvor lang tid tar en MR-undersøkelse vanligvis, og hvilken konsekvens har det?",
+  "options": [
+   "Under ett minutt, så kapasiteten er ubegrenset",
+   "2–5 minutter, så MR er førstevalg i akuttsituasjoner",
+   "2–3 timer, så pasienten må alltid ha narkose",
+   "15–45 minutter, som gir færre timer per dag og gjør at CT ofte er raskere i akutte situasjoner"
+  ],
+  "answer": 3,
+  "explanation": "MR tar lengre tid enn CT, og det begrenser kapasiteten. I akutte situasjoner er CT derfor ofte raskere og lettere tilgjengelig.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "En vaktmester skal hente en gassflaske inne i MR-rommet om natten, når ingen pasienter undersøkes. Hva er riktig?",
+  "options": [
+   "Det er trygt, fordi magneten er avslått når den ikke tar bilder",
+   "Det er farlig, fordi magneten alltid er på og ferromagnetiske gjenstander kan trekkes kraftig mot magnetåpningen",
+   "Det er bare farlig hvis RF-pulsen er aktiv",
+   "Det er trygt så lenge gradientene er avslått"
+  ],
+  "answer": 1,
+  "explanation": "Hovedmagneten er alltid på, og metallgjenstander kan bli farlige prosjektiler. Gassflasker kan forårsake alvorlige ulykker. RF og gradienter har ingen betydning for tiltrekningen.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva betyr det at et implantat er klassifisert som «MRI-conditional»?",
+  "options": [
+   "At implantatet aldri kan undersøkes med MR",
+   "At implantatet er laget av ferromagnetisk metall",
+   "At implantatet kan være trygt under bestemte forhold, for eksempel knyttet til feltstyrke, oppvarming og pasientposisjon",
+   "At implantatet alltid må fjernes før MR"
+  ],
+  "answer": 2,
+  "explanation": "MRI-conditional betyr betinget trygt under bestemte forhold. Implantater som pacemakere og cochleaimplantater krever likevel alltid nøye vurdering.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hva er en quench?",
+  "options": [
+   "En nødavslutning av magneten der heliumet varmes opp og gassen ventileres ut",
+   "En sekvens som undertrykker fett",
+   "Et tilfeldig funn uten klinisk betydning",
+   "Rutinemessig nedkjøling av gradientspolene etter hver undersøkelse"
+  ],
+  "answer": 0,
+  "explanation": "En quench er dramatisk, kostbar og potensielt farlig hvis ventilasjonen svikter, og gjøres bare i nødsituasjoner. Et tilfeldig funn kalles incidentalom.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "I hvilken situasjon må bruk av gadoliniumkontrast vurderes særlig nøye?",
+  "options": [
+   "Ved klaustrofobi",
+   "Hos pasienter med metallplomber",
+   "Ved alvorlig nedsatt nyrefunksjon",
+   "Hos idrettsutøvere"
+  ],
+  "answer": 2,
+  "explanation": "Moderne gadoliniummidler er svært trygge, men ved nyresvikt vurderes bruken nøye. Klaustrofobi løses med andre tiltak og påvirker ikke kontrastvalget.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "En pasient i akuttmottaket kan ha et ferskt brudd etter et fall. Hvorfor foretrekkes ofte CT fremfor MR?",
+  "options": [
+   "Kortikalt bein inneholder lite hydrogen og gir lite MR-signal, og CT er raskere og bedre for kalk og ferske brudd",
+   "MR kan ikke brukes på pasienter etter traume",
+   "CT gir bedre bløtvevskontrast enn MR",
+   "MR gir høyere stråledose enn CT"
+  ],
+  "answer": 0,
+  "explanation": "Vev med lite hydrogen, som kortikalt bein, kalk og luft, vises dårlig på MR. MR har bedre bløtvevskontrast enn CT og gir ingen stråling, så de alternativene er feil.",
+  "source": "Canvas: MR forklart - fra magnetfelt til medisinske bilder"
+ },
+ {
+  "q": "Hvilke tall beskriver MR-bruken i Norge ifølge kildene?",
+  "options": [
+   "Rundt 50 maskiner og 100 000 undersøkelser i året",
+   "Nærmere 200 maskiner og over 600 000 polikliniske undersøkelser i året",
+   "Over 1000 maskiner og 6 millioner undersøkelser i året",
+   "Rundt 200 maskiner og 60 000 undersøkelser i året"
+  ],
+  "answer": 1,
+  "explanation": "Norge ligger helt i toppen internasjonalt, med nærmere 200 MR-maskiner og over 600 000 polikliniske undersøkelser i året.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hvilken påstand om hvor ofte MR endrer behandlingen stemmer med kildene?",
+  "options": [
+   "MR endrer behandlingsstrategien i under 20 % av tilfellene, og bare 1–3 % ender med kirurgi etter rygg-MR",
+   "MR endrer behandlingen i over 80 % av tilfellene",
+   "Omtrent halvparten av pasientene som tar rygg-MR, blir operert",
+   "Over 50 % av MR-undersøkelsene fører til direkte intervensjon"
+  ],
+  "answer": 0,
+  "explanation": "Under 20 % får endret strategi, under 10 % får direkte intervensjon og 1–3 % kirurgi etter rygg-MR. Det skyldes at smerte ofte ikke har en enkel strukturell årsak.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hva peker Helsedirektoratet på som en medvirkende årsak til unødvendig MR-bruk?",
+  "options": [
+   "For få MR-maskiner i Norge",
+   "For dårlig bildekvalitet på MR",
+   "At pasientene sjelden ønsker MR",
+   "Manglende forståelse for modalitetens begrensninger"
+  ],
+  "answer": 3,
+  "explanation": "Manglende forståelse for begrensningene, ulik henvisningsterskel og pasientforventninger driver overforbruket. Norge har mange maskiner, og pasientene ønsker ofte MR.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "En lege sier «du har et prolaps» til en pasient, basert på et MR-funn som ikke forklarer symptomene. Hvilken risiko illustrerer dette best?",
+  "options": [
+   "At funnet er et incidentalom som må opereres",
+   "Bevegelsesartefakter i bildet",
+   "Forsterket sykdomsforståelse: funnet blir en del av pasientens identitet og kan svekke funksjon og mestring",
+   "En feil i Larmor-frekvensen"
+  ],
+  "answer": 2,
+  "explanation": "Diagnoseord basert på bilder kan sette seg som identitet og påvirke livskvalitet. Incidentalomer krever nettopp ikke tiltak, og de andre alternativene er tekniske feil.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hvilken situasjon gir den beste indikasjonen for MR?",
+  "options": [
+   "Langvarige knesmerter som ikke bedres med konservativ behandling, der funnet kan avgjøre om kirurgi er aktuelt",
+   "Akutte, ukompliserte korsryggsmerter i første uke uten røde flagg",
+   "Pasienten ønsker en objektiv fasit, selv om funnet ikke vil endre behandlingen",
+   "Kontroll av normale aldringsforandringer hos en symptomfri person"
+  ],
+  "answer": 0,
+  "explanation": "MR er nyttig når funnet kan endre behandling eller ved langvarige plager tross konservativ behandling. Tidlig MR uten røde flagg og MR bare etter pasientens ønske gir sjelden gevinst.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ },
+ {
+  "q": "Hvilket overordnet poeng trekker modulen fram om bildediagnostikk som CT, MR, ultralyd og PET?",
+  "options": [
+   "Bildediagnostikk viser alltid fasiten og bør derfor tas tidlig",
+   "Bildediagnostikk påvirker også hvordan pasienter og helsepersonell forstår smerte og sykdom, og funn kan feilaktig tolkes som fasit",
+   "Overdiagnostikk er bare et problem ved MR, ikke ved CT eller PET",
+   "Flere data gir alltid bedre beslutninger"
+  ],
+  "answer": 1,
+  "explanation": "Det som syns på bildet blir lett tolket som fasit, og da kan teknologien styre tankene mer enn pasienten gjør. Dette gjelder alle modaliteter, ikke bare MR.",
+  "source": "Canvas: Hvorfor brukes MR så mye - og noen ganger for mye?"
+ }
+]

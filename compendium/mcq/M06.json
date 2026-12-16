@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvorfor omtales nukleærmedisin ofte som «funksjonell bildediagnostikk»?",
+  "options": [
+   "Fordi metoden gir høyere romlig oppløsning enn CT og MR",
+   "Fordi skanneren sender stråling gjennom kroppen og måler hvor mye som dempes",
+   "Fordi metoden viser hva cellene gjør, for eksempel stoffskifte, reseptoruttrykk og blodgjennomstrømning",
+   "Fordi metoden bare brukes til å vurdere organfunksjon og ikke til kreftutredning"
+  ],
+  "answer": 2,
+  "explanation": "Nukleærmedisin viser hva cellene gjør, mens CT og MR viser struktur. Metoden har ikke høyere oppløsning enn CT/MR, og det er CT som sender stråling gjennom kroppen. Kreft er et av de viktigste bruksområdene.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hvilken påstand om strålingen ved en PET- eller SPECT-undersøkelse er riktig?",
+  "options": [
+   "Skanneren mottar strålingen som pasientens kropp sender ut etter injeksjonen",
+   "Skanneren sender ut gammastråling som absorberes ulikt i ulike vev",
+   "Skanneren sender ut positroner som annihileres i pasienten",
+   "Skanneren og pasienten sender ut omtrent like mye stråling under opptaket"
+  ],
+  "answer": 0,
+  "explanation": "Skanneren sender ikke ut stråling. Den registrerer strålingen fra radiofarmakonet i kroppen. Positronene kommer fra isotopen i pasienten, ikke fra maskinen.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hva kjennetegner isotoper av samme grunnstoff?",
+  "options": [
+   "Ulikt antall protoner, men samme antall nøytroner",
+   "Samme antall nøytroner, men ulikt antall elektroner",
+   "Ulik kjemisk oppførsel, men alltid lik stabilitet",
+   "Samme antall protoner, men ulikt antall nøytroner"
+  ],
+  "answer": 3,
+  "explanation": "Antall protoner avgjør hvilket grunnstoff det er, og isotoper skiller seg i antall nøytroner. De oppfører seg likt kjemisk, men kan ha helt ulik stabilitet. Derfor er det feil å si at de har ulik kjemi og lik stabilitet.",
+  "source": "Canvas: Hva er en isotop – og hvorfor er isotoper helt sentralt i nukleærmedisin?"
+ },
+ {
+  "q": "Hva skjer ved radioaktivt henfall?",
+  "options": [
+   "Isotopen tar opp energi fra omgivelsene og blir mer ustabil",
+   "En ustabil isotop sender ut stråling og omdannes til en annen isotop eller et annet grunnstoff",
+   "En stabil isotop spaltes spontant og mister alle protonene sine",
+   "Isotopen får endret kjemisk oppførsel, men forblir den samme isotopen"
+  ],
+  "answer": 1,
+  "explanation": "Ustabile isotoper blir mer stabile ved å sende ut energi som stråling, og de omdannes da til en annen isotop eller et annet grunnstoff. Stabile isotoper henfaller ikke, og isotopen tar ikke opp energi.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hva består alfastråling av?",
+  "options": [
+   "Hurtige elektroner",
+   "Heliumkjerner",
+   "Positroner",
+   "Høyenergetiske fotoner"
+  ],
+  "answer": 1,
+  "explanation": "Alfastråling er heliumkjerner. Hurtige elektroner er β⁻, positroner er β⁺, og fotoner er gammastråling.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvorfor brukes alfastråling kun til behandling i nukleærmedisin?",
+  "options": [
+   "Den trenger lett gjennom kroppen og kan registreres med gammakamera",
+   "Den gir to fotoner i motsatt retning som kan brukes til bildedannelse",
+   "Den har lang rekkevidde og bestråler hele organet jevnt",
+   "Den avsetter mye energi på under 1 mm, slik at syke celler ødelegges mens omkringliggende vev i stor grad skånes"
+  ],
+  "answer": 3,
+  "explanation": "Kort rekkevidde og stor lokal energiavsetning gjør alfastråling egnet til målrettet celledreping. Det er gammastråling som trenger gjennom kroppen og avbildes, og β⁺ som gir fotonpar.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvilken strålingstype består av hurtige elektroner og brukes blant annet i målsøkende radionuklidterapi?",
+  "options": [
+   "Beta minus (β⁻)",
+   "Beta pluss (β⁺)",
+   "Alfa (α)",
+   "Gamma (γ)"
+  ],
+  "answer": 0,
+  "explanation": "β⁻ er hurtige elektroner med lengre rekkevidde enn alfa, og brukes i terapi. β⁺ er positroner som brukes i PET, alfa er heliumkjerner, og gamma er fotoner.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Omtrent hvor langt beveger et positron seg i vev før det annihileres med et elektron?",
+  "options": [
+   "Under 0,01 mm",
+   "Ca. 1–2 cm",
+   "Ca. 1–2 mm",
+   "Det forlater kroppen før annihilasjonen skjer"
+  ],
+  "answer": 2,
+  "explanation": "Positronet beveger seg ca. 1–2 mm i vev før det kolliderer med et elektron. Det er de to gammafotonene som dannes ved annihilasjonen som forlater kroppen, ikke selve positronet.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Ifølge huskeregelen i emnet: Hvorfor brukes gammastråling først og fremst til diagnostikk?",
+  "options": [
+   "Fordi den kan forlate kroppen og registreres av et kamera utenfor",
+   "Fordi den avsetter all energien sin lokalt i vevet",
+   "Fordi den består av ladde partikler som styres av magnetfeltet i skanneren",
+   "Fordi den har kortere rekkevidde enn alfastråling"
+  ],
+  "answer": 0,
+  "explanation": "Gammastråling trenger gjennom kroppen og kan fanges opp av gammakamera eller PET-skanner. Lokal energiavsetning kjennetegner partikkelstråling (alfa og beta), som derfor brukes til behandling.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvilken enhet brukes for mengden radioaktivitet i et hetteglass eller en pasientdose?",
+  "options": [
+   "Gray (Gy)",
+   "Sievert (Sv)",
+   "Becquerel (Bq)",
+   "Kiloelektronvolt (keV)"
+  ],
+  "answer": 2,
+  "explanation": "Aktivitet måles i becquerel, ofte MBq eller GBq. Gray er absorbert dose, sievert er effektiv dose, og keV er energien til strålingen.",
+  "source": "Canvas: H5P: Hotlab"
+ },
+ {
+  "q": "En fysiker skal angi stråledosen til ett bestemt organ, for eksempel nyrene. Hvilken størrelse og enhet passer best?",
+  "options": [
+   "Effektiv dose i sievert",
+   "Absorbert dose i gray",
+   "Aktivitet i becquerel",
+   "Halveringstid i minutter"
+  ],
+  "answer": 1,
+  "explanation": "Absorbert dose (Gy) beskriver energien som avsettes i vev og brukes for enkeltorganer. Effektiv dose (Sv) brukes for samlet strålebelastning i befolkningen, og Bq måler aktivitet, ikke dose.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvilken påstand om stråledoser er riktig?",
+  "options": [
+   "En nordmann får i gjennomsnitt ca. 20 mSv per år",
+   "Årlig dosegrense for yrkesaktive i kontrollerte områder er 5 mSv",
+   "En nordmann får i gjennomsnitt ca. 5 MBq per år",
+   "En nordmann får i gjennomsnitt ca. 5 mSv per år, og årlig dosegrense for yrkesaktive i kontrollerte områder er 20 mSv"
+  ],
+  "answer": 3,
+  "explanation": "5 mSv er gjennomsnittet for befolkningen, og 20 mSv er yrkesgrensen. De to tallene byttes ofte om. MBq er en enhet for aktivitet og kan ikke brukes om dose.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvem har fastsatt den årlige dosegrensen på 20 mSv for yrkesaktive som arbeider med ioniserende stråling i Norge?",
+  "options": [
+   "Helsedirektoratet",
+   "Statens legemiddelverk",
+   "Det internasjonale atomenergibyrået (IAEA)",
+   "Direktoratet for strålevern og atomsikkerhet (DSA)"
+  ],
+  "answer": 3,
+  "explanation": "Grensen er fastsatt av DSA. De andre er reelle myndigheter eller organisasjoner, men det er ikke de som har fastsatt denne grensen.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "En radiograf står 1 meter fra en pasient som har fått radiofarmaka, og flytter seg til 2 meter. Hva skjer med stråleintensiteten?",
+  "options": [
+   "Den halveres",
+   "Den reduseres til omtrent en firedel",
+   "Den reduseres til omtrent en åttendedel",
+   "Den er uendret hvis radiografen bruker blyfrakk"
+  ],
+  "answer": 1,
+  "explanation": "Intensiteten avtar med kvadratet av avstanden (1/r²), så dobbel avstand gir (1/2)² = 1/4. Halvering ville betydd lineær avtakning. Blyfrakk endrer ikke avstandsloven.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "En bioingeniør står 0,5 m fra et hetteglass og flytter seg til 1,5 m. Med hvilken faktor endres stråleintensiteten omtrent?",
+  "options": [
+   "Den blir 1/3",
+   "Den blir 1/6",
+   "Den blir 1/9",
+   "Den blir 1/27"
+  ],
+  "answer": 2,
+  "explanation": "Avstanden tredobles, og intensiteten blir (1/3)² = 1/9. 1/3 ville betydd lineær avtakning, og 1/27 ville betydd en kubisk sammenheng.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hvilket utsagn om strålevern på en nukleærmedisinsk avdeling er riktig?",
+  "options": [
+   "Kort tid, stor avstand og skjerming gjelder samtidig. Blyfrakk gjør ikke tid og avstand mindre viktig",
+   "Med blyfrakk kan man oppholde seg nær strålekilden så lenge man vil",
+   "Blyskjerming brukes særlig ved svært høye energier, over 500 keV",
+   "Avstand har liten betydning fordi intensiteten avtar lineært med avstanden"
+  ],
+  "answer": 0,
+  "explanation": "Alle tre prinsippene gjelder samtidig. Blybeskyttelse brukes når strålingen er under 150 keV, og intensiteten avtar med kvadratet av avstanden, ikke lineært.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Ved kontrollen etter radiojodbehandlingen får Helene både helkroppsskanning med to gammakameraer og SPECT/CT av halsen. Hva er hensikten med SPECT/CT i tillegg?",
+  "options": [
+   "Helkroppsskanningen kan ikke registrere gammastråling fra ¹³¹I",
+   "SPECT/CT gir henne en ny behandlingsdose med radiojod",
+   "SPECT/CT kombinerer opptaket av radiojod med CT-anatomi slik at eventuell restsykdom kan lokaliseres presist",
+   "SPECT/CT måler thyreoglobulin i blodet"
+  ],
+  "answer": 2,
+  "explanation": "SPECT viser hvor jodet har samlet seg, og CT viser anatomien, så sammen gir de presis lokalisering. Helkroppsskanningen registrerer gammastrålingen, men gir mindre presis lokalisering. Tg måles med blodprøve.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hvordan fordeler rollene seg mellom delene i et radiofarmakon?",
+  "options": [
+   "Isotopen bestemmer hvor stoffet går, og sporstoffet gir signalet",
+   "Sporstoffet er et kontrastmiddel som demper røntgenstråling",
+   "Begge delene sender ut stråling, men isotopen styrer hvor stoffet havner",
+   "Sporstoffet bestemmer hvor i kroppen stoffet går, og isotopen sender ut stråling som registreres"
+  ],
+  "answer": 3,
+  "explanation": "Sporstoffet er adressen og isotopen er lyset. Uten sporstoff blir isotopen tilfeldig fordelt i kroppen, og uten isotop er sporstoffet usynlig på bildet. Sporstoffet er ikke et røntgenkontrastmiddel.",
+  "source": "Canvas: Hva er en isotop – og hvorfor er isotoper helt sentralt i nukleærmedisin?"
+ },
+ {
+  "q": "Hva betyr det at Helene er i komplett remisjon?",
+  "options": [
+   "At det ikke er påvist målbare tegn til kreftsykdom ved de undersøkelsene som er gjort",
+   "At hun er garantert frisk og ikke trenger flere kontroller",
+   "At svulstvolumet er redusert til under halvparten",
+   "At hun ikke lenger trenger tyroksintabletter"
+  ],
+  "answer": 0,
+  "explanation": "Komplett remisjon betyr at man ikke finner målbare tegn til sykdom ved de undersøkelsene som er gjort. Det er ingen garanti, og hun skal følges med jevnlige kontroller. Tyroksin trenger hun livet ut fordi kjertelen er fjernet.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hva er halveringstiden til en radioaktiv isotop?",
+  "options": [
+   "Tiden det tar før all radioaktiviteten er borte",
+   "Tiden det tar før halvparten av radioaktiviteten er borte",
+   "Tiden sporstoffet bruker på å nå målorganet",
+   "Halvparten av tiden pasienten må oppholde seg i isolat"
+  ],
+  "answer": 1,
+  "explanation": "Halveringstiden er tiden til aktiviteten er halvert. Aktiviteten avtar eksponentielt og blir i praksis aldri helt borte. Halveringstiden har ingenting med fordelingstiden i kroppen å gjøre.",
+  "source": "Canvas: Hva er en isotop – og hvorfor er isotoper helt sentralt i nukleærmedisin?"
+ },
+ {
+  "q": "En dose på 400 MBq ¹⁸F-FDG (T½ ≈ 110 min) er klar kl. 08.00, men på grunn av transport brukes den først 220 minutter senere. Omtrent hvor mye aktivitet er igjen?",
+  "options": [
+   "200 MBq",
+   "100 MBq",
+   "50 MBq",
+   "133 MBq"
+  ],
+  "answer": 1,
+  "explanation": "220 minutter tilsvarer to halveringstider, så aktiviteten blir 400 → 200 → 100 MBq. 200 MBq er etter én halveringstid, og 50 MBq etter tre.",
+  "source": "Canvas: Hva er en isotop – og hvorfor er isotoper helt sentralt i nukleærmedisin?"
+ },
+ {
+  "q": "Hvilken avveining gjelder ved valg av halveringstid for en diagnostisk isotop?",
+  "options": [
+   "Kort halveringstid gir lavere strålebelastning, men den må være lang nok til å gi nok signal og til at isotopen rekker fram",
+   "Lang halveringstid gir både lavest stråledose og enklest logistikk",
+   "Halveringstiden påvirker logistikken, men ikke pasientens stråledose",
+   "Kort halveringstid gir alltid bedre bilder fordi signalet blir sterkere over tid"
+  ],
+  "answer": 0,
+  "explanation": "Halveringstiden påvirker pasientsikkerhet, bildekvalitet og logistikk. Lang halveringstid gir mer dose til pasienten, og for kort halveringstid gir for lite signal og vanskelig transport.",
+  "source": "Canvas: Hva er en isotop – og hvorfor er isotoper helt sentralt i nukleærmedisin?"
+ },
+ {
+  "q": "Hvilken isotop har så kort halveringstid (ca. 2 min) at den må produseres der den skal brukes?",
+  "options": [
+   "¹⁸F",
+   "⁹⁹ᵐTc",
+   "¹³¹I",
+   "¹⁵O"
+  ],
+  "answer": 3,
+  "explanation": "¹⁵O har en halveringstid på ca. 2 minutter og tåler ikke transport. ¹⁸F (~110 min) kan kjøres ut i regionen, og ⁹⁹ᵐTc og ¹³¹I har så lang halveringstid at de kan importeres.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hvorfor kan ¹⁸F-baserte sporstoffer produseres sentralt og distribueres til sykehus i regionen?",
+  "options": [
+   "Fordi ¹⁸F produseres i atomreaktor",
+   "Fordi ¹⁸F har en halveringstid på flere døgn",
+   "Fordi halveringstiden på ca. 110 minutter er lang nok til transport innenfor regionen",
+   "Fordi ¹⁸F leveres i en generator som melkes daglig"
+  ],
+  "answer": 2,
+  "explanation": "En halveringstid på noen timer gjør regional transport mulig. ¹⁸F lages i syklotron, ikke i reaktor eller generator, og halveringstiden er minutter, ikke døgn.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hvilken kombinasjon av isotop og halveringstid er riktig?",
+  "options": [
+   "⁶⁸Ga: 8 dager. ¹³¹I: 68 minutter",
+   "⁹⁹ᵐTc: ca. 110 minutter. ¹⁸F: ca. 6 timer",
+   "¹¹C: ca. 2 minutter. ¹⁵O: ca. 20 minutter",
+   "⁶⁸Ga: 68 minutter. ⁹⁹ᵐTc: ca. 6 timer. ¹³¹I: 8 dager"
+  ],
+  "answer": 3,
+  "explanation": "De andre alternativene bytter om på verdiene: ¹⁸F har ca. 110 min, ¹¹C ca. 20 min og ¹⁵O ca. 2 min.",
+  "source": "Canvas: H5P: Isotoper benyttet i nukleærmedisin"
+ },
+ {
+  "q": "Hvordan produserer en syklotron radioaktive isotoper?",
+  "options": [
+   "Uran spaltes i en reaktor, og det dannes fisjonsprodukter",
+   "Molybden-99 henfaller og skylles ut med saltvann",
+   "Protoner tvinges i spiralbane i et magnetfelt til høy hastighet og skytes mot et målmateriale",
+   "Elektroner bremses opp i en anode og gir røntgenstråling"
+  ],
+  "answer": 2,
+  "explanation": "En syklotron er en partikkelakselerator der protoner skytes mot et mål slik at det dannes en radioaktiv isotop. Molybden-utskylling skjer i en generator, og reaktorer er en annen produksjonsmåte.",
+  "source": "Canvas: H5P: PET/CT"
+ },
+ {
+  "q": "Hvilke isotoper produseres typisk i atomreaktor?",
+  "options": [
+   "¹⁸F, ¹¹C og ¹³N",
+   "⁹⁹Mo/⁹⁹ᵐTc, ¹²³I, ¹³¹I og ¹¹¹In",
+   "¹⁵O og ¹⁸F",
+   "Alle PET-isotoper"
+  ],
+  "answer": 1,
+  "explanation": "Reaktorer gir SPECT- og terapi-isotoper med lengre halveringstid, som tåler transport over landegrensene. Kortlivede PET-isotoper som ¹⁸F, ¹¹C, ¹³N og ¹⁵O lages i syklotron.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hvordan fungerer ⁹⁹Mo/⁹⁹ᵐTc-generatoren i hotlaben?",
+  "options": [
+   "Mo-99 henfaller til Tc-99m, som skylles ut med natriumkloridløsning og tilsettes et tørrstoff slik at det blir et ferdig radiofarmakon",
+   "Tc-99m henfaller til Mo-99, som injiseres direkte i pasienten",
+   "Generatoren akselererer protoner mot et mål av molybden",
+   "Generatoren produserer ¹⁸F til FDG-undersøkelser"
+  ],
+  "answer": 0,
+  "explanation": "Generatoren «melkes» daglig med fysiologisk saltvann for å hente ut Tc-99m. Henfallsretningen er Mo-99 → Tc-99m, ikke omvendt. Protonakselerasjon og ¹⁸F hører til syklotronen.",
+  "source": "Canvas: H5P: Hotlab"
+ },
+ {
+  "q": "Hvor i Norge finnes sykehusbaserte syklotroner som produserer ¹⁸F-baserte sporstoffer?",
+  "options": [
+   "Oslo, Bergen, Trondheim og Tromsø",
+   "Oslo, Stavanger, Kristiansand og Bodø",
+   "Bare i Oslo",
+   "Bergen, Ålesund, Trondheim og Bodø"
+  ],
+  "answer": 0,
+  "explanation": "Syklotronene står ved Rikshospitalet, Haukeland, St. Olavs hospital og UNN. Derfra distribueres FDG og andre ¹⁸F-sporstoffer til sykehusene i hver region.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "En morgen blir leveransen av Tc-generatorer fra Nederland kraftig forsinket. Hva er den mest sannsynlige konsekvensen?",
+  "options": [
+   "Ingen, fordi Norge er selvforsynt med alle isotoper",
+   "Sykehuset kan gjøre flere CT-undersøkelser i stedet uten at noe informasjon går tapt",
+   "Man kan bruke FDG fra dagen før i stedet",
+   "Planlagte SPECT-undersøkelser kan måtte avlyses for hele dagen"
+  ],
+  "answer": 3,
+  "explanation": "Norge er avhengig av import, og forsinkelser kan føre til at undersøkelser må avlyses. CT gir ikke funksjonell informasjon og kan ikke erstatte isotoper. FDG fra dagen før har mistet nesten all aktiviteten.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hvilken påstand om forsyningen av isotoper er riktig?",
+  "options": [
+   "Etterspørselen synker fordi FDG dekker nesten alle kliniske behov",
+   "Globale mangler på Mo-99 rammer hovedsakelig PET-tilbudet",
+   "Økt bruk av sporstoffer som PSMA og DOTATATE øker behovet, og flere land, også Norge, vurderer nye syklotroner",
+   "⁶⁸Ga produseres bare i de norske syklotronene"
+  ],
+  "answer": 2,
+  "explanation": "Nye sporstoffer øker etterspørselen, og det er ønske om mer selvforsyning. Mo-99-mangel rammer SPECT, ikke PET. ⁶⁸Ga kommer fra generatorer og ikke fra syklotron.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hva er en hotlab?",
+  "options": [
+   "Rommet der PET/CT-skanneren står",
+   "Laboratoriet der radiofarmaka produseres, kvalitetskontrolleres, doseres og trekkes opp før de gis til pasienten",
+   "Laboratoriet der patologen vurderer finnålsbiopsier",
+   "Isolatrommet der pasienten oppholder seg etter radiojodbehandling"
+  ],
+  "answer": 1,
+  "explanation": "Hotlaben er laboratoriet der radiofarmaka håndteres, og arbeidsområdet til bioingeniører, fysikere og radiografer. Skannerrom og isolatrom er andre rom, og patologi er et annet fag.",
+  "source": "Canvas: Hvordan produseres isotoper – og hva er situasjonen i Norge?"
+ },
+ {
+  "q": "Hvilken påstand om dosemåleren i hotlaben er riktig?",
+  "options": [
+   "Den måler effektiv dose til personalet i sievert",
+   "Den kalibreres én gang i året",
+   "Den måler aktiviteten i becquerel og kalibreres daglig, fordi både for høy og for lav dose kan påvirke undersøkelsen",
+   "Den brukes bare til terapidoser og ikke til diagnostikk"
+  ],
+  "answer": 2,
+  "explanation": "Strålingen er usynlig, så pasientdosen må måles i Bq. Daglig kalibrering sikrer nøyaktig dosering. Dosemåleren måler ikke personaldose i Sv og brukes til alle pasientdoser.",
+  "source": "Canvas: H5P: Hotlab"
+ },
+ {
+  "q": "Hvorfor er kravene til bekledning i hotlaben så strenge (blyfrakk, ren frakk, sterile hansker, hårnett og egne sko)?",
+  "options": [
+   "Fordi rommet har sterke magnetfelt",
+   "Fordi personalet håndterer åpne radioaktive kilder, og kravene ivaretar både strålevern og hygiene",
+   "Bare av hygieniske grunner, fordi strålevernet ivaretas av ventilasjonen",
+   "Fordi personalet bare håndterer lukkede kilder som kan lekke"
+  ],
+  "answer": 1,
+  "explanation": "Åpne kilder gir risiko både for stråling og kontaminasjon, og radiofarmaka skal injiseres og må derfor være rene. Det er MR som har sterke magnetfelt, ikke hotlaben.",
+  "source": "Canvas: H5P: Grunnleggende om nukleærmedisin"
+ },
+ {
+  "q": "Hva betyr TNM-klassifiseringen T2N1aM0 i Helenes tilfelle?",
+  "options": [
+   "Svulst på 2–4 cm som er begrenset til skjoldbruskkjertelen, spredning til lymfeknuter sentralt på halsen og ingen påviste fjernmetastaser",
+   "Svulst over 4 cm, spredning til fjerne lymfeknuter og påviste fjernmetastaser",
+   "Svulst under 2 cm, ingen lymfeknutespredning og fjernmetastaser ikke vurdert",
+   "To svulster, én affisert lymfeknute og ingen behandling nødvendig"
+  ],
+  "answer": 0,
+  "explanation": "T2 betyr 2–4 cm og begrenset til kjertelen, N1a betyr sentrale halslymfeknuter, og M0 betyr ingen påviste fjernmetastaser. Tallene angir ikke antall svulster eller lymfeknuter.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hva er forskjellen mellom planar scintigrafi og SPECT?",
+  "options": [
+   "SPECT er alltid første steg, og planar scintigrafi brukes for å se detaljer",
+   "Planar scintigrafi bruker positroner, mens SPECT bruker gammafotoner",
+   "Planar scintigrafi krever alltid samtidig CT",
+   "Planare 2D-bilder gir rask oversikt, mens SPECT lager 3D-bilder for mer presis lokalisering"
+  ],
+  "answer": 3,
+  "explanation": "Planare bilder, for eksempel av hele skjelettet, tas ofte først for å få oversikt, og SPECT brukes når man trenger mer presis lokalisering. Begge bruker gammafotoner, og ingen av dem krever CT.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hvordan registreres signalet ved SPECT?",
+  "options": [
+   "En ring av detektorer registrerer fotonpar som treffer samtidig",
+   "Ett eller flere gammakameraer roterer rundt pasienten og registrerer enkeltfotoner",
+   "Et røntgenrør roterer rundt pasienten og måler hvor mye strålingen dempes",
+   "Positronene registreres direkte idet de forlater kroppen"
+  ],
+  "answer": 1,
+  "explanation": "SPECT bruker enkeltfotoner og roterende gammakameraer, og datamaskinen beregner deretter et 3D-bilde. Koinsidensdeteksjon av fotonpar hører til PET, og røntgenrør hører til CT.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hva er koinsidensdeteksjon i PET?",
+  "options": [
+   "Ett foton registreres av to kameraer etter hverandre",
+   "PET- og CT-bildene tas samtidig",
+   "To fotoner fra samme annihilasjon treffer hver sin detektor samtidig og registreres som én hendelse",
+   "Sporstoffet tas opp samtidig i flere organer"
+  ],
+  "answer": 2,
+  "explanation": "Fotonparet går ut i 180° og treffer motsatte detektorer i ringen samtidig, og skanneren teller dette som én hendelse. Samtidig PET- og CT-opptak handler om hybridmaskinen, ikke om koinsidens.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "Hva er en Line of Response (LOR) i PET?",
+  "options": [
+   "Tiden fra injeksjon til opptaket starter",
+   "Banen positronet følger før annihilasjonen",
+   "En kurve som viser hvordan aktiviteten avtar over tid",
+   "Linjen mellom de to detektorene som registrerte fotonparet. Annihilasjonen skjedde et sted langs denne linjen"
+  ],
+  "answer": 3,
+  "explanation": "Hver annihilasjon gir én LOR. Der mange LOR-er krysser hverandre, er aktiviteten størst, og algoritmer regner ut et 3D-bilde. LOR er ikke positronets bane eller en tidskurve.",
+  "source": "Canvas: H5P: PET/CT"
+ },
+ {
+  "q": "Helene får jodfattig diett og Thyrogen-injeksjoner (TSH) før radiojodbehandlingen. Hvorfor?",
+  "options": [
+   "For å øke opptaket av radioaktivt jod i gjenværende thyreoideaceller og kreftceller",
+   "For å beskytte gjenværende thyreoideavev mot strålingen",
+   "For å senke TSH-nivået slik at kreftcellene slutter å vokse",
+   "For at jodet skal skilles raskere ut gjennom urinen"
+  ],
+  "answer": 0,
+  "explanation": "Lite jod i kosten og økt TSH-stimulering gjør at cellene tar opp mer radiojod, og behandlingen blir mer effektiv. Målet er altså økt opptak, ikke beskyttelse eller raskere utskillelse.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hvordan blir gammastrålingen til et elektrisk signal i en moderne PET-detektor?",
+  "options": [
+   "Et ionisasjonskammer måler absorbert dose i gray",
+   "Magnetspoler fanger opp radiobølger fra vevet",
+   "Fotonene sverter en røntgenfilm",
+   "Scintillasjonskrystaller lyser når de treffes, og fotodioder (i dag SiPM) gjør lysglimtene om til elektriske signaler"
+  ],
+  "answer": 3,
+  "explanation": "Krystallene og SiPM, som har erstattet de eldre PMT-rørene, bygges sammen i moduler som danner en ring rundt gantry. Spoler og radiobølger hører til MR.",
+  "source": "Canvas: H5P: PET/CT"
+ },
+ {
+  "q": "Hvilken påstand om PET sammenlignet med SPECT er riktig?",
+  "options": [
+   "PET gir høyere detaljgrad og bruker positronemitterende isotoper, mens SPECT registrerer enkeltfotoner",
+   "SPECT gir høyere detaljgrad enn PET",
+   "Begge metodene bruker koinsidensdeteksjon",
+   "PET bruker hovedsakelig ⁹⁹ᵐTc som isotop"
+  ],
+  "answer": 0,
+  "explanation": "PET har høyere detaljgrad og bruker isotoper som ¹⁸F og ⁶⁸Ga. ⁹⁹ᵐTc er arbeidshesten i SPECT, og koinsidensdeteksjon finnes bare i PET.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hvilken egenskap ved kreftceller utnyttes ved FDG-PET?",
+  "options": [
+   "De har høyt innhold av kalsium",
+   "De bruker mer glukose og har høyere metabolsk aktivitet, slik at de tar opp FDG og holder det tilbake i vevet",
+   "De har større blodvolum enn friskt vev",
+   "De mangler evnen til å ta opp glukose"
+  ],
+  "answer": 1,
+  "explanation": "Kroppen behandler FDG nesten som glukose, og celler med høyt energibehov «fester» det i vevet. Opptaket skyldes verken kalsium eller blodvolum.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "En FDG-PET viser høyt opptak i hjerne, hjerte og nyrer hos en pasient som ellers ikke har kjent sykdom i disse organene. Hva er den mest sannsynlige forklaringen?",
+  "options": [
+   "Metastaser til tre organer",
+   "Teknisk feil i detektorringen",
+   "Normalt opptak i organer med naturlig høy metabolisme",
+   "Pasienten har ikke fastet, så hele bildet må forkastes"
+  ],
+  "answer": 2,
+  "explanation": "Hjerne, hjerte og nyrer har normalt høyt FDG-opptak, så slikt opptak er ikke automatisk et tegn på sykdom. Tolkningen må alltid ta hensyn til normalfordelingen.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "En pasient som nylig har hatt lungebetennelse, får FDG-PET/CT som viser økt opptak i lungen. Hvilken påstand er riktig?",
+  "options": [
+   "Betennelse kan gi økt FDG-opptak, så økt opptak betyr ikke automatisk kreft",
+   "Opptaket beviser at det er kreft",
+   "FDG tas ikke opp i betennelsesvev",
+   "Betennelse gir alltid lavere opptak enn normalt vev"
+  ],
+  "answer": 0,
+  "explanation": "FDG samler seg både i kreft og i betennelse fordi begge har høy metabolsk aktivitet. Funnene må derfor tolkes i klinisk sammenheng og kan ikke alene bevise kreft.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "En mann med prostatakreft skal undersøkes for små lokale tilbakefall og lymfeknutemetastaser. Hvilket sporstoff er best egnet?",
+  "options": [
+   "⁶⁸Ga-DOTATATE",
+   "¹⁸F-NaF",
+   "PSMA, merket med ⁶⁸Ga eller ¹⁸F",
+   "⁹⁹ᵐTc-MIBI"
+  ],
+  "answer": 2,
+  "explanation": "PSMA-sporstoffer binder seg til Prostate-Specific Membrane Antigen på prostatakreftceller. DOTATATE brukes ved NET, NaF ved skjelettsykdom og MIBI ved hjerteundersøkelser.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hva er riktig om ⁶⁸Ga-DOTATATE?",
+  "options": [
+   "Det binder seg til PSMA på prostatakreftceller",
+   "Det følger glukosemetabolismen",
+   "Det tas opp der beinaktiviteten er høy",
+   "Det binder seg til somatostatinreseptorer og brukes ved nevroendokrine svulster, blant annet for å vurdere om pasienten kan få PRRT"
+  ],
+  "answer": 3,
+  "explanation": "NET har ofte mange somatostatinreseptorer, og DOTATATE binder seg selektivt til dem. Glukosemetabolisme gjelder FDG, beinaktivitet gjelder NaF, og PSMA er et eget sporstoff.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hva er riktig om ¹⁸F-natriumfluorid (NaF)?",
+  "options": [
+   "Det er standard sporstoff ved lymfom",
+   "Det brukes ved skjelettmetastaser og stressfrakturer og er svært sensitivt, men lite brukt fordi FDG og PSMA dekker mye av behovet",
+   "Det brukes til å kartlegge blodtilførselen til hjertemuskelen",
+   "Det binder seg til somatostatinreseptorer"
+  ],
+  "answer": 1,
+  "explanation": "NaF tas opp der beinaktiviteten er høy. Lymfom undersøkes med FDG, hjertet med MIBI og somatostatinreseptorer med DOTATATE.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hvilken kobling mellom ⁹⁹ᵐTc-sporstoff og organ er riktig?",
+  "options": [
+   "MIBI–nyrer, MAG3–skjelett og HDP–hjerte",
+   "MDP–hjerte, MIBI–skjelett og MAG3–skjoldbruskkjertel",
+   "HDP/MDP–skjelett, MIBI–hjerte og MAG3–nyrer",
+   "MAG3–hjerte, HDP–nyrer og MIBI–skjelett"
+  ],
+  "answer": 2,
+  "explanation": "Tc-99m bindes til ulike molekyler som styrer hvor det går: HDP/MDP går til skjelettet, MIBI til hjertemuskelen og MAG3 til nyrene. De andre alternativene bytter om på disse.",
+  "source": "Canvas: H5P: Isotoper benyttet i nukleærmedisin"
+ },
+ {
+  "q": "Etter radiojodbehandlingen ligger Helene på isolatrom. Hva avgjør når hun kan reise hjem?",
+  "options": [
+   "At strålenivået, målt én meter fra henne, har falt under sykehusets utskrivningsgrense",
+   "At det har gått åtte dager, som tilsvarer én halveringstid for ¹³¹I",
+   "At thyreoglobulin i blodet er normalisert",
+   "At en ny PET/CT er negativ"
+  ],
+  "answer": 0,
+  "explanation": "Utskrivningen styres av målt strålenivå én meter fra pasienten, ikke av et fast antall dager. Etterpå får hun forholdsregler for de første dagene. Tg og bildediagnostikk brukes til oppfølging, ikke til å avgjøre utskrivning.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hvorfor kan ¹³¹I brukes både til behandling og til avbildning?",
+  "options": [
+   "Den sender ut positroner og alfapartikler",
+   "Betastrålingen ødelegger celler i kjertelen, og gammastrålingen gjør at opptaket kan avbildes med gammakamera",
+   "Gammastrålingen ødelegger cellene, og betastrålingen avbildes",
+   "Den produseres i en generator og kan derfor brukes til begge deler"
+  ],
+  "answer": 1,
+  "explanation": "Partikkelstråling (beta) avsetter energi og gir behandlingseffekt, mens gamma forlater kroppen og kan avbildes. Det er altså ikke gammastrålingen som dreper cellene, og ¹³¹I sender ikke ut positroner eller alfapartikler.",
+  "source": "Canvas: H5P: Isotoper benyttet i nukleærmedisin"
+ },
+ {
+  "q": "En pasient med nydiagnostisert lymfom skal stadieinndeles. Hvilket sporstoff er standard?",
+  "options": [
+   "⁶⁸Ga-DOTATATE",
+   "⁶⁸Ga-PSMA",
+   "¹⁸F-NaF",
+   "¹⁸F-FDG"
+  ],
+  "answer": 3,
+  "explanation": "Emnet nevner lymfom → FDG direkte som eksempel på valg av sporstoff. DOTATATE brukes ved NET, PSMA ved prostatakreft og NaF ved skjelettsykdom.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hvilken påstand om hva som styrer valget av sporstoff er riktig?",
+  "options": [
+   "Valget styres bare av krefttypen",
+   "Krefttype, biologi, klinisk spørsmål og hvilke isotoper sykehuset kan produsere eller få levert",
+   "FDG velges alltid først, uansett problemstilling",
+   "Pasientens kroppsvekt avgjør hvilket sporstoff som brukes"
+  ],
+  "answer": 1,
+  "explanation": "Valget er sammensatt og avhenger også av hva man vil vite og hva som er tilgjengelig. FDG kan brukes til mye, men ikke til alt. Kroppsvekt påvirker dosen, ikke valget av sporstoff.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hvorfor kalles ⁹⁹ᵐTc «arbeidshesten» i konvensjonell nukleærmedisin?",
+  "options": [
+   "Fordi den sender ut positroner og gir svært skarpe bilder",
+   "Fordi den har lang halveringstid på 8 dager",
+   "Fordi den produseres i alle de norske syklotronene",
+   "Fordi den kan bindes til mange ulike sporstoffer som fester seg i bestemte organer, og fordi den hentes fra en generator på sykehuset"
+  ],
+  "answer": 3,
+  "explanation": "Tc-99m (T½ ca. 6 t) er en gammaemitter som brukes i SPECT og kan merkes til mange molekyler. Den sender ikke ut positroner, halveringstiden på 8 dager gjelder ¹³¹I, og Tc-99m kommer fra generator, ikke syklotron.",
+  "source": "Canvas: H5P: Isotoper benyttet i nukleærmedisin"
+ },
+ {
+  "q": "Hva er en viktig fordel med ⁶⁸Ga som PET-isotop?",
+  "options": [
+   "Den produseres i atomreaktor og tåler lang transport",
+   "Den sender ut enkeltfotoner som passer for SPECT",
+   "Den har høy spesifisitet for utvalgte krefttyper når den kobles til DOTATATE eller PSMA, og den korte halveringstiden gir lav stråledose",
+   "Den har lengre halveringstid enn ¹⁸F og egner seg derfor for terapi"
+  ],
+  "answer": 2,
+  "explanation": "⁶⁸Ga (T½ 68 min) er en positronemitter som hentes fra generator. Halveringstiden er kortere enn for ¹⁸F, ikke lengre, og isotopen brukes til PET og ikke til SPECT.",
+  "source": "Canvas: H5P: Isotoper benyttet i nukleærmedisin"
+ },
+ {
+  "q": "Ved PET/CT legges bildene oppå hverandre (bildefusjon). Hva bidrar hver av delene med?",
+  "options": [
+   "PET viser hvor den metabolske aktiviteten er økt, og CT viser hvilken anatomisk struktur aktiviteten sitter i",
+   "CT viser funksjonen, og PET viser anatomien",
+   "Begge viser funksjon, men CT har bedre oppløsning",
+   "CT brukes bare for å redusere stråledosen fra PET"
+  ],
+  "answer": 0,
+  "explanation": "CT er kartet over terrenget og PET er aktivitetskartet. CT gir ingen funksjonell informasjon, og CT øker stråledosen i stedet for å redusere den.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "Hva er de viktigste fordelene med PET-MR sammenlignet med PET/CT?",
+  "options": [
+   "Kortere undersøkelsestid",
+   "Lavere kostnad og større utbredelse",
+   "PET-MR erstatter PET/CT i de fleste kreftutredninger",
+   "Bedre bløtvevskontrast og ingen stråledose fra anatomidelen"
+  ],
+  "answer": 3,
+  "explanation": "MR bruker magnetfelt og radiobølger og gir bedre bløtvevskontrast. PET-MR er derimot dyrere, tar lengre tid, er mindre utbredt og supplerer PET/CT i stedet for å erstatte den.",
+  "source": "Canvas: H5P: PET/MR"
+ },
+ {
+  "q": "Et barn på 8 år skal utredes for en svulst i hjernen ved et universitetssykehus. Hvilken hybridmetode er særlig aktuell?",
+  "options": [
+   "PET/CT, fordi den alltid er raskest",
+   "PET-MR, fordi den gir god bløtvevskontrast i hjernen og lavere total stråledose",
+   "Planar skjelettscintigrafi med ⁹⁹ᵐTc-MDP",
+   "SPECT med ¹³¹I"
+  ],
+  "answer": 1,
+  "explanation": "PET-MR brukes særlig innen nevrologi og ved barneundersøkelser der lav stråledose er viktig. Skjelettscintigrafi og ¹³¹I svarer på helt andre kliniske spørsmål.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "Hvorfor brukes PET-MR fortsatt i begrenset omfang i Norge?",
+  "options": [
+   "På grunn av kostnad, begrenset kapasitet og lengre skannetid",
+   "Fordi PET-MR gir høyere stråledose enn PET/CT",
+   "Fordi PET-MR ikke kan brukes ved kreft",
+   "Fordi PET-MR mangler PET-detektorer"
+  ],
+  "answer": 0,
+  "explanation": "PET-MR finnes hovedsakelig ved universitetssykehusene i Oslo, Bergen og Trondheim. Metoden gir lavere stråledose, ikke høyere, og den brukes også i onkologi.",
+  "source": "Canvas: Hvordan fungerer PET? Teknisk og biologisk"
+ },
+ {
+  "q": "Hvordan foregår opptaket ved en PET-MR-undersøkelse?",
+  "options": [
+   "PET tas én dag og MR neste dag",
+   "MR-delen bruker et røntgenrør for å lage anatomibildene",
+   "PET og MR tas samtidig mens pasienten ligger på samme benk, og pasienten må ligge i ro slik at bildene kan legges presist oppå hverandre",
+   "Pasienten flyttes mellom to separate maskiner i løpet av undersøkelsen"
+  ],
+  "answer": 2,
+  "explanation": "Bildene tas samtidig, og undersøkelsen varer fra 20 minutter til 1 time. MR bruker sterke magnetfelt, radiobølger og spoler, ikke røntgenrør.",
+  "source": "Canvas: H5P: PET/MR"
+ },
+ {
+  "q": "En lymfeknute på 3 cm er like stor på CT etter tre kurer cellegift, men FDG-opptaket er nesten borte. Hva er den beste tolkningen?",
+  "options": [
+   "Det tyder på behandlingsrespons, fordi metabolismen endres før størrelsen",
+   "Behandlingen har ikke virket, siden knuten er like stor",
+   "Funnet skyldes at FDG-dosen var for lav",
+   "CT-funnet bekrefter at sykdommen har progrediert"
+  ],
+  "answer": 0,
+  "explanation": "PET kan vise respons før svulsten krymper anatomisk, og det gjør det mulig å tilpasse behandlingen tidlig. Uendret størrelse på CT betyr ikke at behandlingen har sviktet.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "En mann har stigende PSA etter operasjon for prostatakreft. FDG-PET/CT er negativ. Hva er det mest korrekte neste steget?",
+  "options": [
+   "Konkludere med at han ikke har tilbakefall",
+   "Gjenta FDG-PET med dobbel dose",
+   "Vurdere PSMA-PET, fordi ikke alle svulster er FDG-aktive",
+   "Konkludere med at eventuelt gjenværende vev er godartet"
+  ],
+  "answer": 2,
+  "explanation": "Lavt FDG-opptak avkrefter ikke sykdom, og prostatakreft vises ofte bedre med PSMA. Det hjelper ikke å øke FDG-dosen når svulsten ikke tar opp mye glukose.",
+  "source": "Canvas: Vanlige sporstoffer i PET og nukleærmedisin"
+ },
+ {
+  "q": "Hvilken påstand om PET sin plass i kreftutredningen er riktig?",
+  "options": [
+   "PET er alltid første undersøkelse ved en kul på halsen",
+   "PET gjør biopsi overflødig",
+   "PET avgjør svulstens genetiske profil",
+   "PET brukes typisk etter klinisk undersøkelse, ultralyd/CT og biopsi, for å kartlegge utbredelse og biologisk aktivitet"
+  ],
+  "answer": 3,
+  "explanation": "PET kommer vanligvis senere i forløpet og er ikke første test. Den erstatter ikke biopsi og sier ingenting om genetikk, men den viser hvor biologisk aktiv sykdom finnes.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "PET/CT før planlagt kirurgi viser en lokalisert svulst og ingen tegn til spredning. Hva er den mest sannsynlige konsekvensen?",
+  "options": [
+   "Systemisk cellegift alene, uten kirurgi",
+   "Lokal behandling, som kirurgi, kan være aktuelt",
+   "Ingen behandling, fordi PET er negativ for spredning",
+   "Overgang til ren lindrende behandling"
+  ],
+  "answer": 1,
+  "explanation": "Lokalisert sykdom gir mulighet for lokal behandling, mens utbredt sykdom krever mer systemisk behandling. Fravær av spredning betyr ikke at svulsten ikke skal behandles.",
+  "source": "Canvas: Hva er nukleærmedisin?"
+ },
+ {
+  "q": "Hvordan foregår en FDG-PET/CT-undersøkelse vanligvis for pasienten?",
+  "options": [
+   "Den krever narkose fordi pasienten må ligge helt stille",
+   "Den krever innleggelse over natten for overvåking",
+   "Sporstoffet settes i en vene i albuen, pasienten hviler i ca. én time og skannes deretter i ca. 20–30 minutter, og kan vanligvis dra hjem med én gang",
+   "Sporstoffet svelges som en kapsel rett før skanningen"
+  ],
+  "answer": 2,
+  "explanation": "Undersøkelsen er enkel og smertefri, og sporstoffet gis alltid intravenøst via venekanyle. Kapsel brukes ved ¹³¹I-behandling, ikke ved PET. Undersøkelsen krever verken narkose eller innleggelse.",
+  "source": "Canvas: H5P: PET/CT"
+ },
+ {
+  "q": "Hvorfor må Helene faste i minst seks timer før FDG-PET/CT?",
+  "options": [
+   "For å unngå kvalme av jodholdig kontrastmiddel",
+   "Fordi CT-delen krever tom tarm",
+   "For å redusere stråledosen til magesekken",
+   "Fordi FDG er et glukoselignende stoff, og matinntak påvirker hvordan sporstoffet tas opp og fordeles"
+  ],
+  "answer": 3,
+  "explanation": "FDG følger glukosemetabolismen, så nylig inntak av mat og sukker kan påvirke opptaket. Fasten har ikke noe med CT-teknikk eller kontrastkvalme å gjøre.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hva anbefales Helene å gjøre etter FDG-PET/CT-undersøkelsen?",
+  "options": [
+   "Unngå å drikke for at sporstoffet skal virke lenger",
+   "Drikke rikelig og tømme blæren ofte, slik at sporstoffet skilles raskere ut via urinen",
+   "Oppholde seg på isolatrom i tre døgn",
+   "Følge jodfattig diett i to uker"
+  ],
+  "answer": 1,
+  "explanation": "Hyppig vannlating gir raskere utskillelse og lavere stråledose. Isolatrom og jodfattig diett hører til radiojodbehandlingen, ikke til diagnostisk PET.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hvorfor tar fastlegen TSH og fritt T4 hos Helene?",
+  "options": [
+   "For å vurdere om skjoldbruskkjertelen produserer for mye eller for lite hormon",
+   "For å avgjøre om knuten er ondartet",
+   "For å måle en tumormarkør for restsykdom etter operasjon",
+   "For å fastsette TNM-stadium"
+  ],
+  "answer": 0,
+  "explanation": "TSH og fT4 avdekker hypertyreose eller hypotyreose. Om knuten er ondartet avgjøres med FNAC, og thyreoglobulin brukes som markør for restsykdom etter operasjon.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Hvordan ble thyreoideascintigrafien hos Helene utført?",
+  "options": [
+   "100 MBq ⁹⁹ᵐTc-pertechnetat ble injisert i en vene, og etter ca. 20 minutter ble det tatt bilder med gammakamera",
+   "En kapsel med 3 GBq ¹³¹I ble svelget, og deretter ble det tatt PET-bilder",
+   "Hun fikk FDG etter seks timers faste, og deretter PET/CT",
+   "100 MBq ¹⁸F-NaF ble injisert, og deretter ble det tatt SPECT-bilder"
+  ],
+  "answer": 0,
+  "explanation": "Pertechnetat tas opp i skjoldbruskkjertelen, og gammakameraet viste en knute med økt opptak i venstre lapp. 3 GBq ¹³¹I var behandlingen, og FDG-PET/CT ble gjort senere for å lete etter restsykdom.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ },
+ {
+  "q": "Noen uker etter total thyreoidektomi har Helene fortsatt forhøyet thyreoglobulin (Tg). Hva betyr dette?",
+  "options": [
+   "Det er et normalt funn rett etter operasjonen og krever ingen oppfølging",
+   "Det kan tyde på gjenværende thyreoideavev eller kreftceller, og det var grunnen til at hun ble henvist til PET/CT",
+   "Det viser at hun har fått lavt stoffskifte og må starte med tyroksin",
+   "Det bekrefter fjernmetastaser i lungene"
+  ],
+  "answer": 1,
+  "explanation": "Når hele kjertelen er fjernet, burde Tg falle, så forhøyet Tg tyder på restvev eller kreft. Behovet for tyroksin skyldes at kjertelen er fjernet, ikke Tg-verdien. PET/CT viste senere regional spredning (M0), ikke fjernmetastaser.",
+  "source": "Canvas: H5P: Case kvinne 40 år"
+ }
+]

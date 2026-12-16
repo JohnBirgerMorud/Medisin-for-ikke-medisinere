@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvilket frekvensområde brukes vanligvis i medisinsk ultralyd?",
+  "options": [
+   "1–40 MHz",
+   "20 Hz–20 kHz",
+   "20–150 kHz",
+   "1–40 GHz"
+  ],
+  "answer": 0,
+  "explanation": "Medisinsk ultralyd bruker 1–40 MHz. 20 Hz–20 kHz er hørbar lyd, og opp til ca. 150 kHz er det flaggermus og delfiner kan høre. GHz-området er altfor høyt.",
+  "source": "V M08-01 00:00:30–00:01:10"
+ },
+ {
+  "q": "Hvilken lydhastighet bruker ultralydmaskinen som grunnlag for alle avstandsberegninger i bløtvev?",
+  "options": [
+   "340 m/s",
+   "1540 m/s",
+   "1400 m/s",
+   "4000 m/s"
+  ],
+  "answer": 1,
+  "explanation": "Maskinen antar 1540 m/s i bløtvev. 340 m/s gjelder luft, og 1400 m/s er en nedre grense for vann. Langt høyere hastigheter finner man i bein og metall.",
+  "source": "V M08-01 00:02:52"
+ },
+ {
+  "q": "Hvilken type bølge er en lydbølge?",
+  "options": [
+   "En transversal elektromagnetisk bølge",
+   "En transversal skjærbølge der mediet svinger på tvers av utbredelsesretningen",
+   "En longitudinell trykkbølge der mediet presses sammen og strekkes ut i bølgens retning",
+   "Ioniserende stråling"
+  ],
+  "answer": 2,
+  "explanation": "Lyd er longitudinelle trykkbølger som går «på langs». Lyd er ikke elektromagnetisk og ikke ioniserende. Det er nettopp derfor ultralyd er strålefritt.",
+  "source": "V M08-01 00:02:19"
+ },
+ {
+  "q": "Et ekko kommer tilbake til proben 130 µs etter at pulsen ble sendt ut. Omtrent hvor dypt ligger reflektoren?",
+  "options": [
+   "Ca. 20 cm",
+   "Ca. 5 cm",
+   "Ca. 1 cm",
+   "Ca. 10 cm"
+  ],
+  "answer": 3,
+  "explanation": "Dybde = c·t/2 = 1540 · 130·10⁻⁶ / 2 ≈ 0,10 m. Svaret 20 cm får man hvis man glemmer å dele på to, altså ikke tar hensyn til at lyden går både inn og tilbake.",
+  "source": "V M08-01 00:03:30"
+ },
+ {
+  "q": "En struktur ligger 7,7 cm under huden i bløtvev. Hvor lang tid går det fra pulsen sendes ut til ekkoet mottas?",
+  "options": [
+   "50 µs",
+   "100 µs",
+   "200 µs",
+   "10 µs"
+  ],
+  "answer": 1,
+  "explanation": "t = 2d/c = 2 · 0,077 m / 1540 m/s = 100 µs. Svaret 50 µs regner bare med veien én vei, og 200 µs dobler tiden én gang for mye.",
+  "source": "V M08-01 00:03:30"
+ },
+ {
+  "q": "Maskinen antar at lyden går med 1540 m/s. I et vevsområde går lyden i virkeligheten langsommere. Hvordan vil strukturer bak dette området vises?",
+  "options": [
+   "Korrekt plassert, fordi maskinen måler lydhastigheten selv",
+   "Grunnere enn de egentlig ligger",
+   "Med fargeomslag i fargedoppler",
+   "Dypere enn de egentlig ligger"
+  ],
+  "answer": 3,
+  "explanation": "Langsommere lyd gir lengre gangtid. Maskinen bruker fortsatt 1540 m/s og regner derfor ut for stor dybde. Maskinen måler ikke lydhastigheten selv, og fargeomslag skyldes aliasing, ikke feil lydhastighet.",
+  "source": "V M08-01 00:03:30; Quiz-tema (lydhastighet og avstand)"
+ },
+ {
+  "q": "To vev har lik tetthet, men ulik lydhastighet. Hvilken påstand er riktig?",
+  "options": [
+   "Vevene har ulik akustisk impedans, og grenseflaten mellom dem gir ekko",
+   "Grenseflaten gir ingen ekko, fordi bare tetthetsforskjeller gir refleksjon",
+   "Vevene har lik akustisk impedans, fordi impedans bare avhenger av tetthet",
+   "Alt lyd reflekteres i grenseflaten"
+  ],
+  "answer": 0,
+  "explanation": "Akustisk impedans er tetthet × lydhastighet. Ulik lydhastighet gir derfor ulik impedans, og impedansforskjellen gir ekko. Impedans avhenger altså ikke bare av tetthet, og bare en liten del reflekteres mellom bløtvev.",
+  "source": "lysark V M08-01 00:04:24; Quiz-tema (akustisk impedans)"
+ },
+ {
+  "q": "Omtrent hvor stor andel av lyden reflekteres typisk i en grenseflate mellom to ulike bløtvev?",
+  "options": [
+   "Over 50 %",
+   "Ca. 10 %",
+   "Ca. 1 %",
+   "0 %"
+  ],
+  "answer": 2,
+  "explanation": "Mellom bløtvev reflekteres bare ca. 1 %, og resten går videre og gir ekko fra dypere lag. Over 50 % gjelder overgangen mot luft eller bein. Er refleksjonen 0 %, blir det ikke noe ekko i det hele tatt.",
+  "source": "V M08-01 00:04:35"
+ },
+ {
+  "q": "Hvorfor kan man ikke avbilde hjertet gjennom lungevev med ultralyd?",
+  "options": [
+   "Blodet i lungene absorberer all ultralyden",
+   "Lungebevegelsene forstyrrer Dopplersignalet",
+   "Overgangen mellom bløtvev og luft har stor impedansforskjell, så mesteparten reflekteres og luft blir i praksis ugjennomsiktig",
+   "Lydhastigheten i luft er høyere enn i bløtvev"
+  ],
+  "answer": 2,
+  "explanation": "Ved overgangen fra bløtvev til luft reflekteres over 50 %, og derfor brukes akustiske vinduer. Lydhastigheten i luft er lavere (340 m/s), ikke høyere, og problemet skyldes ikke Doppler eller absorpsjon i blod.",
+  "source": "V M08-01 00:05:00–00:05:18"
+ },
+ {
+  "q": "Hvorfor følger ekkokardiografiske undersøkelser internasjonale standarder (ESC/ASE)?",
+  "options": [
+   "For at målinger og vinkler skal bli sammenlignbare mellom undersøkelser og pasienter",
+   "For å redusere stråledosen til pasienten",
+   "Fordi standarden bestemmer hvilken ultralydfrekvens som er lovlig",
+   "For å slippe å bruke Doppler"
+  ],
+  "answer": 0,
+  "explanation": "Standardiserte snitt og målinger gjør resultatene sammenlignbare over tid og mellom pasienter. Ultralyd gir ingen ioniserende stråling, og standardene erstatter ikke Doppler.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Når gir en glatt, speilende reflektor som diafragma det sterkeste ekkoet tilbake til proben?",
+  "options": [
+   "Når strålen går parallelt med flaten",
+   "Når man bruker lavest mulig frekvens",
+   "Når innfallsvinkelen er ca. 45°",
+   "Når strålen treffer flaten nær vinkelrett"
+  ],
+  "answer": 3,
+  "explanation": "En speilende flate sender lyden tilbake med samme vinkel som den kom inn med. Bare nær vinkelrett innfall kommer ekkoet tilbake til transduceren. Ved 45° eller parallell stråle sendes energien bort fra proben.",
+  "source": "Quiz-tema (speilende reflektor); V M08-01 00:03:53"
+ },
+ {
+  "q": "Hva viser A-mode?",
+  "options": [
+   "Ekkoene langs én linje vist over tid",
+   "Ekkostyrken langs én stråle vist som amplitude («stolpediagram»)",
+   "Fargekodet blodstrømretning",
+   "Et kjegleformet volum"
+  ],
+  "answer": 1,
+  "explanation": "A-mode (amplitude) viser ekkostyrken langs én stråle som utslag. Visning over tid er M-mode, fargekoding er fargedoppler, og et kjegleformet volum hører til 3D.",
+  "source": "V M08-01 00:05:45; lysark 00:05:24"
+ },
+ {
+  "q": "Hva kjennetegner M-mode?",
+  "options": [
+   "Ekkostyrken vises som lysstyrke i et vifteformet 2D-bilde",
+   "Den måler hastigheten i én bestemt dybde",
+   "Den lager volumdata fra en matriseprobe",
+   "Ekkoene langs én linje vises over tid, slik at bevegelse kan følges"
+  ],
+  "answer": 3,
+  "explanation": "M-mode (motion) viser én linje over tid og brukes for eksempel til å følge klaffer og ventrikkelvegg. Vifteformet gråtonebilde er 2D B-mode, og måling i én dybde er pulset Doppler.",
+  "source": "V M08-01 00:06:14; lysark 00:06:39"
+ },
+ {
+  "q": "Hvorfor er M-mode særlig nyttig til presise mål av raske bevegelser, for eksempel av klaffene?",
+  "options": [
+   "Den gir bedre penetrasjon enn 2D",
+   "Den viser blodstrømmens retning",
+   "Den har svært høy tidsoppløsning",
+   "Den bruker ikke refleksjon"
+  ],
+  "answer": 2,
+  "explanation": "M-mode bruker bare én linje og kan derfor sample svært ofte, noe som gir høy tidsoppløsning. Den gir ikke bedre penetrasjon, viser ikke strømretning (det gjør Doppler) og bygger fortsatt på ekko.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Omtrent hvor mange bilder per sekund gir sanntids 2D B-mode-ultralyd?",
+  "options": [
+   "5–10 bilder/s",
+   "50–75 bilder/s",
+   "500–750 bilder/s",
+   "0,5 bilder/s"
+  ],
+  "answer": 1,
+  "explanation": "Sanntids 2D gir ca. 50–75 bilder/s, altså rundt 50 bilder per hjerteslag. 0,5 volumer/s er regneeksempelet for full 3D med 10 000 stråler.",
+  "source": "V M08-01 00:07:06–00:07:30"
+ },
+ {
+  "q": "Hva er beamforming (stråleforming) i en ultralydprobe?",
+  "options": [
+   "Å forsinke signalene fra de ulike krystallene litt i forhold til hverandre for å fokusere og styre strålen",
+   "Å bruke en mekanisk motor til å vippe proben",
+   "Å fjerne bakgrunnen ved å trekke fra et bilde uten kontrast",
+   "Å filtrere bort det sterke signalet fra hjertemuskelen"
+  ],
+  "answer": 0,
+  "explanation": "Små tidsforsinkelser krummer bølgefronten, slik at strålen fokuseres, og de kan også styre strålens retning. Mekanisk vipping er en egen 3D-teknikk, subtraksjon hører til DSA, og filtrering brukes i vevsdoppler.",
+  "source": "V M08-01 00:07:50–00:09:00"
+ },
+ {
+  "q": "Hvilken probetype er særlig egnet til ekkokardiografi gjennom brystveggen?",
+  "options": [
+   "Phased array, fordi lydhodet er lite, passer mellom ribbeina og svinger strålen gjennom en sektor",
+   "Lineær probe, fordi den gir det bredeste bildet",
+   "Kurvilineær probe, fordi oppløsningen øker med dybden",
+   "Lineær probe, fordi strålene vifter ut i dypet"
+  ],
+  "answer": 0,
+  "explanation": "Phased array har lite fotavtrykk og sektorbilde, og passer derfor mellom ribbeina. En lineær probe gir et smalt bilde med strålene rett ned, og hos en kurvilineær probe faller oppløsningen med dybden.",
+  "source": "V M08-01 00:10:05–00:11:13"
+ },
+ {
+  "q": "Hva kjennetegner en kurvilineær probe?",
+  "options": [
+   "Strålene går rett ned, og linjeavstanden er liten i hele dybden",
+   "Krystallene sitter på en bue som gir et bredere bilde, men linjeavstanden øker og oppløsningen faller med dybden",
+   "Krystallene er fordelt i to dimensjoner for 3D",
+   "Den sender kontinuerlig med den ene halvdelen og mottar med den andre"
+  ],
+  "answer": 1,
+  "explanation": "Krystaller på en bue gir vifteformede stråler og bredt bilde, men linjene spres i dypet. Rette stråler med jevn linjeavstand beskriver lineær probe, og todimensjonal elementfordeling beskriver matriseprobe.",
+  "source": "V M08-01 00:10:30"
+ },
+ {
+  "q": "Hvorfor fremstår væske, for eksempel perikardvæske, som nesten svart i et ultralydbilde?",
+  "options": [
+   "Væske har høyere lydhastighet enn bløtvev",
+   "Væske reflekterer all lyd tilbake til proben",
+   "Væske reflekterer nesten ikke lyd, så området blir ekkofritt",
+   "Væske gir aliasing"
+  ],
+  "answer": 2,
+  "explanation": "Homogen væske har få impedansforskjeller og gir nesten ingen ekko, og i B-mode betyr svake ekko mørke gråtoner. Hvis væsken reflekterte all lyd, ville området blitt lyst. Aliasing er et Dopplerfenomen.",
+  "source": "Canvas: Hvilke sykdommer kan diagnostiseres ved ekkokardiografi?; Quiz-tema (perikardvæske)"
+ },
+ {
+  "q": "Hvordan bygges et vanlig 2D-ultralydbilde opp?",
+  "options": [
+   "Alle linjene registreres samtidig med én puls",
+   "Plan for plan med en matriseprobe",
+   "Ved å rotere proben mekanisk",
+   "Linje for linje: maskinen sender en puls langs én scanlinje, venter på alle ekkoene og sender så neste puls langs nabolinjen"
+  ],
+  "answer": 3,
+  "explanation": "Et 2D-bilde bygges linje for linje, og derfor begrenser lydhastigheten bildefrekvensen. Plan for plan gjelder 3D-volum, og mekanisk rotasjon er en egen 3D-teknikk.",
+  "source": "V M08-01 00:09:13–00:09:40; V M08-03 00:03:09"
+ },
+ {
+  "q": "To små strukturer ligger på samme dybde, rett ved siden av hverandre. Hvilken egenskap avgjør om de kan skilles i bildet?",
+  "options": [
+   "Tidsoppløsningen",
+   "Lateral oppløsning",
+   "Oppløsningen langs strålen (i dybderetningen)",
+   "Penetrasjonen"
+  ],
+  "answer": 1,
+  "explanation": "Lateral oppløsning er evnen til å skille strukturer side om side, på tvers av strålen. Oppløsningen langs strålen gjelder strukturer som ligger etter hverandre i dybden, og tidsoppløsning handler om bilder per sekund.",
+  "source": "Quiz-tema (lateral oppløsning); V M08-01 00:13:00"
+ },
+ {
+  "q": "Du skal avbilde et blodkar som ligger like under huden, med best mulig detaljer. Hvilket valg er mest fornuftig?",
+  "options": [
+   "Lav frekvens, fordi lav frekvens gir best oppløsning",
+   "Lav frekvens, fordi høy frekvens ikke reflekteres fra kar",
+   "Lavest mulig bildefrekvens",
+   "Høy frekvens, fordi kort bølgelengde gir bedre oppløsning, og den dårligere penetrasjonen er uproblematisk på liten dybde"
+  ],
+  "answer": 3,
+  "explanation": "Høy frekvens gir bedre oppløsning, men dårligere penetrasjon, og det er en god avveining for overfladiske strukturer. Lav frekvens gir et mer kornete bilde og brukes når man trenger dyp penetrasjon.",
+  "source": "V M08-01 00:13:00–00:13:36"
+ },
+ {
+  "q": "Hva skjer med bildefrekvensen hvis man øker avbildningsdybden og beholder alt annet likt?",
+  "options": [
+   "Den synker, fordi maskinen må vente lenger på ekkoene fra hver linje",
+   "Den øker, fordi dypere strukturer reflekterer mer",
+   "Den er uendret, fordi bildefrekvensen bare avhenger av frekvensen",
+   "Den øker, fordi lyden går raskere i dypet"
+  ],
+  "answer": 0,
+  "explanation": "Med større dybde tar det lengre tid før det siste ekkoet fra hver linje er tilbake, så det blir færre bilder per sekund. Lydhastigheten er den samme i dypet, og bildefrekvensen er ikke bestemt av ultralydfrekvensen.",
+  "source": "V M08-01 00:13:53–00:14:11"
+ },
+ {
+  "q": "Du vil øke bildefrekvensen ved en hjerteundersøkelse uten å endre dybden. Hva er riktig tiltak?",
+  "options": [
+   "Øke linjetettheten",
+   "Øke dybden litt for å få mer signal",
+   "Redusere antall scanlinjer, for eksempel med smalere sektor",
+   "Skifte fra B-mode til fargedoppler"
+  ],
+  "answer": 2,
+  "explanation": "Færre linjer per bilde gir flere bilder per sekund. Høyere linjetetthet og større dybde gjør bildefrekvensen lavere. Fargedoppler krever mer prosessering og gir vanligvis lavere bildefrekvens, ikke høyere.",
+  "source": "V M08-01 00:14:20–00:15:00"
+ },
+ {
+  "q": "Du gjør sektoren smalere, men beholder linjetettheten og dybden. Hva blir resultatet?",
+  "options": [
+   "Lavere bildefrekvens og bredere synsfelt",
+   "Høyere bildefrekvens, men færre detaljer innenfor samme bredde",
+   "Høyere bildefrekvens, men mindre synsfelt",
+   "Uendret bildefrekvens, men bedre penetrasjon"
+  ],
+  "answer": 2,
+  "explanation": "En smalere sektor med samme linjetetthet gir færre linjer og dermed høyere bildefrekvens, men på bekostning av synsfeltet. Færre detaljer er avveiningen når man i stedet senker linjetettheten med samme bredde.",
+  "source": "V M08-01 00:14:42–00:15:00"
+ },
+ {
+  "q": "En lydkilde beveger seg mot en lytter. Hva hører lytteren, sammenlignet med om kilden stod stille?",
+  "options": [
+   "Høyere frekvens (tonehøyde)",
+   "Lavere frekvens",
+   "Samme frekvens, men sterkere lyd",
+   "Samme frekvens, men kortere varighet"
+  ],
+  "answer": 0,
+  "explanation": "I bevegelsesretningen blir bølgelengden kortere og frekvensen høyere. Etter at kilden har passert, synker tonen, slik som med en ambulansesirene. Dopplereffekten handler om frekvens, ikke om lydstyrke.",
+  "source": "V M08-02 00:00:36–00:01:44"
+ },
+ {
+  "q": "Dopplerskiftet er proporsjonalt med cos(α), der α er vinkelen mellom blodstrømmen og ultralydstrålen. Når gir målingen best estimat av blodhastigheten?",
+  "options": [
+   "Når strålen står vinkelrett på blodstrømmen",
+   "Når vinkelen er ca. 60°",
+   "Vinkelen spiller ingen rolle",
+   "Når strålen er tilnærmet parallell med blodstrømmen"
+  ],
+  "answer": 3,
+  "explanation": "Ved α ≈ 0° er cos α ≈ 1, og hele hastigheten blir registrert. Står strålen vinkelrett på strømmen, er cos 90° = 0, og man får nesten ikke noe Dopplerskift. Vinkelen har altså stor betydning.",
+  "source": "lysark V M08-02 00:02:54"
+ },
+ {
+  "q": "Hvilken størrelse måler Doppler-ultralyd direkte?",
+  "options": [
+   "Flow (volum per tid, for eksempel liter per minutt)",
+   "Flowhastigheten, altså hvor fort blodet beveger seg (m/s)",
+   "Trykket i hjertekammeret direkte",
+   "Tverrsnittsarealet av karet"
+  ],
+  "answer": 1,
+  "explanation": "Doppler måler hastighet. For å finne flow (Q = v·A) trenger man i tillegg arealet. Trykkfall beregnes indirekte fra hastigheten med ΔP = 4v².",
+  "source": "V M08-02 00:05:00–00:05:44"
+ },
+ {
+  "q": "Hvilken påstand beskriver kontinuerlig Doppler (CW) riktig?",
+  "options": [
+   "Den måler hastigheten i én bestemt dybde (range gate)",
+   "Den begrenses av Nyquist-grensen ved lave hastigheter",
+   "Hele lydhodet sender en puls og venter på ekkoet",
+   "Den kan måle høye hastigheter, men man vet ikke hvor langs strålen hastigheten måles"
+  ],
+  "answer": 3,
+  "explanation": "Ved CW sender den ene halvdelen av lydhodet kontinuerlig og den andre mottar. Det gir høy maksimal hastighet, men dybdeusikkerhet. Range gate, Nyquist-grense og at hele lydhodet sender en puls beskriver pulset Doppler.",
+  "source": "V M08-02 00:03:30–00:03:49; lysark 00:03:33"
+ },
+ {
+  "q": "Hva er den viktigste fordelen og ulempen ved pulset Doppler (PW)?",
+  "options": [
+   "Kan måle ubegrenset høye hastigheter, men har dybdeusikkerhet",
+   "Gir både anatomi og volumdata, men er dyr",
+   "Viser hastigheten i en bestemt dybde (range gate), men er begrenset av Nyquist-grensen",
+   "Måler vevsbevegelse, men aldri blodstrøm"
+  ],
+  "answer": 2,
+  "explanation": "PW sampler på et bestemt tidspunkt, så man vet dybden, men over Nyquist-grensen oppstår aliasing. Ubegrenset høye hastigheter med dybdeusikkerhet beskriver CW, og PW kan måle både blod og vev.",
+  "source": "V M08-02 00:03:52–00:04:17; lysark 00:03:33"
+ },
+ {
+  "q": "Når oppstår aliasing i pulset Doppler?",
+  "options": [
+   "Når vinkelen mellom stråle og blodstrøm er 0°",
+   "Når Dopplerskiftet overskrider Nyquist-grensen, som er bestemt av samplingfrekvensen",
+   "Når blodet strømmer svært langsomt",
+   "Når man bruker kontinuerlig Doppler"
+  ],
+  "answer": 1,
+  "explanation": "Over Nyquist-grensen blir hastigheten feiltolket og «bretter seg rundt», typisk ved høye hastigheter. Lav hastighet gir ikke aliasing, og CW har ikke denne grensen.",
+  "source": "lysark V M08-02 00:03:33; Quiz-tema (aliasing)"
+ },
+ {
+  "q": "Du forventer en hastighet på ca. 5 m/s gjennom en svært trang aortaklaff og vil måle maksimalhastigheten. Hvilken Doppler-teknikk er best egnet?",
+  "options": [
+   "Kontinuerlig Doppler (CW)",
+   "Pulset Doppler (PW) med range gate i klaffen",
+   "Vevsdoppler",
+   "M-mode"
+  ],
+  "answer": 0,
+  "explanation": "CW kan måle høye hastigheter, og her vet man hvor stenosen er. PW vil gi aliasing ved så høy hastighet. Vevsdoppler er filtrert for langsom veggbevegelse, og M-mode måler ikke hastighet.",
+  "source": "V M08-02 00:03:44; lysark 00:03:33"
+ },
+ {
+  "q": "Hvilken ulempe har ultralyd sammenlignet med andre bildemodaliteter?",
+  "options": [
+   "Bildekvaliteten avhenger av operatøren og av pasienten",
+   "Metoden gir ioniserende stråling",
+   "Den er dyr og har dårlig tilgjengelighet",
+   "Den gir ingen fysiologisk informasjon"
+  ],
+  "answer": 0,
+  "explanation": "Ultralyd er operatør- og pasientavhengig, for eksempel ved dårlige akustiske vinduer. Ioniserende stråling gjelder røntgen, CT og PET. Høy pris og dårlig tilgjengelighet beskriver MR og PET-CT. Ultralyd gir nettopp fysiologisk informasjon i sanntid.",
+  "source": "lysark V M08-05 00:40:45"
+ },
+ {
+  "q": "Hastighetskurven over mitralostiet har to topper. Hva forårsaker E-bølgen?",
+  "options": [
+   "Atriekontraksjonen",
+   "Relaksasjonen av venstre ventrikkel, som gir tidlig fylling",
+   "Utpumpingen gjennom LVOT",
+   "Lukningen av aortaklaffen"
+  ],
+  "answer": 1,
+  "explanation": "E-bølgen skyldes relaksasjon av venstre ventrikkel, mens A-bølgen skyldes atriekontraksjon. Utpumping (ejeksjon) ses i LVOT-kurven, ikke i mitralkurven.",
+  "source": "lysark V M08-02 00:04:30"
+ },
+ {
+  "q": "Ved ultralydveiledet kanylering av en blodåre: i hvilket snitt kan hele nålen ses i bildet?",
+  "options": [
+   "I tverrsnitt av åren",
+   "I et M-mode-bilde",
+   "I lengdesnitt («in plane»)",
+   "Nålen kan ikke ses med ultralyd"
+  ],
+  "answer": 2,
+  "explanation": "I lengdesnitt ligger nålen i bildeplanet og er synlig i hele lengden. I tverrsnitt ses nålen bare som en hvit prikk. Poenget med ultralydveiledning er nettopp at man slipper å stikke i blinde.",
+  "source": "V M08-05 00:39:28–00:40:28"
+ },
+ {
+  "q": "Blodstrømmen gjennom et kar er konstant. I en stenose er tverrsnittsarealet halvert. Hva skjer med blodhastigheten i stenosen?",
+  "options": [
+   "Den halveres",
+   "Den er uendret",
+   "Den firedobles",
+   "Den dobles"
+  ],
+  "answer": 3,
+  "explanation": "Q = v·A er konstant, så når A halveres, må v dobles. Firedobling gjelder trykkfallet når hastigheten dobles, fordi ΔP = 4v².",
+  "source": "V M08-02 00:06:00–00:06:35"
+ },
+ {
+  "q": "Maksimal hastighet gjennom en trang aortaklaff er målt til 4 m/s. Hva blir det estimerte trykkfallet over klaffen?",
+  "options": [
+   "16 mmHg",
+   "64 mmHg",
+   "32 mmHg",
+   "8 mmHg"
+  ],
+  "answer": 1,
+  "explanation": "ΔP = 4v² = 4 · 16 = 64 mmHg. Svaret 16 mmHg får man ved 4v i stedet for 4v², og 32 mmHg ved 2v².",
+  "source": "lysark V M08-02 00:05:57"
+ },
+ {
+  "q": "Dopplerhastigheten over en stenose er 3 m/s. Hva er trykkfallet etter den forenklede formelen?",
+  "options": [
+   "12 mmHg",
+   "9 mmHg",
+   "24 mmHg",
+   "36 mmHg"
+  ],
+  "answer": 3,
+  "explanation": "ΔP = 4 · 3² = 36 mmHg. 12 mmHg er 4v uten kvadrering, og 9 mmHg er v² uten faktoren 4.",
+  "source": "lysark V M08-02 00:05:57"
+ },
+ {
+  "q": "Hvorfor faller trykket over en stenose?",
+  "options": [
+   "Hastigheten øker, og den økte bevegelsesenergien tas fra trykket",
+   "Blodet bremses opp i stenosen, slik at trykket synker",
+   "Mindre blod passerer stenosen enn resten av karet",
+   "Lydhastigheten endres i stenosen"
+  ],
+  "answer": 0,
+  "explanation": "Like mye blod må passere, så hastigheten øker, og energien til dette hentes fra trykket. Blodet bremses ikke opp, men akselererer. Flowen er den samme før og i stenosen.",
+  "source": "V M08-02 00:06:00–00:07:05"
+ },
+ {
+  "q": "Hastigheten over en klaff øker fra 2 m/s til 4 m/s i løpet av noen år. Hvordan endres det estimerte trykkfallet?",
+  "options": [
+   "Det dobles",
+   "Det er uendret",
+   "Det firedobles, fra 16 til 64 mmHg",
+   "Det halveres"
+  ],
+  "answer": 2,
+  "explanation": "Siden ΔP = 4v², gir dobbel hastighet fire ganger så stort trykkfall: 4·2² = 16 og 4·4² = 64 mmHg. Doblet trykkfall ville vært tilfellet bare hvis sammenhengen var lineær.",
+  "source": "lysark V M08-02 00:05:57"
+ },
+ {
+  "q": "Hva betyr rød farge i et fargedopplerbilde?",
+  "options": [
+   "Arterielt, oksygenrikt blod",
+   "Turbulent strøm",
+   "Blodstrøm mot lydhodet",
+   "Blodstrøm bort fra lydhodet"
+  ],
+  "answer": 2,
+  "explanation": "Rødt betyr strøm mot proben og blått strøm bort fra den. Fargen sier ingenting om oksygeninnholdet, og derfor kan for eksempel en vene vises rød. Turbulens vises som rødt og blått om hverandre.",
+  "source": "V M08-02 00:07:38–00:07:50"
+ },
+ {
+  "q": "Like etter en trang carotisstenose ses rødt og blått om hverandre i fargedopplerbildet. Hva tyder dette på?",
+  "options": [
+   "Turbulent blodstrøm",
+   "Normal, laminær strøm",
+   "At karet er helt tett",
+   "At det ikke er blodstrøm i området"
+  ],
+  "answer": 0,
+  "explanation": "Etter en trang stenose blir strømmen turbulent, og fargene blandes. Laminær strøm gir jevnere farge. Et område uten blodstrøm (for eksempel plakk) ses grått, uten farge.",
+  "source": "V M08-05 00:37:13–00:37:54"
+ },
+ {
+  "q": "I et aksialt (transversalt) CT-bilde: hvor finner man pasientens venstre side?",
+  "options": [
+   "På venstre side i bildet, fordi man ser ovenfra",
+   "På høyre side i bildet, fordi man ser pasienten fra fotenden",
+   "Øverst i bildet",
+   "Det varierer fra snitt til snitt"
+  ],
+  "answer": 1,
+  "explanation": "Aksiale bilder ses fra fotenden, så pasientens venstre side havner til høyre i bildet. Det stemmer med røntgenkonvensjonen der pasienten ses som om hen står vendt mot deg.",
+  "source": "V M08-05 00:14:42"
+ },
+ {
+  "q": "Hvilken beskrivelse av fargedoppler er riktig?",
+  "options": [
+   "Kontinuerlig Doppler uten dybdeinformasjon",
+   "En form for M-mode med fargekodet amplitude",
+   "En metode som erstatter 2D-bildet helt",
+   "Pulset Doppler med mange range gates og enklere prosessering (autokorrelasjon), lagt oppå et 2D-bilde"
+  ],
+  "answer": 3,
+  "explanation": "Fargedoppler bruker mange samplingvolum og autokorrelasjon i stedet for Fourier-analyse, og legges oppå 2D. Fordi metoden er pulset, har den dybdeinformasjon, og den er en mellomting mellom 2D og Doppler, ikke en erstatning for 2D.",
+  "source": "lysark V M08-02 00:07:21; V M08-02 00:08:05–00:08:14"
+ },
+ {
+  "q": "Hvordan skiller vevsdoppler (TDI) seg fra Doppler av blodstrøm?",
+  "options": [
+   "Vevsdoppler bruker ioniserende stråling",
+   "Vegghastighetene er høyere og signalet svakere enn fra blod",
+   "Vevsdoppler måler bare i ett punkt med kontinuerlig Doppler",
+   "Vegghastighetene er ca. 1/10 av blodhastigheten, mens signalet fra muskelen er mye sterkere"
+  ],
+  "answer": 3,
+  "explanation": "Muskelen beveger seg langsomt, men gir sterkt signal, så man filtrerer for å isolere veggsignalet. Det er altså omvendt av lavere signal og høyere hastighet. Vevsdoppler er pulset Doppler, ikke kontinuerlig.",
+  "source": "V M08-02 00:08:22–00:09:19; lysark 00:08:24"
+ },
+ {
+  "q": "Hvilke komponenter finner man i en vevsdopplerkurve fra hjertemuskelen?",
+  "options": [
+   "P, QRS og T",
+   "Bare E og A",
+   "S′, e′ og a′",
+   "Systolisk og diastolisk blodtrykk"
+  ],
+  "answer": 2,
+  "explanation": "Vevsdopplerkurven har S′ (systolisk), e′ (tidlig diastolisk) og a′ (atriekontraksjon). E og A er toppene i blodstrømmen over mitralklaffen, og P, QRS og T er bølger i EKG-et.",
+  "source": "lysark V M08-02 00:08:24"
+ },
+ {
+  "q": "Hvilke biologiske effekter kan ultralyd ha, og hvorfor regnes diagnostisk ultralyd likevel som trygt?",
+  "options": [
+   "Ionisering av DNA, som unngås ved korte undersøkelser",
+   "Oppvarming og mekaniske effekter, som holdes innenfor trygge grenser som regel bygget inn i utstyret",
+   "Ingen biologiske effekter i det hele tatt",
+   "Bare magnetiske effekter, som skjermes av gelen"
+  ],
+  "answer": 1,
+  "explanation": "Ultralyd kan varme opp vev og gi mekanisk påvirkning, noe som utnyttes terapeutisk, for eksempel til knusing av nyrestein. Ved diagnostikk begrenses begge effektene. Ultralyd er ikke ioniserende, men har heller ikke null effekt.",
+  "source": "V M08-02 00:10:08–00:11:41"
+ },
+ {
+  "q": "Hvorfor kommer ødem etter et hjerneslag tydelig fram på et T2-vektet MR-bilde?",
+  "options": [
+   "På T2 er væske lys",
+   "På T2 er fett lyst og væske mørk",
+   "T2 bruker radioaktivt merket druesukker",
+   "T2 viser bare strømmende blod"
+  ],
+  "answer": 0,
+  "explanation": "T2 fremstiller væske (H₂O) lyst, så ødemet syns. Fett lyst og væske mørk beskriver T1. FDG brukes ved PET, og strømmende blod avbildes med time of flight.",
+  "source": "V M08-05 00:24:29–00:25:40"
+ },
+ {
+  "q": "Hva kjennetegner en matriseprobe (2D-probe) som brukes til 3D-ultralyd?",
+  "options": [
+   "Elementene er fordelt i to dimensjoner, slik at strålen kan styres og fokuseres i både asimut og elevasjon",
+   "Elementene ligger på én linje, og en motor vipper proben",
+   "Den har 64–256 elementer og fokuserer elevasjonen med en akustisk linse",
+   "Den kan bare lage 3D-bilder, ikke 2D"
+  ],
+  "answer": 0,
+  "explanation": "Elementer i to dimensjoner gjør det mulig å styre strålen i alle retninger og fokusere elektronisk i elevasjon. 64–256 elementer og akustisk linse kjennetegner 1D-prober. Matriseprober kan også lage 2D-bilder.",
+  "source": "V M08-04 00:01:49–00:04:06; lysark 00:03:45"
+ },
+ {
+  "q": "Hvorfor ses blodårer vanligvis ikke på et vanlig røntgen thorax, mens en kraftig forkalket aorta kan ses?",
+  "options": [
+   "Blod gir sterk refleksjon av røntgenstråler",
+   "Kalk har omtrent samme røntgentetthet som skjelett, mens blod ikke skiller seg fra omgivende bløtvev",
+   "Forkalkninger er radioaktive",
+   "Røntgen viser bare luft"
+  ],
+  "answer": 1,
+  "explanation": "Kalk demper røntgenstråler omtrent som bein og blir derfor synlig, mens blodårer uten kontrast ikke skiller seg ut. Røntgen bygger på demping og ikke på refleksjon, og det viser både bein og bløtvev.",
+  "source": "V M08-05 00:07:30–00:08:14"
+ },
+ {
+  "q": "En 2D-probe bruker 100 stråler per bilde og gir 50 bilder/s. Hvis man med samme tid per stråle lager et 3D-volum med 100 × 100 stråler, hvor mange volumer per sekund får man?",
+  "options": [
+   "50 volumer/s",
+   "5 volumer/s",
+   "0,5 volumer/s",
+   "25 volumer/s"
+  ],
+  "answer": 2,
+  "explanation": "10 000 stråler tar 100 ganger så lang tid som 100 stråler. Det gir 2 s per volum, altså 0,5 volumer/s. Svaret 5 volumer/s gjelder eksempelet med en mekanisk tiltet probe, ikke denne beregningen.",
+  "source": "V M08-03 00:02:41"
+ },
+ {
+  "q": "Omtrent hvilken volumrate krever hjerteavbildning typisk?",
+  "options": [
+   "Ca. 0,5 volumer/s",
+   "Ca. 5 volumer/s",
+   "Ca. 1 volum per minutt",
+   "Over 20 volumer/s"
+  ],
+  "answer": 3,
+  "explanation": "Hjertet beveger seg raskt og krever typisk over 20 volumer/s. Fem volumer per sekund, som en mekanisk tiltet probe gir, er nok til fosteransikt, men ikke til hjertet.",
+  "source": "V M08-04 00:09:55"
+ },
+ {
+  "q": "Hva gjør man vanligvis for å få akseptabel volumrate i sanntids 3D-ultralyd, og hva koster det?",
+  "options": [
+   "Man øker lydhastigheten i vevet, noe som koster penetrasjon",
+   "Man bruker færre og bredere stråler, noe som gir dårligere oppløsning",
+   "Man øker frekvensen til over 40 MHz, noe som koster batteritid",
+   "Man bruker kontinuerlig Doppler, noe som gir dybdeusikkerhet"
+  ],
+  "answer": 1,
+  "explanation": "Lydhastigheten på 1540 m/s er gitt og kan ikke endres. Løsningen er derfor færre og bredere stråler, og det reduserer oppløsningen. Høyere frekvens eller CW-Doppler løser ikke problemet med volumraten.",
+  "source": "V M08-04 00:08:00–00:08:47; V M08-03 00:02:30"
+ },
+ {
+  "q": "Hva er stitching i 3D-ekkokardiografi?",
+  "options": [
+   "Å trekke et bilde uten kontrast fra et bilde med kontrast",
+   "Å lage en overflatevisning med simulert lyskilde",
+   "Å vise tre plan samtidig med 60° mellom seg",
+   "Å sette sammen mindre delvolumer som er tatt opp over flere hjerteslag, styrt av EKG"
+  ],
+  "answer": 3,
+  "explanation": "Stitching omgår den lave volumraten ved å kombinere delvolumer fra flere hjerteslag ved hjelp av EKG. Subtraksjon hører til DSA, overflatevisning er rendering, og tre plan med 60° mellom seg er triplan.",
+  "source": "V M08-03 00:03:47"
+ },
+ {
+  "q": "Et 3D-opptak av venstre ventrikkel er satt sammen fra flere hjerteslag. Kortaksesnittene viser en dobbeltkontur. Hva er mest sannsynlig årsak?",
+  "options": [
+   "Proben ble flyttet, eller hjertet var i en annen posisjon mellom delvolumene",
+   "For høy ultralydfrekvens",
+   "Aliasing i fargedopplersignalet",
+   "At pasienten lå på venstre side"
+  ],
+  "answer": 0,
+  "explanation": "Stitching-artefakter oppstår når hjertet eller proben beveger seg mellom delopptakene, og gir diskontinuiteter eller dobbeltkonturer. Aliasing gjelder Dopplerhastigheter, og venstre sideleie er standard og forbedrer bildet.",
+  "source": "V M08-03 00:04:12–00:04:42"
+ },
+ {
+  "q": "Hva kjennetegner triplanavbildning av hjertet?",
+  "options": [
+   "Tre plan med 90° mellom seg som dekker hele volumet",
+   "Tre separate prober som brukes samtidig",
+   "Tre plan gjennom hjertets lengderetning med 60° mellom seg. Oppløsningen er relativt god, men dårligere enn i rent 2D",
+   "Tre hjerteslag som stitches sammen"
+  ],
+  "answer": 2,
+  "explanation": "Triplan dekker langt mindre enn et helt volum, så man kan bruke smalere stråler, men oppløsningen er fortsatt dårligere enn i rent 2D. Biplan har 90° mellom de to planene, og triplan bruker én matriseprobe.",
+  "source": "V M08-04 00:09:00–00:09:30"
+ },
+ {
+  "q": "Hva er en mekanisk tiltet 1D-probe, og hvor brukes den typisk?",
+  "options": [
+   "En matriseprobe med 15 000 elementer til hjerteavbildning",
+   "En probe som ligger i spiserøret under klaffekirurgi",
+   "En 1D-probe som beveges av en motor for å bygge opp et volum, vanlig ved avbildning av fosterets ansikt (ca. 5 volumer/s)",
+   "En CW-Dopplerprobe til stenosemåling"
+  ],
+  "answer": 2,
+  "explanation": "En motor vipper 1D-proben og bygger opp volumet, men volumraten (ca. 5/s) er for lav for hjertet. Den passer derfor til fosteravbildning. Øsofagusprober er som regel matriseprober.",
+  "source": "V M08-04 00:09:42–00:09:55; lysark 00:09:45"
+ },
+ {
+  "q": "Hvorfor er 3D-prober for høye frekvenser, for eksempel 10 MHz til muskel-skjelett-avbildning, foreløpig lite brukt?",
+  "options": [
+   "Høyere frekvens krever mindre elementer, noe som gjør probene for dyre og upraktiske å produsere",
+   "Høy frekvens gir dårligere oppløsning",
+   "Ultralyd over 5 MHz er ikke tillatt",
+   "Muskel reflekterer ikke ultralyd"
+  ],
+  "answer": 0,
+  "explanation": "Elementstørrelsen må skaleres med bølgelengden, og svært små elementer er dyre å lage. Høy frekvens gir bedre oppløsning, ikke dårligere, og medisinsk ultralyd bruker helt opp til 40 MHz.",
+  "source": "V M08-04 00:10:49"
+ },
+ {
+  "q": "Hva er DSA (digital subtraksjonsangiografi)?",
+  "options": [
+   "Et CT-opptak i tre plan",
+   "En MR-sekvens for strømmende blod",
+   "Fargedoppler med mange range gates",
+   "Et bilde uten kontrast trekkes fra et bilde med kontrast, slik at bakgrunnsanatomien forsvinner og bare årene står igjen"
+  ],
+  "answer": 3,
+  "explanation": "DSA fjerner bakgrunnen ved subtraksjon, og det inverterte bildet kan brukes som roadmap. Time of flight er MR-angiografi, og fargedoppler er en ultralydteknikk.",
+  "source": "V M08-05 00:08:40; lysark 00:08:41"
+ },
+ {
+  "q": "Hvorfor gir øsofagusprobe ofte stor nytte ved kateterbasert reparasjon av hjerteklaffer?",
+  "options": [
+   "Den gir røntgenbilder uten stråling",
+   "Den avbilder hjertet fra spiserøret kontinuerlig uten å forstyrre operasjonen, ofte med bedre bildekvalitet, og instrumentene er synlige",
+   "Den gjør det mulig å bruke lungene som akustisk vindu",
+   "Den måler EKG for stitching"
+  ],
+  "answer": 1,
+  "explanation": "Fra spiserøret ligger proben nær hjertet uten at ribbein og lunger er i veien, og operasjonen kan følges kontinuerlig. Det er fortsatt ultralyd og ikke røntgen, og lungene er aldri et godt akustisk vindu.",
+  "source": "V M08-04 00:05:38–00:06:05"
+ },
+ {
+  "q": "Hvilken kombinasjon beskriver riktig langtidsfølgene av to klaffefeil?",
+  "options": [
+   "Aortastenose gir tynnere venstre ventrikkel, og mitralinsuffisiens gir mindre atrier",
+   "Aortastenose gir utvidet venstre ventrikkel, og mitralinsuffisiens gir fortykket ventrikkel",
+   "Begge gir lavere trykk i lungekretsløpet",
+   "Aortastenose gir fortykket venstre ventrikkel på grunn av trykkbelastning, og lekk mitralklaff kan gi utvidet hjerte"
+  ],
+  "answer": 3,
+  "explanation": "En trang aortaklaff gir økt motstand mot utpumpingen, og over tid blir ventrikkelveggen tykkere. Lekkasje gir volumbelastning og dermed utvidelse. Det andre alternativet bytter om på disse mekanismene.",
+  "source": "Canvas: Hvilke sykdommer kan diagnostiseres ved ekkokardiografi?"
+ },
+ {
+  "q": "Hvilket ekkovindu er særlig viktig for å vurdere vena cava inferior og dermed sentralt venetrykk og volumstatus?",
+  "options": [
+   "Parasternalt langaksevindu",
+   "Suprasternalt vindu",
+   "Subkostalt (subxiphoid) vindu",
+   "Apikalt trekammerbilde"
+  ],
+  "answer": 2,
+  "explanation": "Fra det subkostale vinduet under ribbeina ser man vena cava inferior, perikardet og et firekammerbilde. Det suprasternale vinduet brukes til aortabuen, og parasternalt til ventrikler, klaffer og aortarot.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Det er mistanke om koarktasjon (innsnevring) av aorta. Hvilket ekkovindu er mest aktuelt?",
+  "options": [
+   "Subkostalt vindu",
+   "Suprasternalt vindu",
+   "Parasternal kortakse på papillemuskelnivå",
+   "Apikalt firekammerbilde"
+  ],
+  "answer": 1,
+  "explanation": "Fra det suprasternale vinduet over brystbeinet ser man aortabuen, koarktasjon og medfødte misdannelser. Parasternal kortakse viser sirkulære snitt av ventrikkelen, og det apikale firekammerbildet viser kamrene og klaffene.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Hvilke ekkovinduer er utgangspunktet for strain-avbildning og måling av global og regional kontraksjon?",
+  "options": [
+   "De apikale vinduene (fire-, to- og trekammerbilde)",
+   "Det suprasternale vinduet",
+   "Det subkostale vinduet",
+   "Parasternal kortakse på mitralplan"
+  ],
+  "answer": 0,
+  "explanation": "De apikale bildene tas med proben ved apex og brukes til EF, global og regional kontraksjon og strain. Det suprasternale vinduet brukes til aortabuen, og det subkostale særlig til vena cava inferior og perikard.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Hvilken rekkefølge følger blodet i et parasternalt langaksebilde?",
+  "options": [
+   "Venstre forkammer → mitralklaffen → venstre ventrikkel → aortaklaffen → aorta",
+   "Venstre ventrikkel → mitralklaffen → venstre forkammer → aorta",
+   "Høyre forkammer → mitralklaffen → venstre ventrikkel → aorta",
+   "Venstre forkammer → aortaklaffen → venstre ventrikkel → mitralklaffen → aorta"
+  ],
+  "answer": 0,
+  "explanation": "Blodet går fra venstre forkammer gjennom mitralklaffen til venstre ventrikkel og ut gjennom aortaklaffen. Mitralklaffen ligger mellom venstre forkammer og venstre ventrikkel, ikke mellom høyre forkammer og ventrikkelen. Aortaklaffen sitter ved utløpet til aorta.",
+  "source": "V M08-05 00:34:04–00:34:29"
+ },
+ {
+  "q": "Hva er GLS (global longitudinal strain)?",
+  "options": [
+   "Andelen blod som pumpes ut per slag",
+   "Et følsomt mål på hjertemuskelfunksjonen som kan avsløre tidlig hjertemuskelsykdom",
+   "Forholdet mellom E- og A-bølgen",
+   "Diameteren på aortaroten"
+  ],
+  "answer": 1,
+  "explanation": "GLS måler muskelens deformasjon og er mer følsomt enn EF for tidlig sykdom. Andelen blod som pumpes ut per slag er EF, og E/A er et mål på diastolisk funksjon.",
+  "source": "Canvas: Slik foregår en ekkokardiografisk undersøkelse"
+ },
+ {
+  "q": "Det er mistanke om endokarditt. Hva vil ekkokardiografi typisk kunne vise?",
+  "options": [
+   "Et ekkofritt område rundt hele hjertet",
+   "Generelt fortykkede ventrikkelvegger uten andre funn",
+   "Små, bevegelige masser (vegetasjoner) på klaffene",
+   "Fargeomslag i vena jugularis interna"
+  ],
+  "answer": 2,
+  "explanation": "Ved endokarditt ses vegetasjoner som små bevegelige masser på klaffene. Et ekkofritt område rundt hjertet tyder på perikardvæske, og fortykkede vegger ses for eksempel ved kardiomyopati eller aortastenose.",
+  "source": "Canvas: Hvilke sykdommer kan diagnostiseres ved ekkokardiografi?"
+ },
+ {
+  "q": "Omtrent hvor stor andel av alle hjerneslag skyldes innsnevring i halspulsåren (carotisstenose)?",
+  "options": [
+   "Under 1 %",
+   "Ca. 50 %",
+   "Ca. 80–90 %",
+   "Ca. 15–20 %"
+  ],
+  "answer": 3,
+  "explanation": "Forelesningen oppgir at 15–20 % av alle slag skyldes carotisstenose. De andre tallene er enten altfor lave eller altfor høye.",
+  "source": "V M08-05 00:22:54"
+ },
+ {
+  "q": "Med hastighetsdoppler i a. carotis måles en maksimal systolisk hastighet på ca. 2,1 m/s. Hvordan bør dette tolkes?",
+  "options": [
+   "Kraftig forhøyet, fordi normalverdien er under ca. 0,8–1 m/s. Det tyder på en betydelig stenose",
+   "Normalt, fordi carotis har høyere hastighet enn aorta",
+   "For lavt, noe som tyder på at karet er tett",
+   "Tallet kan ikke tolkes uten MR"
+  ],
+  "answer": 0,
+  "explanation": "Hastigheten øker i en stenose og brukes til å gradere den. 2,1 m/s er godt over normalverdien. Et helt tett kar ville vist manglende blodstrøm, ikke høy hastighet.",
+  "source": "V M08-05 00:38:33–00:38:51"
+ },
+ {
+  "q": "Ved nukleærmedisinsk hjerteundersøkelse (SPECT/PET) er opptaket i hjertemuskelen normalt i hvile, men nedsatt i ett område under stress. Hva tyder dette på?",
+  "options": [
+   "Perikardvæske",
+   "Angina pectoris: muskelen får nok blod i hvile, men for lite under belastning",
+   "Et gammelt infarkt med død muskel, som også ville gitt nedsatt opptak i hvile",
+   "Normalt funn"
+  ],
+  "answer": 1,
+  "explanation": "Nedsatt opptak bare under stress betyr redusert blodtilførsel ved belastning, altså angina pectoris. Et arr etter infarkt ville gitt nedsatt opptak også i hvile, og perikardvæske vurderes best med ultralyd.",
+  "source": "V M08-05 00:28:53–00:31:20"
+ }
+]

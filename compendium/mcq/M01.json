@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hva menes med insidens?",
+  "options": [
+   "Andelen i befolkningen som har en bestemt sykdom på et gitt tidspunkt",
+   "Antall nye sykdomstilfeller i en befolkning per tidsenhet",
+   "Andelen av de syke som dør av sykdommen",
+   "Antall leveår som går tapt på grunn av sykdommen"
+  ],
+  "answer": 1,
+  "explanation": "Insidens er antall nye syke per tidsenhet, for eksempel per 1000 per år. Andelen som er syke på et tidspunkt er prevalens, dødelighet av sykdommen er letalitet, og tapte leveår er YLL.",
+  "source": "V M01-01 00:01:49"
+ },
+ {
+  "q": "En kommune registrerer at 12 % av innbyggerne har diabetes per 1. januar. Hvilket mål er dette?",
+  "options": [
+   "Insidens",
+   "Letalitet",
+   "YLD",
+   "Prevalens"
+  ],
+  "answer": 3,
+  "explanation": "Prevalens er andelen eller antallet som er syke i befolkningen på et gitt tidspunkt. Insidens gjelder bare nye tilfeller per tidsenhet, og letalitet er dødeligheten av sykdommen.",
+  "source": "V M01-01 00:02:00"
+ },
+ {
+  "q": "Ifølge elv-og-sjø-modellen: Hvilken sykdomstype gir typisk høyest prevalens når insidensen er den samme?",
+  "options": [
+   "En kronisk sykdom med lav dødelighet som sjelden blir helbredet",
+   "En akutt infeksjon med rask tilfriskning",
+   "En sykdom med høy letalitet der de fleste dør raskt",
+   "En kortvarig sykdom som behandles effektivt i løpet av dager"
+  ],
+  "answer": 0,
+  "explanation": "Prevalens-sjøen tømmes ved at folk blir friske eller dør. Ved kronisk sykdom med lav dødelighet skjer det sjelden, så prevalensen blir høy. Rask tilfriskning og høy letalitet tømmer begge sjøen raskt.",
+  "source": "V M01-01 00:02:30"
+ },
+ {
+  "q": "En ny behandling gjør at færre dør av en kronisk sykdom, mens antallet nye tilfeller per år er uendret. Hva skjer med prevalensen?",
+  "options": [
+   "Den synker fordi færre dør",
+   "Den er uendret fordi insidensen er uendret",
+   "Den øker fordi «sjøen» tømmes langsommere",
+   "Den synker fordi insidensen øker tilsvarende"
+  ],
+  "answer": 2,
+  "explanation": "Lavere letalitet betyr at de syke lever lenger med sykdommen, så flere er syke samtidig og prevalensen øker. Prevalens avhenger både av tilførsel (insidens) og av hvor raskt sjøen tømmes.",
+  "source": "V M01-01 00:02:30–00:02:47"
+ },
+ {
+  "q": "Hvilket sykdomsbyrdemål uttrykker år levd med helsetap eller funksjonstap?",
+  "options": [
+   "YLD",
+   "YLL",
+   "HLE",
+   "LE"
+  ],
+  "answer": 0,
+  "explanation": "YLD (Years Lived with Disability) måler år levd med helsetap. YLL måler leveår tapt ved for tidlig død, HLE er forventede friske leveår og LE er forventet levealder.",
+  "source": "V M01-01 00:03:12, lysark"
+ },
+ {
+  "q": "En sykdom gir i en befolkning 1200 YLL og 800 YLD. Hvor mange DALY tilsvarer dette?",
+  "options": [
+   "400",
+   "960 000",
+   "2000",
+   "1200"
+  ],
+  "answer": 2,
+  "explanation": "DALY = YLL + YLD = 1200 + 800 = 2000. DALY er en sum, ikke en differanse (400) eller et produkt (960 000), og det omfatter mer enn bare YLL.",
+  "source": "V M01-01 00:03:12, lysark"
+ },
+ {
+  "q": "Hva uttrykker HLE (Healthy Life Expectancy)?",
+  "options": [
+   "Forventet levealder ved fødsel",
+   "Forventede friske leveår",
+   "Summen av YLL og YLD",
+   "År tapt på grunn av for tidlig død"
+  ],
+  "answer": 1,
+  "explanation": "HLE er forventede friske leveår. Forventet levealder er LE, summen av YLL og YLD er DALY, og år tapt ved for tidlig død er YLL.",
+  "source": "V M01-01 00:03:12, lysark"
+ },
+ {
+  "q": "Et forskningsprosjekt vil synliggjøre byrden av ryggsmerter, som sjelden er dødelig. Hvilket mål fanger best opp denne byrden?",
+  "options": [
+   "YLL",
+   "Letalitet",
+   "LE",
+   "YLD"
+  ],
+  "answer": 3,
+  "explanation": "YLD fanger opp de plagsomme sykdommene som gir funksjonstap. YLL og letalitet fanger opp sykdommer som dreper, og vil derfor nesten ikke synliggjøre ryggsmerter.",
+  "source": "V M01-01 00:03:12; 00:17:08"
+ },
+ {
+  "q": "Hvordan har deltakelsen blant voksne i HUNT utviklet seg fra HUNT1 (1984–86) til HUNT4 (2017–19)?",
+  "options": [
+   "Den har vært stabil på rundt 90 %",
+   "Den har falt fra ca. 89 % til ca. 54 %",
+   "Den har økt fra ca. 54 % til ca. 89 %",
+   "Den har falt fra ca. 70 % til ca. 30 %"
+  ],
+  "answer": 1,
+  "explanation": "Deltakelsen falt fra 89,4 % i HUNT1 til 69,5 % i HUNT2 og rundt 54 % i HUNT3 og HUNT4. 70 % var nivået i HUNT2, ikke utgangspunktet.",
+  "source": "V M01-01 00:01:15, lysark"
+ },
+ {
+  "q": "Omtrent hva var forventet levealder i Norge i 2024?",
+  "options": [
+   "Ca. 85 år for kvinner og ca. 81–82 år for menn",
+   "Ca. 81 år for kvinner og ca. 85 år for menn",
+   "Ca. 90 år for kvinner og ca. 86 år for menn",
+   "Ca. 79 år for kvinner og ca. 75 år for menn"
+  ],
+  "answer": 0,
+  "explanation": "Lysarket oppgir ca. 85 år for kvinner og 81–82 år for menn. Kvinner lever lengst, så alternativet med byttede kjønn er feil.",
+  "source": "V M01-01 00:06:21, lysark"
+ },
+ {
+  "q": "Hvilken påstand om sammenhengen mellom økonomi og helse er riktig ifølge forelesningen?",
+  "options": [
+   "Levealderen øker lineært med BNP uansett nivå",
+   "I Norge øker lykke og livskvalitet fortsatt i takt med BNP",
+   "Økonomisk vekst er den eneste forklaringen på økt levealder",
+   "Levealderen stiger med økonomisk utvikling, men kurven flater ut blant rike land, og hvordan pengene fordeles betyr mye"
+  ],
+  "answer": 3,
+  "explanation": "Kurven flater ut blant rike land, og bruk og fordeling av ressursene er viktig. Norge har for lengst passert terskelen der lykke øker i takt med BNP.",
+  "source": "V M01-01 00:04:30–00:05:51"
+ },
+ {
+  "q": "Hva er i dag den hyppigste dødsårsaken i Norge?",
+  "options": [
+   "Hjerte- og karsykdom",
+   "Luftveissykdommer",
+   "Kreft",
+   "Demens"
+  ],
+  "answer": 2,
+  "explanation": "Kreft (ca. 27 %) har gått forbi hjerte- og karsykdom, som falt fra ca. 41 % til ca. 24 % av dødsfallene. Luftveissykdommer (ca. 10–11 %) og demens (ca. 7 %) ligger lavere.",
+  "source": "V M01-01 00:08:14–00:08:45"
+ },
+ {
+  "q": "Norge nådde målet om 25 % nedgang i dødelighet av ikke-smittsomme sykdommer (NCD) fra 2010 til 2020. Hva pekes på som hovedårsaken?",
+  "options": [
+   "Kunnskapsbasert folkehelsearbeid, for eksempel røykeloven",
+   "Nye, dyre kreftmedisiner",
+   "Genetisk screening av risikogrupper",
+   "Utbygging av private sykehus"
+  ],
+  "answer": 0,
+  "explanation": "Foreleseren peker på kunnskapsbasert folkehelsearbeid, med røykeloven som eksempel. Det er befolkningsrettet politikk og ikke enkeltbehandlinger eller private tilbud som trekkes frem.",
+  "source": "V M01-01 00:09:30–00:10:07"
+ },
+ {
+  "q": "Hvilken kreftform har høyest dødelighetsrate blant kvinner i Norge?",
+  "options": [
+   "Brystkreft",
+   "Kreft i lunge/luftrør",
+   "Tykktarmskreft",
+   "Kreft i bukspyttkjertelen"
+  ],
+  "answer": 1,
+  "explanation": "Lunge/luftrør har en rate på 34,3 per 100 000 hos kvinner, mot 22,0 for brystkreft. Brystkreft er en vanlig felle, men den ligger på andreplass.",
+  "source": "V M01-01 00:10:33, lysark"
+ },
+ {
+  "q": "Hvorfor har lungekreftdødeligheten falt hos menn, men ikke snudd tilsvarende hos kvinner?",
+  "options": [
+   "Kvinner har sterkere genetisk disposisjon for lungekreft",
+   "Lungekreftscreening tilbys bare menn",
+   "Røykeepidemien snudde tidligere hos menn enn hos kvinner",
+   "Kvinner får dårligere kreftbehandling"
+  ],
+  "answer": 2,
+  "explanation": "Forskjellen forklares med at røykeepidemien snudde tidligere hos menn, og dødeligheten ventes å snu også for kvinner. Gener, screening eller behandling trekkes ikke frem som forklaring.",
+  "source": "V M01-01 00:10:55–00:11:16"
+ },
+ {
+  "q": "Hvilken påstand om demens er riktig?",
+  "options": [
+   "Både insidensen og antallet med demens synker",
+   "Insidensen øker raskt i alle land",
+   "Prevalensen øker i alle aldersgrupper i England",
+   "Risikoen for hver enkelt faller, men antallet med demens øker fordi befolkningen eldes"
+  ],
+  "answer": 3,
+  "explanation": "Insidensen faller (Framingham: 3,6 til 2,0 per 100 fra 1980 til 2010) og prevalensen faller i England. Likevel ventes antallet å øke fra ca. 101 000 i 2020 til ca. 115 000 i 2025 fordi flere blir gamle.",
+  "source": "V M01-01 00:11:42–00:13:06"
+ },
+ {
+  "q": "Hvordan har antallet friske leveår etter fylte 70 år for menn utviklet seg?",
+  "options": [
+   "Det har falt fra ca. 12 til 8 år",
+   "Det har vært uendret på rundt 10 år",
+   "Det har økt fra ca. 4 til 6 år",
+   "Det har økt fra 8,0 år (1997) til ca. 12 år (2017)"
+  ],
+  "answer": 3,
+  "explanation": "Friske leveår etter 70 økte fra 8,0 år via 10,8 år til ca. 12 år. Det støtter at eldre er friskere enn før, så alternativene med fall eller stillstand er feil.",
+  "source": "V M01-01 00:14:04"
+ },
+ {
+  "q": "Hvilket mønster viser HUNT1 til HUNT4 for andelen som rapporterer dårlig helse?",
+  "options": [
+   "Kraftig bedring i de eldre aldersgruppene, mens det har blitt verre blant unge kvinner (f.eks. fra 7 % til 13 % blant 20–29 år)",
+   "Det har blitt verre i alle aldersgrupper",
+   "Det har blitt bedre i alle aldersgrupper og hos begge kjønn",
+   "Bedringen har skjedd bare blant de unge"
+  ],
+  "answer": 0,
+  "explanation": "Blant menn 60–69 år falt andelen fra 44 % til 24 %, mens den økte blant unge kvinner. Utviklingen går altså i motsatt retning for unge og eldre.",
+  "source": "V M01-01 00:15:54, lysark"
+ },
+ {
+  "q": "Hvilke to grupper utgjør de store bolkene av funksjonstap (YLD) i Norge?",
+  "options": [
+   "Kreft og hjerte- og karsykdom",
+   "Psykiske plager og kroniske smerter",
+   "Demens og diabetes",
+   "Infeksjoner og ulykkesskader"
+  ],
+  "answer": 1,
+  "explanation": "Psykiske plager, som er store allerede i ungdommen, og kroniske smerter, som øker med alderen, dominerer YLD. Kreft og hjerte- og karsykdom er de farlige sykdommene og gir mest YLL.",
+  "source": "V M01-01 00:17:08–00:17:31"
+ },
+ {
+  "q": "Hva er den hyppigste enkeltårsaken til helse- og funksjonstap i Norge?",
+  "options": [
+   "Depresjon",
+   "Hodepine",
+   "Ryggsmerter",
+   "Angst"
+  ],
+  "answer": 2,
+  "explanation": "Ryggsmerter er den hyppigste enkeltårsaken. Hodepine er vanlig, og angst og depresjon er viktige, men ingen av dem er størst som enkeltårsak.",
+  "source": "V M01-01 00:24:01"
+ },
+ {
+  "q": "Omtrent hvor stor andel av uførhetstilfellene kan tilskrives langvarig smerte?",
+  "options": [
+   "Ca. 50 %",
+   "Ca. 10 %",
+   "Ca. 25 %",
+   "Ca. 80 %"
+  ],
+  "answer": 0,
+  "explanation": "Lysarket oppgir at ca. 50 % av uførhetstilfellene skyldes langvarig smerte. Det understreker hvor stor samfunnsbyrde de plagsomme sykdommene gir.",
+  "source": "V M01-01 00:17:45, lysark"
+ },
+ {
+  "q": "Hvordan er forekomsten av moderat til sterk smerte i minst 6 måneder i Norge sammenlignet med nabolandene (Breivik et al. 2006)?",
+  "options": [
+   "Lavere enn i Danmark og Sverige",
+   "Omtrent lik i alle de nordiske landene",
+   "Høyere: ca. 30 % i Norge mot ca. 16–19 % i nabolandene",
+   "Høyest i Finland, med Norge som nummer to"
+  ],
+  "answer": 2,
+  "explanation": "Norge lå på ca. 30 %, mot Finland ca. 19 %, Sverige ca. 18 % og Danmark ca. 16 %. Norge skiller seg altså ut i negativ retning.",
+  "source": "V M01-01 00:18:48, lysark"
+ },
+ {
+  "q": "Omtrent hvor stor andel av jentene 13–19 år rapporterte angst- og depresjonssymptomer i Ung-HUNT4 (2017–19)?",
+  "options": [
+   "Ca. 16 %",
+   "Ca. 44 %",
+   "Ca. 21 %",
+   "Ca. 70 %"
+  ],
+  "answer": 1,
+  "explanation": "Andelen jenter økte fra ca. 21 % (1995–97) via ca. 26 % til ca. 44 %. Ca. 16 % er nivået for gutter i 2017–19, og 21 % var jentenes nivå i 1995–97.",
+  "source": "V M01-01 00:19:18, lysark"
+ },
+ {
+  "q": "Hvilken gruppe voksne kvinner har fortsatt høyest andel med depresjonssymptomer i HUNT4?",
+  "options": [
+   "Kvinner under 30 år",
+   "Kvinner 30–39 år",
+   "Kvinner 70–79 år",
+   "Kvinner over 80 år"
+  ],
+  "answer": 3,
+  "explanation": "Kvinner over 80 år ligger på ca. 17 %, muligens på grunn av fysisk sykdom og ensomhet. Unge kvinner har økt til over 10 %, mens kvinner 70–79 år har falt til ca. 7,5 %.",
+  "source": "V M01-01 00:21:08"
+ },
+ {
+  "q": "Hvordan har andelen med angstsymptomer blant kvinner under 30 år endret seg fra HUNT2 til HUNT4?",
+  "options": [
+   "Den har falt fra ca. 32 % til ca. 15 %",
+   "Den har vært uendret på rundt 15 %",
+   "Den har økt fra ca. 15 % til ca. 32 %",
+   "Den har økt fra ca. 4 % til ca. 10 %"
+  ],
+  "answer": 2,
+  "explanation": "Angst blant kvinner under 30 år økte fra ca. 15 % til ca. 32 %. Økningen fra ca. 4 % til over 10 % gjelder depresjon i samme gruppe, ikke angst.",
+  "source": "V M01-01 00:22:00, lysark"
+ },
+ {
+  "q": "Hva er riktig om sammenhengen mellom alder og dårlig livskvalitet i HUNT?",
+  "options": [
+   "I 1984 økte andelen med dårlig livskvalitet med alderen, mens de yngste i 2017 rapporterer mest dårlig livskvalitet",
+   "De eldste rapporterte mest dårlig livskvalitet både i 1984 og 2017",
+   "Det var ingen aldersforskjeller verken i 1984 eller 2017",
+   "Bildet har snudd bare hos menn"
+  ],
+  "answer": 0,
+  "explanation": "Mønsteret har snudd. Kvinner under 30 år økte fra ca. 16 % til ca. 23 %, og kvinner 80+ falt fra ca. 22 % til ca. 14 %. Samme vending ses hos menn.",
+  "source": "V M01-01 00:23:00–00:23:31"
+ },
+ {
+  "q": "Hva kjennetegner MUPS, og hvilken forståelsesmodell anbefales?",
+  "options": [
+   "Objektive funn uten subjektive plager; en biomedisinsk modell",
+   "Sjeldne tilstander med kjent genetisk årsak; en genetisk modell",
+   "Rent psykiatriske diagnoser; en psykologisk modell",
+   "Uttalte subjektive plager uten objektive funn; en biopsykososial modell"
+  ],
+  "answer": 3,
+  "explanation": "MUPS (f.eks. fibromyalgi, ME og irritabel tykktarm) er like vanlig årsak til fastlegebesøk som høyt blodtrykk. Årsakene er sammensatte og knyttet til livspåkjenninger, så en rent biologisk eller psykologisk modell blir for snever.",
+  "source": "V M01-01 00:24:30–00:25:25"
+ },
+ {
+  "q": "Hvilken av disse årsakene er mest distal i årsakskjeden fra samfunn til sykdom?",
+  "options": [
+   "Høyt kolesterol",
+   "Landets skatte- og fordelingspolitikk",
+   "Røyking",
+   "Fysisk inaktivitet"
+  ],
+  "answer": 1,
+  "explanation": "Distale årsaker ligger langt bak i kjeden på samfunnsnivå (politikk, økonomi, kultur). Kolesterol, røyking og inaktivitet er proksimale, individuelle faktorer nær sykdommen.",
+  "source": "V M01-02 00:02:22"
+ },
+ {
+  "q": "Hvilket spørsmål er et typisk «causes of incidence»-spørsmål i Geoffrey Roses forstand?",
+  "options": [
+   "Hvorfor fikk denne mannen hjerteinfarkt i går?",
+   "Hvorfor ligger hele blodtrykksfordelingen høyere hos statsansatte i London enn hos kenyanske nomader?",
+   "Hvilke gener gjorde denne pasienten sårbar for sykdom?",
+   "Hvorfor har denne pasienten høyere kolesterol enn broren sin?"
+  ],
+  "answer": 1,
+  "explanation": "Causes of incidence spør hvorfor sykdom eller risiko er hyppig i en hel befolkning, noe som krever sammenligning av populasjoner. De andre alternativene spør hvorfor enkeltindivider ble syke (causes of cases).",
+  "source": "V M01-02 00:03:36–00:04:00"
+ },
+ {
+  "q": "Hvilke metoder brukes typisk for å studere «causes of cases»?",
+  "options": [
+   "Sammenligning av hele populasjoner der alle er eksponert",
+   "Kvalitative intervjuer med politikere",
+   "Analyse av partiprogrammer etter Marmot-prinsippene",
+   "Kasus-kontroll- og kohortstudier med relativ risiko"
+  ],
+  "answer": 3,
+  "explanation": "Individuell sykdomsrisiko studeres med kasus-kontroll- og kohortstudier og relativ risiko. Sammenligning av populasjoner hører til causes of incidence.",
+  "source": "V M01-02 00:02:43, lysark 00:03:03"
+ },
+ {
+  "q": "Hvilket poeng er sentralt i Roses «Sick individuals and sick populations»?",
+  "options": [
+   "Selv full forståelse av hvorfor sykdom varierer mellom individer gir ikke nødvendigvis svar på hvorfor sykdommen er hyppig i befolkningen",
+   "Folkehelsen forbedres best ved å behandle høyrisikoindivider",
+   "Årsakene til individuell sykdom og til befolkningens sykdomsforekomst er alltid de samme",
+   "Befolkningens helse bestemmes først og fremst av genetikk"
+  ],
+  "answer": 0,
+  "explanation": "Rose viste at årsakene til at enkeltpersoner blir syke ikke nødvendigvis er de samme som gjør befolkningen syk. Derfor anbefaler han populasjonsstrategien fremfor bare høyrisikostrategien.",
+  "source": "V M01-02 00:03:42"
+ },
+ {
+  "q": "BMI-fordelingen i HUNT har flyttet seg mot høyere verdier fra HUNT1 til HUNT3 hos begge kjønn. Hvordan tolkes dette?",
+  "options": [
+   "Som et tegn på at flere har alvorlig sykdom",
+   "Som et resultat av bedre målemetoder",
+   "Som et fedmefremmende samfunn som påvirker hele befolkningen",
+   "Som at bare en liten høyrisikogruppe har lagt på seg"
+  ],
+  "answer": 2,
+  "explanation": "Når hele fordelingen forskyves, peker det på samfunnsforhold som alle er utsatt for, altså et fedmefremmende samfunn. Hvis bare en høyrisikogruppe hadde lagt på seg, ville bare halen av fordelingen endret seg.",
+  "source": "V M01-02 00:05:00"
+ },
+ {
+  "q": "Hva innebærer populasjonsstrategien i folkehelsearbeidet?",
+  "options": [
+   "Å flytte risikofordelingen i hele befolkningen i gunstig retning",
+   "Å identifisere og behandle bare høyrisikoindivider",
+   "Å screene alle for genetiske risikovarianter",
+   "Å behandle bare dem som allerede har utviklet sykdom"
+  ],
+  "answer": 0,
+  "explanation": "Populasjonsstrategien reduserer risikoen litt for alle ved å forskyve hele fordelingen. Det står i kontrast til høyrisikostrategien, som bare retter seg mot halen av fordelingen.",
+  "source": "V M01-02 00:05:27"
+ },
+ {
+  "q": "Hva trekkes frem som viktigste drivkraft bak at flere unge har psykiske plager?",
+  "options": [
+   "Kommersiell påvirkning fra matvareindustrien",
+   "Kommersiell påvirkning fra teknologiindustrien (sosiale medier)",
+   "Røykeloven",
+   "Fastlegeordningen"
+  ],
+  "answer": 1,
+  "explanation": "Foreleseren knytter økningen i psykiske plager hos unge til teknologiindustrien og sosiale medier. Matvareindustrien knyttes til fedme, og røykeloven til nedgang i hjerte- og karsykdom og kreft.",
+  "source": "V M01-02 00:20:32"
+ },
+ {
+  "q": "Hva er ifølge forelesningen den viktigste drivkraften bak økende sosial ulikhet i helse?",
+  "options": [
+   "Dårligere genetikk i lavere sosiale lag",
+   "Mangel på sykehus i distriktene",
+   "Økt røyking blant høyt utdannede",
+   "Politikk der skiftende regjeringer har akseptert økende sosiale og økonomiske forskjeller"
+  ],
+  "answer": 3,
+  "explanation": "Økende ulikhet forklares politisk, med aksept for større økonomiske forskjeller. Genetikk forklarer ikke sosiale trender, og røyking har falt i alle grupper.",
+  "source": "V M01-02 00:20:52"
+ },
+ {
+  "q": "Hva er et uttrykt formål i folkehelseloven § 1?",
+  "options": [
+   "Å sikre fritt sykehusvalg for alle",
+   "Å redusere kostnadene i spesialisthelsetjenesten",
+   "Å bidra til en samfunnsutvikling som fremmer folkehelse, herunder utjevner sosiale helseforskjeller",
+   "Å sikre at alle har tilgang til privat helseforsikring"
+  ],
+  "answer": 2,
+  "explanation": "§ 1 nevner eksplisitt utjevning av sosiale helseforskjeller og forebygging av psykisk og somatisk sykdom. Sykehusvalg, kostnader og forsikring er ikke en del av formålet.",
+  "source": "V M01-02 00:01:00, lysark"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE et av de åtte Marmot-prinsippene som partiprogrammene ble vurdert etter?",
+  "options": [
+   "Gi alle barn en god start i livet",
+   "Rettferdig sysselsetting og gode arbeidsvilkår",
+   "Økt konkurranse og fritt valg av private helsetjenester",
+   "Motvirke ekskludering og diskriminering"
+  ],
+  "answer": 2,
+  "explanation": "Marmot-prinsippene handler om sosial utjevning, blant annet god start i livet, utdanning, arbeid, levestandard, lokalsamfunn, forebygging, inkludering og bærekraft. Markedsliberalisering av helsetjenester er ikke ett av dem.",
+  "source": "V M01-02 00:06:32, lysark"
+ },
+ {
+  "q": "Hva betyr det at folkehelse beskrives som et komplekst ADAPTIVT system?",
+  "options": [
+   "At samfunnet tilpasser seg endringer, at forholdene varierer over tid og sted, og at det oppstår tilbakekoblinger",
+   "At mange faktorer virker samtidig og påvirker hverandre",
+   "At årsakssammenhengene er lineære og forutsigbare",
+   "At befolkningen tilpasser seg genetisk til miljøet"
+  ],
+  "answer": 0,
+  "explanation": "Adaptivt viser til tilpasning, variasjon og feedback. At mange faktorer påvirker hverandre beskriver det komplekse aspektet, og genetisk tilpasning har ingenting med begrepet å gjøre.",
+  "source": "V M01-02 00:07:22–00:09:01"
+ },
+ {
+  "q": "Hvilken påstand om folkehelse som komplekst system er riktig?",
+  "options": [
+   "Fordi systemet er komplekst, kan enkle politiske tiltak aldri ha stor effekt",
+   "Den enkle modellen der man sammenligner eksponerte og ikke-eksponerte strekker ikke til, men enkle grep som røykeloven kan likevel ha stor effekt",
+   "Årsakene er lette å påvise sikkert med enkle eksponeringsstudier",
+   "Systemtenkning betyr å konsentrere seg om individuelle livsstilsvalg"
+  ],
+  "answer": 1,
+  "explanation": "Kompleksiteten krever systemtenkning, men foreleseren understreker at røykeloven viser at enkle grep kan gi stor gevinst. Systemtenkning handler om samspill mellom mange forhold, ikke om å isolere individet.",
+  "source": "V M01-02 00:07:57–00:09:10"
+ },
+ {
+  "q": "Hva kjennetegner WHOs «Best buys» mot ikke-smittsomme sykdommer?",
+  "options": [
+   "Rabatterte legemidler til lav- og mellominntektsland",
+   "Investeringer i høyteknologiske sykehus",
+   "Kampanjer som skal styrke individuell motivasjon",
+   "Kostnadseffektive tiltak (≤ I$ 100 per unngått DALY) som regulerer tobakk, alkohol og kosthold gjennom pris, tilgjengelighet og reklame"
+  ],
+  "answer": 3,
+  "explanation": "Best buys er politikk som regulerer kommersielle aktører gjennom pris, tilgjengelighet, reklame og påvirkning. Det er ikke behandlingstiltak eller informasjonskampanjer rettet mot enkeltpersoner.",
+  "source": "V M01-02 00:09:52–00:10:10, lysark"
+ },
+ {
+  "q": "Hvilket av disse er tydeligst et eksempel på en kommersiell helsedeterminant?",
+  "options": [
+   "En persons arvelige anlegg for diabetes",
+   "Avstanden til nærmeste sykehus",
+   "Hvor lang konsultasjonstid fastlegen har",
+   "En brusprodusent som driver lobbyvirksomhet mot sukkeravgift og retter reklame mot barn"
+  ],
+  "answer": 3,
+  "explanation": "CDOH omfatter kommersielle aktørers påvirkning gjennom produkter, markedsføring og politisk påvirkning (lobbyisme). Arv, geografi og helsetjenestens organisering er andre typer determinanter.",
+  "source": "V M01-02 00:10:40–00:11:30"
+ },
+ {
+  "q": "Hva er kjernen i oppmerksomhetsøkonomien som beskrives i forelesningen?",
+  "options": [
+   "Å tilby gratis digitale tjenester av hensyn til folkehelsen",
+   "Å fange brukernes oppmerksomhet og data som grunnlag for inntjening",
+   "Å selge maskinvare som telefoner og nettbrett",
+   "Offentlig finansierte plattformer under demokratisk kontroll"
+  ],
+  "answer": 1,
+  "explanation": "Forretningsmodellen bygger på oppmerksomhet og data fra rundt 5 milliarder overvåkede brukere. Fem selskaper (Meta, Alphabet, Tencent, ByteDance og Sina) beskrives som kommersielle oppmerksomhetsmonopoler.",
+  "source": "V M01-02 00:12:23, lysark"
+ },
+ {
+  "q": "Hvilken forfatter er knyttet til begrepet «overvåkingskapitalismen»?",
+  "options": [
+   "Thomas Piketty",
+   "Yuval Noah Harari",
+   "Shoshana Zuboff",
+   "Jonathan Haidt"
+  ],
+  "answer": 2,
+  "explanation": "Zuboff har beskrevet overvåkingskapitalismen. Piketty viser at kapital samles på få hender, Harari beskriver en superoverklasse av milliardærer, og Haidt vil avslutte den telefonbaserte barndommen.",
+  "source": "V M01-02 00:16:16–00:16:43"
+ },
+ {
+  "q": "Hva viser NOU 2024: 20 om aktivitetene til barn 6–12 år fra 2013 til 2023?",
+  "options": [
+   "Andelen som leker utendørs ukentlig eller oftere falt fra 92 % til 73 %",
+   "Andelen som sykler eller skater økte fra 66 % til 91 %",
+   "Aktivitetsmønsteret var i hovedsak uendret",
+   "Bare lek i skog og natur gikk tilbake"
+  ],
+  "answer": 0,
+  "explanation": "Nesten alle aktiviteter gikk ned, for eksempel utendørs lek (92 % til 73 %), sykling/skating (91 % til 66 %) og fotball (69 % til 46 %). Alternativet om sykling har snudd tallene.",
+  "source": "V M01-02 00:14:00; V M01-03 00:15:42"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE ett av hovedpunktene i EUs Digital Services Act (DSA) slik det presenteres i forelesningen?",
+  "options": [
+   "Totalforbud mot all reklame på sosiale medier",
+   "Bekjempelse av desinformasjon",
+   "Ivaretakelse av brukerens autonomi (algoritmekontroll)",
+   "Åpenhet og rapportering av konsekvenser"
+  ],
+  "answer": 0,
+  "explanation": "DSA forbyr målrettet reklame basert på sensitive data, men ikke all reklame. De øvrige hovedpunktene er fjerning av ulovlig innhold, desinformasjon, algoritmekontroll og åpenhet.",
+  "source": "V M01-02 00:15:16, lysark"
+ },
+ {
+  "q": "Hvilke tiltak anbefalte U.S. Surgeon General i 2023 for å beskytte unge?",
+  "options": [
+   "Å fjerne aldersgrenser for å sikre lik digital tilgang",
+   "Å overlate ansvaret til teknologiselskapenes selvregulering",
+   "16-års aldersgrense, mobilforbud i skolen, stopp i misbruk av data og en styrket foreldrefunksjon",
+   "Gratis smarttelefoner til alle skolebarn"
+  ],
+  "answer": 2,
+  "explanation": "Anbefalingene gikk ut på å regulere Big Tech og beskytte unge, blant annet med aldersgrense og mobilforbud i skolen. Selvregulering og mer tilgang går i motsatt retning.",
+  "source": "V M01-02 00:14:51, lysark"
+ },
+ {
+  "q": "Hvor plasseres helsesystemet i modellen for sosiale helsedeterminanter?",
+  "options": [
+   "Som en strukturell determinant under sosioøkonomisk posisjon",
+   "Som et helseutfall",
+   "Utenfor modellen, fordi helsetjenester ikke påvirker ulikhet",
+   "Som en intermediær determinant, der lik tilgang kan bidra til å utjevne sosial ulikhet"
+  ],
+  "answer": 3,
+  "explanation": "Helsesystemet er en intermediær determinant sammen med materielle forhold, psykososiale faktorer, atferd og biologi. Sosioøkonomisk posisjon er strukturell og handler om utdanning, yrke og inntekt.",
+  "source": "V M01-02 00:18:37–00:19:22, lysark"
+ },
+ {
+  "q": "Hvilke faktorer inngår i «sosioøkonomisk posisjon» som strukturell determinant?",
+  "options": [
+   "Blodtrykk, kolesterol og KMI",
+   "Utdanning, yrke, inntekt, kjønn, etnisitet og sosial klasse",
+   "Røyking, alkohol og fysisk aktivitet",
+   "Søvn, stress og psykiske plager"
+  ],
+  "answer": 1,
+  "explanation": "Sosioøkonomisk posisjon handler om samfunnsmessig plassering. Kliniske mål, atferd og psykososiale faktorer hører til de intermediære determinantene.",
+  "source": "V M01-02 00:18:39, lysark"
+ },
+ {
+  "q": "En person veier 100 kg og er 1,80 m høy. Hva er KMI, og hvordan klassifiseres personen?",
+  "options": [
+   "Ca. 55, fedme",
+   "Ca. 31, fedme",
+   "Ca. 27, ikke fedme",
+   "Ca. 31, ikke fedme fordi grensen går ved 35"
+  ],
+  "answer": 1,
+  "explanation": "KMI = 100 / 1,80² = 100 / 3,24 ≈ 30,9, og fedme er definert som KMI ≥ 30. Ca. 55 får man hvis man deler på høyden uten å kvadrere den.",
+  "source": "Canvas: Avslutning; V M01-03 00:01:18"
+ },
+ {
+  "q": "Et blodtrykk er målt til 128/71 mmHg. Hva representerer tallet 128?",
+  "options": [
+   "Systolisk trykk, altså det høyeste trykket når hjertet trekker seg sammen og pumper blod ut",
+   "Diastolisk trykk, altså trykket mens hjertet hviler",
+   "Pulsen målt i slag per minutt",
+   "Gjennomsnittstrykket over en hel hjertesyklus"
+  ],
+  "answer": 0,
+  "explanation": "Det første tallet er systolisk blodtrykk, som er det høyeste trykket under hjertets sammentrekning. Det andre tallet (71) er diastolisk trykk.",
+  "source": "Canvas: Avslutning"
+ },
+ {
+  "q": "Hvordan har andelen menn med fedme utviklet seg fra HUNT1 til HUNT4?",
+  "options": [
+   "Fra 23 % til 8 %",
+   "Fra 8 % til 12 %",
+   "Fra 8 % til 23 %",
+   "Fra 13 % til 35 %"
+  ],
+  "answer": 2,
+  "explanation": "Andelen økte fra 8 % via 14 % og 21 % til 23 %, og rundt en firedel av befolkningen har nå fedme. 13 % var utgangsnivået for kvinner, og 35 % gjelder menn 40–49 år med bare grunnskole.",
+  "source": "V M01-03 00:01:18–00:02:21"
+ },
+ {
+  "q": "Hva er «blodtrykksparadokset» i HUNT-dataene?",
+  "options": [
+   "Blodtrykket økte samtidig som fedmen falt",
+   "Blodtrykket falt bare blant dem som brukte blodtrykksmedisin",
+   "Blodtrykket steg mest i de eldste aldersgruppene",
+   "Blodtrykket falt samtidig som fedmen økte, og sammenhengen mellom fedme og høyt blodtrykk ble svakere"
+  ],
+  "answer": 3,
+  "explanation": "Fedme øker vanligvis blodtrykket, men gjennomsnittlig blodtrykk falt likevel, også blant dem som aldri hadde brukt medisin. Fallet var størst hos de eldste.",
+  "source": "V M01-03 00:03:12–00:04:19"
+ },
+ {
+  "q": "Hva er riktig om utviklingen i totalkolesterol sammenlignet med blodtrykk?",
+  "options": [
+   "Andelen med høyt kolesterol har falt, og medikamentell behandling har trolig hatt langt større betydning enn for blodtrykket",
+   "Andelen med høyt kolesterol har økt i takt med fedmen",
+   "Medisiner forklarer bare ca. 20 % av kolesterolfallet, akkurat som for blodtrykket",
+   "Kolesterolet har bare falt hos menn"
+  ],
+  "answer": 0,
+  "explanation": "Andelen med totalkolesterol ≥ 5 har falt for hvert tiår hos begge kjønn, og her har medisiner trolig betydd mye. 20 %-tallet gjelder andelen av blodtrykksfallet som forklares med behandling.",
+  "source": "V M01-03 00:04:54–00:05:12"
+ },
+ {
+  "q": "Hvordan har dagligrøyking utviklet seg ifølge HUNT og Ung-HUNT?",
+  "options": [
+   "Kvinner fra 32 % til 19 %, og ungdom fra 12 % til 7 % i HUNT4",
+   "Menn fra 37 % til 14 % i HUNT4 (2017–19)",
+   "Dagligrøykingen blant ungdom har økt",
+   "Kvinner fra 32 % til 8 %, menn fra 37 % til 6 % og ungdom fra 12 % til 0,4 %"
+  ],
+  "answer": 3,
+  "explanation": "I HUNT4 røykte 8 % av kvinnene og 6 % av mennene daglig, og bare 0,4 % av ungdommene. 19 %, 14 % og 7 % er mellomnivåer fra HUNT3, ikke sluttnivåene.",
+  "source": "V M01-03 00:06:00–00:07:24"
+ },
+ {
+  "q": "Hvilken påstand om nikotinbruk blant ungdom i Ung-HUNT er riktig?",
+  "options": [
+   "Både daglig røyking og daglig snusing har falt",
+   "Daglig snusing har økt (fra 3 % til 8 %), men i sum er færre unge avhengige av nikotin",
+   "Snusen har erstattet røyken fullt ut, så nikotinavhengigheten er uendret",
+   "Røykingen har økt mens snusingen har falt"
+  ],
+  "answer": 1,
+  "explanation": "Daglig snusing økte, men røykingen falt så kraftig (fra 12 % til 0,4 %) at færre unge totalt er nikotinavhengige. Det motsier både at alt har falt og at avhengigheten er uendret.",
+  "source": "V M01-03 00:07:24–00:07:37"
+ },
+ {
+  "q": "Hva er anbefalingen for fysisk aktivitet hos voksne?",
+  "options": [
+   "60 minutter moderat aktivitet hver dag",
+   "Minst 30 minutter moderat aktivitet per uke",
+   "150–300 minutter moderat eller 75–150 minutter høy intensitet per uke, i tillegg til mindre stillesitting",
+   "10 000 skritt daglig som eneste mål"
+  ],
+  "answer": 2,
+  "explanation": "Voksenanbefalingen er 150–300 minutter per uke med moderat intensitet, 75–150 minutter med høy intensitet eller en kombinasjon. 60 minutter daglig er anbefalingen for barn.",
+  "source": "V M01-03 00:07:51, lysark"
+ },
+ {
+  "q": "Hvilket kostholdsmål var i tråd med målsettingen ifølge statusoversikten?",
+  "options": [
+   "Saltinntaket var redusert med 22 %",
+   "Fiskeinntaket hadde økt med 20 %",
+   "Tilsatt sukker var nede på 11 energiprosent",
+   "Mettet fett var nede på 12 energiprosent"
+  ],
+  "answer": 2,
+  "explanation": "Tilsatt sukker var på 11 E% i 2019, i tråd med målet. Saltinntaket er fortsatt betydelig høyere enn anbefalt, fiskeinntaket er lavere enn i 2015, og mettet fett går ikke i riktig retning.",
+  "source": "V M01-03 00:09:30–00:10:00, lysark"
+ },
+ {
+  "q": "Hva sier forelesningen om sammenhengen mellom alkohol og vold?",
+  "options": [
+   "Voldsomfanget er uavhengig av alkoholforbruket",
+   "Volden øker med forbruket og går ned når skjenketidene begrenses",
+   "Mest vold skjer på hverdager midt på dagen",
+   "Bare utøverne, ikke ofrene, er ofte alkoholpåvirket"
+  ],
+  "answer": 1,
+  "explanation": "Volden følger forbruket og reduseres når tilgjengeligheten begrenses. Ved skadelegevakten i Oslo skjedde over halvparten av voldsskadene blant menn i helgen, og 4 av 10 skader ble registrert mellom kl. 01 og 04. Både utøvere og ofre er ofte påvirket.",
+  "source": "V M01-03 00:11:12–00:12:18"
+ },
+ {
+  "q": "Hva står E for i CAGE-spørreskjemaet, og når tyder svarene på risiko for alkoholproblem?",
+  "options": [
+   "Eye-opener (alkohol om morgenen mot bakrus); ja på minst to av fire spørsmål",
+   "Excess (stort forbruk); ja på alle fire spørsmål",
+   "Eye-opener; ja på minst ett spørsmål",
+   "Emotional (følelsesmessige plager); ja på minst tre spørsmål"
+  ],
+  "answer": 0,
+  "explanation": "CAGE står for Cut, Annoyed, Guilty og Eye-opener, og ja på minst to spørsmål tyder på risiko. Grensen er altså verken ett eller tre spørsmål.",
+  "source": "V M01-03 00:13:52"
+ },
+ {
+  "q": "Hvilken påstand om skadelig innhold som barn og unge har sett på nett er riktig?",
+  "options": [
+   "Andelen som har sett hatmeldinger har gått ned siden 2022",
+   "Like mange gutter som jenter har sett innhold om å bli svært tynn",
+   "Under 10 % har sett skremmende innhold",
+   "40 % har sett innhold om å bli svært tynn, fordelt på 53 % av jentene og 27 % av guttene"
+  ],
+  "answer": 3,
+  "explanation": "Innhold om å bli svært tynn treffer særlig jenter. Hatmeldinger har økt med 6 prosentpoeng til 53 %, og 56 % har sett skremmende innhold.",
+  "source": "V M01-03 00:17:00, lysark"
+ },
+ {
+  "q": "Hva står B for i kampanjen «ABC for god psykisk helse»?",
+  "options": [
+   "Gjør noe sammen",
+   "Gjør noe meningsfylt",
+   "Gjør noe aktivt",
+   "Begrens skjermbruken"
+  ],
+  "answer": 0,
+  "explanation": "A er «gjør noe aktivt», B er «gjør noe sammen» og C er «gjør noe meningsfylt». Gode relasjoner gir tilhørighet, følelse av verdi og støtte, mens skjermbegrensning ikke er et av grepene.",
+  "source": "V M01-03 00:18:30"
+ },
+ {
+  "q": "Hva uttrykker The Inverse Care Law, formulert av Julian Tudor Hart i 1971?",
+  "options": [
+   "At helseressursene fordeles nøyaktig etter behov i offentlige systemer",
+   "At tilgangen til god helsehjelp har en tendens til å variere omvendt med behovet, og at problemet øker med markedsstyring",
+   "At de sykeste alltid bruker mest helsetjenester",
+   "At private helsetjenester reduserer sosiale forskjeller"
+  ],
+  "answer": 1,
+  "explanation": "Loven sier at tjenestene ofte blir best for dem som trenger dem minst, og at dette forsterkes jo mer betaling og marked det er i helsetjenesten. Private tjenester forsterker derfor problemet i stedet for å løse det.",
+  "source": "V M01-04 00:01:00–00:01:22"
+ },
+ {
+  "q": "Foreleseren argumenterer mot privat helseforsikring. Under hvilket argument hører påstanden om at «de med best økonomi, jobber og helse kjøper seg foran i køen»?",
+  "options": [
+   "Unødvendig",
+   "Dyrt",
+   "Dårlig",
+   "Urettferdig"
+  ],
+  "answer": 3,
+  "explanation": "Dette er urettferdighetsargumentet. «Unødvendig» viser til gode skattefinansierte tjenester, «dyrt» til forsikringsselskapet som et unødvendig mellomledd, og «dårlig» til svakere resultater på befolkningsnivå.",
+  "source": "V M01-04 00:03:15, lysark 00:02:54"
+ },
+ {
+  "q": "Omtrent hvor mye lenger lever norske menn med høyest inntekt enn menn med lavest inntekt (Kinge et al., JAMA 2019)?",
+  "options": [
+   "Ca. 3 år",
+   "Ca. 6 år",
+   "Ca. 13 år",
+   "Ca. 25 år"
+  ],
+  "answer": 2,
+  "explanation": "Forventet levealder var ca. 85 år mot ca. 71 år, og forskjellen oppgis som 13 år for menn. For kvinner er forskjellen ca. 10 år.",
+  "source": "V M01-04 00:04:37–00:04:52"
+ },
+ {
+  "q": "Hva viser HUNT3 om selvrapportert barndom og helse i voksen alder?",
+  "options": [
+   "Det er ingen tydelig sammenheng",
+   "Psykiske problemer forekommer hos under 10 % av dem med svært god barndom, mot over 60 % av dem med svært vanskelig barndom",
+   "Barndommen påvirker bare fysiske sykdommer",
+   "Barndommen påvirker ryggsmerter, men ikke psykisk helse"
+  ],
+  "answer": 1,
+  "explanation": "Barndommen har stor betydning for helsen, særlig for psykiske problemer. Den påvirker også kroniske ryggsmerter (ca. 33 % mot 57 %), fedme, astma og KOLS, så den gjelder både fysisk og psykisk helse.",
+  "source": "V M01-04 00:05:34–00:06:04, lysark"
+ },
+ {
+  "q": "Hvordan har utdanningsforskjellene i fedme blant 40–49-åringer utviklet seg fra HUNT1 til HUNT4?",
+  "options": [
+   "Forskjellene har økt; i HUNT4 hadde ca. 35 % av mennene med bare grunnskole fedme, mot ca. 18 % av dem med lang høyere utdanning",
+   "Forskjellene har forsvunnet",
+   "Høyt utdannede har nå mest fedme",
+   "Fedmen har falt i alle utdanningsgrupper"
+  ],
+  "answer": 0,
+  "explanation": "Fedme har økt i alle grupper, men mest blant lavt utdannede, så forskjellene har blitt større. Lav utdanning henger ofte sammen med lav inntekt og lav yrkesstatus.",
+  "source": "V M01-04 00:06:30–00:06:49"
+ },
+ {
+  "q": "Hva viser blodtrykksdataene om helsetjenestens rolle for sosial ulikhet?",
+  "options": [
+   "De sosiale forskjellene i høyt blodtrykk har økt",
+   "Høyt utdannede har størst effekt av blodtrykksbehandling",
+   "Nedgangen gjelder bare personer med høy utdanning",
+   "Både forekomsten og de sosiale forskjellene har gått ned, og lavt utdannede har bedre effekt av behandling, forutsatt lik tilgang"
+  ],
+  "answer": 3,
+  "explanation": "Blant kvinner over 40 år falt andelen med høyt blodtrykk fra ca. 62 % mot 47 % (HUNT1) til ca. 33 % mot 25 % (HUNT4). Lavt utdannede har bedre effekt av behandlingen, så lik tilgang kan utjevne forskjellene.",
+  "source": "V M01-04 00:07:21–00:08:08"
+ },
+ {
+  "q": "Hvor ses tydeligst sosial ulikhet i bruk av helsetjenester i Norge?",
+  "options": [
+   "Akuttinnleggelser på sykehus",
+   "Tilgang til fastlege",
+   "Tannlegebesøk blant eldre: ca. 87 % med høy utdanning mot ca. 53 % med grunnskole i alderen 75–85 år",
+   "Tannlegebesøk i arbeidsfør alder"
+  ],
+  "answer": 2,
+  "explanation": "Blant eldre er det betydelig ulikhet i tannlegebruk, og pris spiller trolig en rolle. I arbeidsfør alder er det ingen sosial ulikhet, og fastlege og akuttbehandling beskrives som relativt rettferdig.",
+  "source": "V M01-04 00:09:37–00:09:51"
+ },
+ {
+  "q": "Høyt utdannede får mer tid og flere laboratorietester hos fastlegen, selv om lavt utdannede er sykere. Hvilken type årsak til ulik tilgang er dette?",
+  "options": [
+   "En kulturell årsak, altså noe som skjer inne i tjenesten, ofte utilsiktet",
+   "En strukturell årsak, knyttet til finansiering og egenbetaling",
+   "En genetisk årsak",
+   "En kommersiell helsedeterminant"
+  ],
+  "answer": 0,
+  "explanation": "Kulturelle årsaker handler om praksis inne i tjenesten, som ikke er tilsiktet. Strukturelle årsaker gjelder organisering og finansiering, for eksempel offentlig finansiering mot egenbetaling.",
+  "source": "V M01-04 00:10:19–00:11:44"
+ },
+ {
+  "q": "Hvilken del av helsetjenesten beskrives som relativt rettferdig når det gjelder tilgang?",
+  "options": [
+   "Tannlegetjenester for eldre",
+   "Allmennlege, særlig etter innføringen av fastlegeordningen",
+   "Ressursbruken på offentlige sykehus",
+   "Tjenester finansiert av privat helseforsikring"
+  ],
+  "answer": 1,
+  "explanation": "Allmennlegetjenesten med fastlegeordningen og akuttbehandling med gratis innleggelse beskrives som relativt rettferdig. Tannlegebruk blant eldre og ressursbruk på sykehus viser derimot tegn til ulikhet.",
+  "source": "V M01-04 00:08:40–00:09:04"
+ }
+]

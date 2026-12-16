@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hofmann problematiserer utsagnet «Det er ikke våpen som dreper folk, det er folk som dreper folk». Hva er hovedpoenget hans?",
+  "options": [
+   "At våpen er verdinøytrale fordi de også kan brukes som hammer",
+   "At det er brukeren alene som bærer det moralske ansvaret",
+   "At funksjonen har en innebygd formålstjenlighet, og at det dermed ligger en verdi i selve teknologien",
+   "At våpen bør reguleres strengere enn annen teknologi"
+  ],
+  "answer": 2,
+  "explanation": "Hofmann bruker eksempelet til å vise at funksjonen allerede har en formålstjenlighet, og at teknologien derfor ikke er verdifri. Bruker man våpenet som hammer, endres funksjonen fullstendig, så dette viser ikke at våpen er nøytrale.",
+  "source": "V M10-01 00:00:46–00:01:13"
+ },
+ {
+  "q": "Hvis man legger verdinøytralitetstesen til grunn, hvor ligger da de etiske spørsmålene?",
+  "options": [
+   "Bare i hvordan mennesker bruker teknologien",
+   "Først og fremst i designvalg og målemetoder",
+   "I hvilke valg teknologien gjør mulige eller umulige",
+   "I teknologien selv, uavhengig av brukeren"
+  ],
+  "answer": 0,
+  "explanation": "Ifølge verdinøytralitetstesen er teknologi et nøytralt middel for mål som mennesker definerer, og da handler etikken bare om bruken. Design, målemetoder og hvilke valg teknologien muliggjør, er etiske spørsmål først under verdiladethetstesen.",
+  "source": "V M10-01 00:01:30; Canvas: Hva gjør teknologi med oss?"
+ },
+ {
+  "q": "Hvilken formulering uttrykker best verdiladethetstesen?",
+  "options": [
+   "Teknologi er et middel til mål som er definert utenfra av mennesker",
+   "Teknologi er verdifri helt til den blir tatt i bruk",
+   "Teknologi fører alltid til bedre etiske valg",
+   "Teknologi er uvegerlig bundet til verdier, slik at verdiene «kleber ved» teknologien"
+  ],
+  "answer": 3,
+  "explanation": "Verdiladethetstesen sier at verdier er uløselig knyttet til teknologien. De to første alternativene beskriver verdinøytralitetstesen, og testen sier ingenting om at teknologi alltid gir gode valg.",
+  "source": "V M10-01 00:01:47"
+ },
+ {
+  "q": "Hvilken påstand om verdiladethetstesen er i tråd med modulen?",
+  "options": [
+   "Den innebærer at teknologi alltid fører til gode etiske valg",
+   "Den innebærer at verdier følger med i design, datainnsamling, algoritmeutvikling og implementering, enten vi erkjenner det eller ikke",
+   "Den er først og fremst et argument mot å ta i bruk ny teknologi",
+   "Den innebærer at mennesker bruker teknologien uten selv å bli påvirket av den"
+  ],
+  "answer": 1,
+  "explanation": "Modulen understreker at hvert valg i utvikling og innføring gjenspeiler mål, metrikker og normer. Dette er en påminnelse om at verdier alltid er med, ikke et argument mot teknologi, og det betyr heller ikke at teknologien alltid gir gode valg.",
+  "source": "Canvas: Avslutning"
+ },
+ {
+  "q": "Stråleterapi, kjemoterapi og immunterapi mot kreft brukes av Hofmann som eksempel på at teknologi …",
+  "options": [
+   "synliggjør verdier",
+   "frembringer verdier",
+   "skjuler verdier",
+   "utfordrer verdier"
+  ],
+  "answer": 1,
+  "explanation": "At teknologi kan redde liv, er eksempelet på at den frembringer verdier. Hofmann kaller dette åpenbart og forholdsvis trivielt, mens synliggjøring handler om regnestykker som avslører hvilke verdier vi faktisk legger til grunn.",
+  "source": "V M10-01 00:03:05; lysark"
+ },
+ {
+  "q": "Veisikringstiltak gjennomføres hvis de redder liv og ikke koster mer enn et gitt beløp. Hvilken måte å påvirke verdier på illustrerer dette?",
+  "options": [
+   "Teknologi fremmer valgmulighet",
+   "Teknologi forandrer og former verdier",
+   "Teknologi synliggjør verdier, fordi man kan regne baklengs til hva samfunnet mener et liv er verdt",
+   "Teknologi frembringer verdier"
+  ],
+  "answer": 2,
+  "explanation": "Kostnadsgrensen gjør det mulig å regne ut hvilken verdi samfunnet faktisk setter på et menneskeliv, og det er å synliggjøre verdier. Poenget er ikke at tiltaket redder liv (frembringer), men at regnestykket avslører verdien vi tillegger livet.",
+  "source": "V M10-01 00:03:38"
+ },
+ {
+  "q": "Ifølge lysarket (Nasjonalt Kunnskapssenter for helsetjenesten, 2012) aborteres 10–20 friske fostre for å oppdage 88 fostre med Downs syndrom. Hvor mange friske fostre tilsvarer dette per oppdaget tilfelle?",
+  "options": [
+   "0,11–0,23",
+   "1,1–2,3",
+   "4,4–8,8",
+   "0,01–0,02"
+  ],
+  "answer": 0,
+  "explanation": "10/88 ≈ 0,11 og 20/88 ≈ 0,23. Alternativ C er det omvendte forholdet (88/20 og 88/10), og B er feil med en faktor 10.",
+  "source": "lysark (V M10-01 00:03:28)"
+ },
+ {
+  "q": "Debatten om genredigering blir ofte et spørsmål om man er «for eller mot» teknologien, i stedet for når den er riktig å bruke og hva den skal brukes til. Hva illustrerer dette ifølge Hofmann?",
+  "options": [
+   "At teknologi frembringer verdier",
+   "At teknologi fremmer innovasjon",
+   "At teknologi utfordrer verdier",
+   "At teknologi skjuler verdier"
+  ],
+  "answer": 3,
+  "explanation": "Det er lettere å diskutere teknologien enn verdiene, og teknologien brukes derfor ofte til å skjule eller unngå verdispørsmål. Genredigering kan også utfordre verdier, men poenget med «for eller mot»-debatten er at verdispørsmålene forsvinner.",
+  "source": "V M10-01 00:04:39–00:05:12"
+ },
+ {
+  "q": "Hvordan forklarer Hofmann at teknologi forandrer og former verdiene våre?",
+  "options": [
+   "Teknologien gir nye muligheter som skaper nye ønsker og preferanser, og dermed endres verdiene",
+   "Teknologien tvinger fram regnestykker som avslører hva vi verdsetter",
+   "Teknologien redder liv som ellers ville gått tapt",
+   "Teknologien gjør det lettere å diskutere verdier enn teknikk"
+  ],
+  "answer": 0,
+  "explanation": "Mulighetene skaper ønsker og preferanser, og det endrer verdiene våre. Regnestykker hører til synliggjøring, og det er omvendt av alternativ D: det er teknologien som er lettest å diskutere.",
+  "source": "V M10-01 00:05:21–00:05:30"
+ },
+ {
+  "q": "Fosterdiagnostikk og muligheten til å redde ekstremt for tidlig fødte barn aktualiserer spørsmålet «Er et foster en person?». Hva er dette et eksempel på?",
+  "options": [
+   "At teknologi synliggjør verdier",
+   "At teknologi skjuler verdier",
+   "At teknologi utfordrer verdier",
+   "At teknologi frembringer verdier"
+  ],
+  "answer": 2,
+  "explanation": "Når teknologien reiser grunnleggende filosofiske spørsmål, for eksempel om moralsk status og hvem som har rett til å leve, utfordrer den verdier. Synliggjøring gjelder regnestykker som avslører verdier vi allerede legger til grunn.",
+  "source": "V M10-01 00:05:44–00:05:50"
+ },
+ {
+  "q": "Hvilke tre verdier fremmer teknologi særlig ifølge Hofmann?",
+  "options": [
+   "Rettferdighet, solidaritet og likeverd",
+   "Valgmulighet; økt funksjon og kontroll; opplysning, innovasjon og fremskritt",
+   "Pasientsikkerhet, overlevelse og livskvalitet",
+   "Autonomi, ikke-skade og velgjørenhet"
+  ],
+  "answer": 1,
+  "explanation": "Hofmann nevner valgmulighet, økt funksjon og kontroll samt opplysning, innovasjon og fremskritt. Alternativ C er verdier teknologi kan realisere som middel, og D er klassiske medisinsk-etiske prinsipper.",
+  "source": "V M10-01 00:06:47–00:07:25"
+ },
+ {
+  "q": "Hva er Hofmanns poeng når han sier at teknologi fremmer verdien «valgmulighet»?",
+  "options": [
+   "Flere valgmuligheter er alltid et gode for pasienten",
+   "Teknologien har en iboende preferanse for at vi skal velge",
+   "Flere valgmuligheter gjør etiske vurderinger mindre nødvendige",
+   "Valgmulighet oppfattes ofte som et gode i seg selv, men behøver ikke være det, og det er vi som tillegger teknologien slike verdier"
+  ],
+  "answer": 3,
+  "explanation": "Hofmann påpeker at valgmulighet ofte blir sett på som et gode i seg selv, selv om den ikke behøver å være det, og at det er vi som tillegger teknologien verdien. Derfor er det feil å si at valg «alltid» er et gode.",
+  "source": "V M10-01 00:06:52, 00:07:25"
+ },
+ {
+  "q": "Hvilket spørsmål mener Hofmann vi bør stille ved all bruk av teknologi, fra mobiltelefon til avansert helseteknologi?",
+  "options": [
+   "Hvilke verdier står på spill, og hvilken rolle spiller teknologien i bruken og utviklingen av våre verdier, individuelt og i samfunnet?",
+   "Er teknologien kostnadseffektiv sammenlignet med alternativene?",
+   "Er dette den nyeste teknologien som finnes?",
+   "Har teknologien høy nok sensitivitet og spesifisitet?"
+  ],
+  "answer": 0,
+  "explanation": "Dette er Hofmanns hovedspørsmål etter gjennomgangen av «verdispillet». Kostnad, nyhet og testegenskaper er tekniske spørsmål som ikke fanger hvordan teknologien påvirker verdiene våre.",
+  "source": "V M10-01 00:08:10"
+ },
+ {
+  "q": "I forelesningen om teknologi som middel og mål svarer Hofmann på om teknologien brukes til beste for folk eller definerer hva som er bra for oss. Hva er svaret hans?",
+  "options": [
+   "Teknologien bare virkeliggjør målene våre",
+   "Teknologien frembringer, skjuler og utfordrer verdier",
+   "Teknologien virkeliggjør målene våre, former målene våre og blir selv vårt mål",
+   "Teknologien erstatter, automatiserer og effektiviserer"
+  ],
+  "answer": 2,
+  "explanation": "Svaret har tre deler: teknologien er middel, verdiformer og mål i seg selv. Alternativ B blander inn noen av de seks måtene fra den første forelesningen, og A tar bare med middelrollen.",
+  "source": "V M10-02 00:00:14–00:00:30"
+ },
+ {
+  "q": "Diabetessensorer og insulinpumper brukes som eksempel på at teknologi som middel kan øke …",
+  "options": [
+   "pasientsikkerhet",
+   "overlevelse",
+   "funksjonsevne",
+   "selvbestemmelse og kontroll"
+  ],
+  "answer": 3,
+  "explanation": "Diabetessensorer og insulinpumper gir pasienten mer kontroll over eget liv. Eksempelet på pasientsikkerhet er infusjonspumper med alarm, og eksemplene på funksjonsevne er proteser og cochleaimplantat.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "At bestemte bil- eller telefonmerker gir status, med eller uten sammenheng med funksjonen, er et eksempel på at teknologi …",
+  "options": [
+   "gir verdi gjennom sin funksjon",
+   "tillegges verdi",
+   "styrer våre verdier",
+   "fremmer verdier ved å gjøre data til en ressurs"
+  ],
+  "answer": 1,
+  "explanation": "Status knyttet til merke er verdi som vi tillegger teknologien, ikke verdi den gir gjennom sin funksjon. At data blir en ressurs er Hofmanns eksempel på at digitalisering fremmer verdier.",
+  "source": "V M10-02 00:02:31"
+ },
+ {
+  "q": "Hofmann beskriver flere nivåer der teknologi er verdivirksom. Hvilket nivå er mest skjult og utilsiktet?",
+  "options": [
+   "Teknologien styrer verdiene våre, slik at middelet oppfattes som et mål i seg selv",
+   "Teknologien gir verdi gjennom sin funksjon",
+   "Teknologien fremmer verdier, for eksempel ved at data blir en verdifull ressurs",
+   "Teknologien realiserer pasientsikkerhet gjennom alarmsystemer"
+  ],
+  "answer": 0,
+  "explanation": "De første nivåene, som å gi verdi gjennom funksjon, er ofte åpne og tilsiktede. At teknologien styrer verdiene våre, er det mest skjulte og utilsiktede nivået.",
+  "source": "V M10-02 00:02:56–00:03:08"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE en av mekanismene Hofmann bruker for å beskrive teknologi som verdiformer?",
+  "options": [
+   "Teknologisk imperativ",
+   "Verdinøytralisering av klinisk praksis",
+   "Kobling av bør til er",
+   "Teknomoralsk endring"
+  ],
+  "answer": 1,
+  "explanation": "De seks mekanismene er føringer for rasjonalitet, styring av hva som teller, teknologisk imperativ, definisjon av godt og vondt, kobling av bør til er og teknomoralsk endring. «Verdinøytralisering» strider mot hele poenget om at teknologien former verdier.",
+  "source": "V M10-02 00:03:34"
+ },
+ {
+  "q": "Hva kaller Hofmann samlebåndseffektivitet i helsetjenesten, der pasienten ikke alltid føler seg sett eller forstått?",
+  "options": [
+   "Teknomoralsk endring",
+   "Kunnskapens imperativ",
+   "Industriell rasjonalitet",
+   "Mulighetens imperativ"
+  ],
+  "answer": 2,
+  "explanation": "Industriell rasjonalitet er en av føringene teknologien legger på rasjonaliteten, illustrert med Kjell Aukrusts samlebåndstegning. Kunnskapens og mulighetens imperativ er tanketilbøyeligheter, ikke effektivitetslogikk.",
+  "source": "V M10-02 00:04:18, 00:06:26"
+ },
+ {
+  "q": "Hvilken beskrivelse passer best på reduksjonisme slik Hofmann bruker begrepet?",
+  "options": [
+   "Å redusere antallet unødvendige undersøkelser",
+   "At beslutninger tas på grunnlag av klinikerens magefølelse",
+   "Å forenkle pasientforløp for å spare ressurser",
+   "At mennesket reduseres til organer, funksjoner og målbare deler, og at helheten antas å være summen av delene"
+  ],
+  "answer": 3,
+  "explanation": "Reduksjonisme betyr å se pasienten som målbare bestanddeler («Jeg er ikke en kneskål»), mens mennesker opplever seg selv som mer enn summen av delene. Det handler ikke om å redusere antall undersøkelser eller om ressursbruk.",
+  "source": "V M10-02 00:05:26; lysark"
+ },
+ {
+  "q": "Hvorfor får pasienter med kroniske smerter ofte lavere status enn pasienter med funn på MR eller CT?",
+  "options": [
+   "Fordi smerte ikke kan måles objektivt",
+   "Fordi kroniske smerter sjelden gir funksjonstap",
+   "Fordi kroniske smerter har lav prevalens",
+   "Fordi smertebehandling er dyrere enn kirurgi"
+  ],
+  "answer": 0,
+  "explanation": "Det som kan måles, får stor betydning, og smerte mangler objektive mål. Dette er et uttrykk for reduksjonisme. Kroniske smerter kan gi betydelig funksjonstap og er ikke sjeldne.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "«Bare det som kan telles, teller. Det som kan måles, blir mål.» Hvilket eksempel illustrerer dette best?",
+  "options": [
+   "Proteser gir bedre funksjonsevne",
+   "Pasienter forventer MR selv ved enkle ryggplager",
+   "Redusert svulststørrelse etter kjemoterapi blir et mål i seg selv, selv om det ikke nødvendigvis henger sammen med smerter, funksjon eller dødelighet",
+   "Robotkirurgi gir status til fagområdet"
+  ],
+  "answer": 2,
+  "explanation": "Svulststørrelse er Hofmanns eksempel på at det målbare blir selve målet. Forventning om MR er teknomoralsk endring, og proteser er teknologi som middel.",
+  "source": "V M10-02 00:07:05–00:07:40"
+ },
+ {
+  "q": "En KOLS-pasient følges opp nesten bare med spirometri, mens hvordan hun fungerer i hverdagen knapt blir diskutert. Hvilken mekanisme er dette best eksempel på?",
+  "options": [
+   "Teknologisk imperativ",
+   "Teknologien styrer hva som teller",
+   "Tilfeldige funn",
+   "Teknomoralsk endring"
+  ],
+  "answer": 1,
+  "explanation": "Pasientforløpet organiseres rundt det målbare (spirometri), selv om funksjon i hverdagen kan være en viktigere helseindikator. Det teknologiske imperativet handler om å bruke teknologi fordi den finnes, ikke om hvilke mål som får vekt.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilket av følgende er IKKE et kjennetegn ved det teknologiske imperativet slik Hofmann beskriver det?",
+  "options": [
+   "Det er vanskelig å motstå teknologibruk",
+   "Det er vanskelig å la være å endre atferd og vaner",
+   "Vi søker teknologiske løsninger også på problemer teknologien selv har skapt",
+   "Ny teknologi tas bare i bruk når effekten på dødelighet og sykelighet er dokumentert"
+  ],
+  "answer": 3,
+  "explanation": "Det teknologiske imperativet er presset om å bruke teknologi fordi den finnes, og robotkirurgi ble for eksempel innført før effekten var vist. De tre andre alternativene er Hofmanns egne kjennetegn.",
+  "source": "V M10-02 00:08:39–00:10:08"
+ },
+ {
+  "q": "Hva er hovedpoenget i Maskells (BMJ 2018) utsagn «the more we image, the more we will find»?",
+  "options": [
+   "Mer bildediagnostikk gir alltid bedre helse",
+   "Bildeteknologien har for lav sensitivitet",
+   "Jo mer vi avbilder, jo mer finner vi. Noe av det hjelper pasienten, men mye gjør det ikke",
+   "Bildediagnostikk bør erstatte anamnese"
+  ],
+  "answer": 2,
+  "explanation": "Sitatet fortsetter med «some of it will help … but much of it won't» og kritiserer «scan because you can». Problemet er altså for mange funn, ikke for lav sensitivitet.",
+  "source": "lysark (V M10-02 00:12:48)"
+ },
+ {
+  "q": "Hva bruker Hofmann robotkirurgi som eksempel på?",
+  "options": [
+   "At teknologi kan innføres lenge før effekt på dødelighet eller sykelighet er vist, drevet av teknologitro og status",
+   "At teknologi definerer hva som er sykdom",
+   "Teknomoralsk endring i synet på privatliv",
+   "At høyteknologiske fag har lav prestisje"
+  ],
+  "answer": 0,
+  "explanation": "Robotkirurgi illustrerer sterk tro på og håp til teknologi uten dokumentert effekt. Høyteknologiske fag har høy prestisje, ikke lav.",
+  "source": "V M10-02 00:10:08–00:10:30"
+ },
+ {
+  "q": "En pasient med lette ryggsmerter spør «Kan dere ikke bare ta en MR?», og legen henviser selv om svaret ikke vil endre behandlingen. Hvilket fenomen beskrives best?",
+  "options": [
+   "Reduksjonisme",
+   "Biomarkørbasert diagnostikk",
+   "Industriell rasjonalitet",
+   "Det teknologiske imperativet"
+  ],
+  "answer": 3,
+  "explanation": "Pasientpress og «scan because you can» er typiske uttrykk for det teknologiske imperativet: teknologien brukes fordi den finnes. Reduksjonisme handler om hvordan pasienten blir forstått, ikke om presset for å bruke en undersøkelse.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Weber et al. (2017) undersøkte pasienter med degenerative forandringer i nakken. Hvor stor andel ville la seg operere ved funn på MR, selv med få eller ingen symptomer?",
+  "options": [
+   "Ca. 25 %",
+   "47 %",
+   "Ca. to tredjedeler",
+   "88 %"
+  ],
+  "answer": 1,
+  "explanation": "47 % ville la seg operere på grunnlag av MR-funn. «Ca. to tredjedeler» er andelen som trodde MR var viktigere enn anamnese og klinisk undersøkelse.",
+  "source": "V M10-02 00:11:26; lysark"
+ },
+ {
+  "q": "Hva mente omtrent to tredjedeler av pasientene i studien til Weber et al. (2017)?",
+  "options": [
+   "At MR var viktigere enn anamnese og klinisk undersøkelse for å avgjøre om kirurgi var indisert",
+   "At de ikke ville la seg operere uansett MR-funn",
+   "At MR ga for mange tilfeldige funn",
+   "At legens kliniske skjønn var viktigere enn MR"
+  ],
+  "answer": 0,
+  "explanation": "Funnet viser sterk teknologitro: bildet ble vurdert høyere enn sykehistorie og klinisk undersøkelse. Alternativ D er det motsatte av funnet.",
+  "source": "V M10-02 00:11:43"
+ },
+ {
+  "q": "Hvilken tanketilbøyelighet kaller Hofmann «kunnskapens imperativ»?",
+  "options": [
+   "«Scan because you can»",
+   "Å vite er bedre enn ikke å vite",
+   "Nyere er bedre enn eldre",
+   "Avansert er bedre enn enkelt"
+  ],
+  "answer": 1,
+  "explanation": "Kunnskapens imperativ er antakelsen om at det alltid er bedre å vite. «Scan because you can» er mulighetens imperativ, og de to siste er egne tanketilbøyeligheter.",
+  "source": "V M10-02 00:12:17"
+ },
+ {
+  "q": "Hva menes med «boys and toys»-effekten?",
+  "options": [
+   "At menn bruker mer helseteknologi enn kvinner",
+   "At forbrukerelektronikk driver innovasjon i medisinen",
+   "At barn er mer utsatt for stråling fra bildediagnostikk",
+   "Fascinasjon for avansert teknologi som kan føre til bruk uten effekt eller med skade"
+  ],
+  "answer": 3,
+  "explanation": "Hofmann bruker uttrykket om fascinasjonen for avansert teknologi som tanketilbøyelighet. Det handler ikke om kjønnsforskjeller i forbruk eller om strålerisiko.",
+  "source": "V M10-02 00:13:14"
+ },
+ {
+  "q": "En pasient ser røntgenbildet av kneet sitt og begynner å forestille seg smertene som «bein mot bein». Hvilken av Hofmanns fire måter teknologi skaper sykdom på passer best?",
+  "options": [
+   "Sykdommens bestanddeler er teknologisk definert",
+   "Teknologi styrer hvordan vi opplever sykdom",
+   "Kunnskap om sykdom er gitt av teknologi",
+   "Teknologisk praksis bestemmer hva som er sykdom"
+  ],
+  "answer": 1,
+  "explanation": "Røntgenbilder påvirker hvordan man forestiller seg smerter i tarm eller kne, og det er måte 4: opplevelse. Praksis-punktet handler om at det vi kan behandle, blir til sykdom.",
+  "source": "V M10-02 00:15:04"
+ },
+ {
+  "q": "At sykdomsgrenser, for eksempel for kolesterol, ofte endres i takt med teknologisk sensitivitet heller enn med pasientenes opplevelse, illustrerer at …",
+  "options": [
+   "sykdommens bestanddeler er molekyler og celler",
+   "det vi kan behandle, blir til sykdom",
+   "kunnskapen om sykdom er gitt av teknologi",
+   "teknologi styrer hvordan vi opplever sykdom"
+  ],
+  "answer": 2,
+  "explanation": "Endepunkter som blodtrykk og kolesterolnivå, og grensene for dem, er teknologisk gitt kunnskap. Opplevelsespunktet handler om pasientens forestillinger, ikke om hvor grensene trekkes.",
+  "source": "V M10-02 00:13:47; Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilket måleinstrument gjør osteoporose til en teknologisk muliggjort diagnose?",
+  "options": [
+   "DXA-skanner",
+   "Spirometer",
+   "EKG",
+   "Blodtrykksmåler"
+  ],
+  "answer": 0,
+  "explanation": "Osteoporose defineres gjennom beintetthet målt med DXA og terskelverdier. Blodtrykksmåleren er instrumentet bak hypertensjon, og spirometer brukes ved KOLS.",
+  "source": "Kompendium/quiz: Teknologi skaper sykdom"
+ },
+ {
+  "q": "Hvilket eksempel viser at teknologi definerer sykdom, og ikke bare behandler den?",
+  "options": [
+   "Gips ved beinbrudd",
+   "Rullestol ved lammelse",
+   "Hyperkolesterolemi, som bestemmes ut fra målte kolesterolverdier og terskelverdier",
+   "Antibiotika mot lungebetennelse"
+  ],
+  "answer": 2,
+  "explanation": "Hyperkolesterolemi ville trolig ikke eksistert som diagnose uten måleteknologi. Gips, rullestol og antibiotika behandler eller kompenserer for tilstander som er definert uavhengig av teknologien.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilket fagområde har ifølge modulen typisk lavest prestisje blant helsepersonell?",
+  "options": [
+   "Nevrokirurgi",
+   "Kardiologi",
+   "Akuttmedisin",
+   "Geriatri"
+  ],
+  "answer": 3,
+  "explanation": "Geriatri og psykisk helsevern regnes som «lavteknologiske» og langsiktige og har lavere status. De tre andre har avanserte prosedyrer og umiddelbare resultater, og dermed høy prestisje.",
+  "source": "V M10-02 00:15:36; Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "I Hofmanns tabell «fra mulighet til sykdom»: hvilken tilstand ble koblet til muligheten for assistert reproduksjon?",
+  "options": [
+   "Infertilitet",
+   "Barnløshet (ikke infertilitet)",
+   "Prediabetes",
+   "Idiopatisk kortvoksthet"
+  ],
+  "answer": 1,
+  "explanation": "Lysarket presiserer at det er barnløshet, ikke infertilitet, som blir til «sykdom» når assistert reproduksjon blir mulig. Kortvoksthet er koblet til veksthormon og prediabetes til biomarkører.",
+  "source": "lysark (V M10-02 00:16:12)"
+ },
+ {
+  "q": "Hvilket par «mulighet → sykdom» er riktig gjengitt fra Hofmanns tabell?",
+  "options": [
+   "Veksthormonbehandling → idiopatisk kortvoksthet (ISS)",
+   "Viagra → hypertensjon",
+   "Kirurgi → osteoporose",
+   "Biomarkører → erektil dysfunksjon"
+  ],
+  "answer": 0,
+  "explanation": "Veksthormon er koblet til ISS. Viagra (opprinnelig en blodtrykksmedisin) er koblet til erektil dysfunksjon, kirurgi til diabetes type 2, og biomarkører til hypertensjon og prediabetes.",
+  "source": "lysark (V M10-02 00:16:12)"
+ },
+ {
+  "q": "Hvorfor kaller Hofmann slutningen fra «vi kan behandle dette» til «vi bør behandle dette» en grov feilslutning?",
+  "options": [
+   "Fordi all behandling har bivirkninger",
+   "Fordi teknologi er verdinøytral",
+   "Fordi bare leger kan avgjøre hva som skal behandles",
+   "Fordi at vi bør gjøre noe, må begrunnes med at det er bra for oss eller for dem som har tilstanden, ikke bare med at det er mulig"
+  ],
+  "answer": 3,
+  "explanation": "Et «bør» kan ikke utledes av et «kan». Det krever en begrunnelse i nytte for de berørte. Hofmann hevder ikke at teknologi er verdinøytral, og bivirkninger er ikke hovedargumentet.",
+  "source": "V M10-02 00:16:41"
+ },
+ {
+  "q": "Behandling av «prediabetes» brukes i modulen som eksempel på …",
+  "options": [
+   "at teknologi frembringer verdier",
+   "en diagnostisk odyssé",
+   "at et påvist avvik skaper en forventning om at noe må gjøres, selv om tilstanden egentlig er en risikotilstand",
+   "at biomarkører alltid gir falske positive svar"
+  ],
+  "answer": 2,
+  "explanation": "Prediabetes er en risikotilstand, men når teknologien viser et avvik, oppstår et press om å handle. Biomarkører gir ikke «alltid» falske positive svar, og en odyssé er en kjede av oppfølgingstester.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten; V M10-02 00:16:14"
+ },
+ {
+  "q": "Hofmann viser til endrede holdninger til GMO. Hva skal dette eksempelet illustrere?",
+  "options": [
+   "At teknologien endrer moralen vår",
+   "At moralen former teknologien, fordi befolkningens holdninger avgjør hvilke teknologier vi får",
+   "Det teknologiske imperativet",
+   "At teknologi skjuler verdier"
+  ],
+  "answer": 1,
+  "explanation": "Teknomoralsk endring går begge veier, og GMO-eksempelet viser retningen fra moral til teknologi. Retningen fra teknologi til moral illustreres for eksempel med sporingsteknologi og privatliv.",
+  "source": "V M10-02 00:17:40"
+ },
+ {
+  "q": "Hvordan kan teknologi «belyse moralske aspekter» ifølge Hofmann?",
+  "options": [
+   "Sporingsteknologi satte søkelys på retten til privatliv",
+   "Robotkirurgi viste behovet for effektstudier",
+   "Viagra gjorde erektil dysfunksjon til en sykdom",
+   "Spirometri styrer oppfølgingen av KOLS"
+  ],
+  "answer": 0,
+  "explanation": "Sporingsteknologi er Hofmanns eksempel på at teknologi kan løfte fram moralske spørsmål. Viagra illustrerer at det som kan behandles, blir sykdom, og spirometri at det målbare styrer hva som teller.",
+  "source": "V M10-02 00:18:56"
+ },
+ {
+  "q": "Hvilket eksempel beskrives best som teknomoralsk endring?",
+  "options": [
+   "Infusjonspumper med alarm øker pasientsikkerheten",
+   "En test gir lavere PPV når prevalensen faller",
+   "En svulst krymper etter kjemoterapi",
+   "Muligheten til å fryse egg har endret forventningene til familieplanlegging"
+  ],
+  "answer": 3,
+  "explanation": "Teknomoralsk endring betyr at teknologien over tid endrer praksis og normer, slik eggfrysing har gjort. Infusjonspumper er teknologi som middel, og PPV-eksempelet er teststatistikk.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilken påstand om forholdet mellom mennesker og teknologi stemmer med Hofmann?",
+  "options": [
+   "Vi er passive mottakere av teknologiens imperativer",
+   "Teknologien påvirker ikke moralen så lenge den brukes riktig",
+   "Vi samhandler med teknologien, kan omgå imperativene og bruke den på andre måter enn tiltenkt",
+   "Moral og teknologi utvikler seg uavhengig av hverandre"
+  ],
+  "answer": 2,
+  "explanation": "Hofmann understreker at vi ikke bare er passive, selv om teknologien former moral og praksis. Alternativ D strider mot hele beskrivelsen av teknomoralsk endring.",
+  "source": "V M10-02 00:19:30"
+ },
+ {
+  "q": "Når teknologi settes lik funksjon og blir et mål i seg selv, kan det ifølge Hofmann føre til …",
+  "options": [
+   "et evnefokus («ableism») i stedet for fokus på mestring",
+   "økt fokus på mestring",
+   "redusert kontroll over hverdagen",
+   "bedre samsvar mellom teknologi og pasientens verdier"
+  ],
+  "answer": 0,
+  "explanation": "Hofmann stiller evnefokus opp mot mestring: når funksjon blir målet, svekkes vekten på hvordan mennesker mestrer livet sitt. Alternativ B sier det motsatte.",
+  "source": "V M10-02 00:20:35"
+ },
+ {
+  "q": "Et sykehus innfører et nytt journalsystem. Begrunnelsen er modernisering og digitaliseringspolitikk, ikke bedre pasientbehandling. Hva er dette et eksempel på?",
+  "options": [
+   "Teknologi som verdivirkeliggjører",
+   "Teknologi som mål i seg selv",
+   "Reduksjonisme",
+   "Overdiagnostikk"
+  ],
+  "answer": 1,
+  "explanation": "Når middelet får egenverdi og innføres for modernitetens skyld, har teknologien blitt et mål i seg selv. Det ville vært verdivirkeliggjøring bare hvis systemet tjente et mål vi allerede har, som bedre behandling.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hva beskriver Hofmann som den sentrale faren når teknologi blir et mål i seg selv?",
+  "options": [
+   "At teknologien blir for dyr",
+   "At teknologien slutter å virke som tiltenkt",
+   "At vi tilpasser oss teknologien mer enn vi tilpasser den til våre mål",
+   "At innovasjonstakten går ned"
+  ],
+  "answer": 2,
+  "explanation": "Faren er at forholdet snus: mennesker tilpasser seg verktøyet i stedet for omvendt. Kostnad og teknisk svikt er ikke poenget hans.",
+  "source": "V M10-02 00:21:31"
+ },
+ {
+  "q": "Hvilke to hovedstrategier anbefaler Hofmann for å håndtere teknologiens påvirkning?",
+  "options": [
+   "Å forby ny teknologi og regulere eksisterende teknologi strengere",
+   "Å digitalisere og effektivisere mest mulig",
+   "Å øke testenes sensitivitet og spesifisitet",
+   "Å sikre at teknologien realiserer våre mål og verdier, og forhindre at den styrer verdiene og målene våre i uønskede retninger"
+  ],
+  "answer": 3,
+  "explanation": "Strategiene er å sikre og å forhindre. Hofmann argumenterer ikke for forbud, og ukritisk digitalisering er nettopp det han advarer mot.",
+  "source": "V M10-02 00:21:44"
+ },
+ {
+  "q": "En kommune vurderer å innføre velferdsteknologi. Hva er mest i tråd med strategien om å sikre at teknologien realiserer våre verdier?",
+  "options": [
+   "Å innføre den fordi nabokommunene har gjort det",
+   "Å basere valget på pasientenes behov, ikke på kommunens ønske om digitalisering i seg selv",
+   "Å velge løsningen som samler inn mest data",
+   "Å velge den mest avanserte løsningen på markedet"
+  ],
+  "answer": 1,
+  "explanation": "Teknologien skal fremme helse, ikke bare aktivitet eller datainnsamling. Det mest avanserte er ikke nødvendigvis best, og det er en tanketilbøyelighet Hofmann advarer mot.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilke spørsmål anbefaler modulen å stille før en bildeundersøkelse, for å hindre at teknologien styrer målene våre?",
+  "options": [
+   "Hjelper dette pasienten? Vil det endre behandlingen? Kan undersøkelsen gjøre mer skade enn nytte?",
+   "Er maskinen ledig? Er undersøkelsen refundert? Har pasienten tid?",
+   "Har vi den nyeste modellen? Gir den høyest oppløsning?",
+   "Ønsker pasienten det? Er det juridisk tryggest å ta bildet?"
+  ],
+  "answer": 0,
+  "explanation": "De tre spørsmålene knytter undersøkelsen til pasientnytte. Pasientens ønske eller defensiv medisin alene er ikke nok begrunnelse, og «nyest og skarpest» er en tanketilbøyelighet.",
+  "source": "Canvas: Teknologiens makt i helsetjenesten"
+ },
+ {
+  "q": "Hvilken formel gir en tests sensitivitet?",
+  "options": [
+   "RN / (RN + FP)",
+   "RP / (RP + FP)",
+   "RP / (RP + FN)",
+   "RN / (RN + FN)"
+  ],
+  "answer": 2,
+  "explanation": "Sensitivitet er andelen syke som testen identifiserer korrekt: RP / (RP + FN). Alternativ A er spesifisitet, B er PPV og D er NPV.",
+  "source": "V M10-03 00:06:24; lysark"
+ },
+ {
+  "q": "Hva uttrykker positiv prediktiv verdi (PPV)?",
+  "options": [
+   "Testens evne til å identifisere de syke",
+   "Andelen i gruppen som har sykdommen",
+   "Testens evne til å friskmelde de friske",
+   "Sannsynligheten for at et positivt testsvar er sant"
+  ],
+  "answer": 3,
+  "explanation": "PPV = RP / (RP + FP), altså hvor mye man kan stole på et positivt svar. De andre alternativene beskriver sensitivitet, prevalens og spesifisitet.",
+  "source": "V M10-03 00:06:24; lysark"
+ },
+ {
+  "q": "En test med 90 % sensitivitet og 90 % spesifisitet brukes på 100 personer, der prevalensen er 20 %. Hva er PPV omtrent?",
+  "options": [
+   "90 %",
+   "69 %",
+   "50 %",
+   "97 %"
+  ],
+  "answer": 1,
+  "explanation": "20 syke gir 18 RP, og 80 friske gir 72 RN og 8 FP. PPV = 18/26 ≈ 69 %. 97 % er NPV (72/74), og 90 % er bare sensitiviteten.",
+  "source": "V M10-03 00:06:09–00:12:39 (regnemetode)"
+ },
+ {
+  "q": "Den samme testen (80 % sensitivitet og 80 % spesifisitet) brukes i en gruppe med 30 % prevalens og i en gruppe med 10 % prevalens. Hva skjer når prevalensen faller?",
+  "options": [
+   "PPV synker (63 % → 31 %) og NPV øker (90 % → 97 %)",
+   "Både PPV og NPV synker",
+   "Sensitiviteten synker, mens spesifisiteten er uendret",
+   "PPV øker og NPV synker"
+  ],
+  "answer": 0,
+  "explanation": "Med færre syke blir de falske positive en større andel av de positive, slik at PPV faller, mens NPV stiger. Sensitivitet og spesifisitet er like i begge gruppene.",
+  "source": "V M10-03 00:11:27–00:12:39"
+ },
+ {
+  "q": "I Hofmanns regneeksempel testes 100 personer der prevalensen er 10 %, med en test som har 80 % sensitivitet og 80 % spesifisitet. Hvor mange falske positive blir det?",
+  "options": [
+   "2",
+   "8",
+   "14",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "90 friske × 0,2 = 18 FP. 2 er antall falske negative, 8 er riktige positive, og 14 er FP i gruppen med 30 % prevalens.",
+  "source": "V M10-03 00:11:27; lysark"
+ },
+ {
+  "q": "Hvorfor hjelper sensitivitet og spesifisitet alene lite for en kliniker som sitter med ett enkelt testsvar?",
+  "options": [
+   "Fordi sensitivitet og spesifisitet endrer seg med prevalensen",
+   "Fordi de bare gjelder i screeningprogrammer",
+   "Fordi klinikeren ikke har fasiten og trenger å vite hvor sannsynlig det er at svaret er riktig (PPV/NPV)",
+   "Fordi de i praksis alltid er 100 %"
+  ],
+  "answer": 2,
+  "explanation": "Sensitivitet og spesifisitet forutsetter at vi vet hvem som er syk, men i klinikken vet vi ikke det. Derfor er prediktive verdier mer relevante. I regneeksempelet er sensitivitet og spesifisitet de samme uansett prevalens, så alternativ A er feil.",
+  "source": "lysark (V M10-03 00:08:21); V M10-03 00:08:53"
+ },
+ {
+  "q": "Hva bestemmer først og fremst pretestsannsynligheten?",
+  "options": [
+   "Symptomer, anamnese og klinisk undersøkelse",
+   "Testens sensitivitet",
+   "Testens spesifisitet",
+   "Selve testsvaret"
+  ],
+  "answer": 0,
+  "explanation": "Pretestsannsynligheten er sannsynligheten for sykdom før testen tas og bygger på klinisk vurdering. Testsvaret gir posttestsannsynligheten, og sensitivitet og spesifisitet er egenskaper ved testen.",
+  "source": "V M10-03 00:04:20–00:05:30"
+ },
+ {
+  "q": "Bedre oppløsning på ultralyd gjør at langt flere milde tilfeller oppdages. Hvorfor kan overlevelsesstatistikken da se bedre ut uten at befolkningens helse blir bedre?",
+  "options": [
+   "Fordi testen blir mindre sensitiv",
+   "Fordi sykdomsspekteret forskyves mot mildere tilfeller som uansett ville gått bra",
+   "Fordi prevalensen i befolkningen synker",
+   "Fordi det blir flere falske negative"
+  ],
+  "answer": 1,
+  "explanation": "Flere milde tilfeller endrer sykdomsspekteret slik at suksessraten ser bedre ut, og det motiverer til enda bedre tester i en selvforsterkende sirkel. Testen blir mer, ikke mindre, sensitiv.",
+  "source": "V M10-03 00:02:03–00:03:30"
+ },
+ {
+  "q": "Hvordan påvirker omfattende helsekontroller av friske personer («villscreening») testens egenskaper i praksis?",
+  "options": [
+   "De øker PPV fordi flere blir testet",
+   "De endrer testens sensitivitet",
+   "De endrer praksisprevalensen og dermed testens prediktive verdier",
+   "De påvirker bare NPV, og da negativt"
+  ],
+  "answer": 2,
+  "explanation": "Når flere friske testes, faller prevalensen, PPV synker og det blir mange falske positive. Sensitiviteten er en egenskap ved testen, og NPV øker heller enn å synke.",
+  "source": "V M10-03 00:04:46; lysark"
+ },
+ {
+  "q": "Hva er overdiagnostikk?",
+  "options": [
+   "En feilaktig diagnose der testen var falsk positiv",
+   "En diagnose som stilles for sent til å kunne behandles",
+   "Behandling som gis uten at det er stilt noen diagnose",
+   "Diagnostisering av en reell tilstand som aldri ville utviklet seg til sykdom eller gitt plager i personens levetid"
+  ],
+  "answer": 3,
+  "explanation": "Ved overdiagnostikk er funnet ekte, men uten betydning for personen, som ville dødd med og ikke av tilstanden. Det er altså ikke det samme som et falskt positivt svar.",
+  "source": "V M10-03 00:13:11–00:14:20"
+ },
+ {
+  "q": "Hofmann beskriver en person der man finner og fjerner en ekte forandring i buken. Personen dør senere av en hjernesvulst, på samme tidspunkt som uten behandlingen. Hva illustrerer dette?",
+  "options": [
+   "Overdiagnostikk: personen ville dødd med, og ikke av, tilstanden, så ingenting ble oppnådd",
+   "Et falskt positivt testsvar",
+   "En diagnostisk odyssé",
+   "Deskilling"
+  ],
+  "answer": 0,
+  "explanation": "Forandringen var ekte, så det var ikke et falskt positivt svar, men å finne den ga ingen helsegevinst. En odyssé er en kjede av oppfølgingstester etter usikre funn.",
+  "source": "V M10-03 00:13:11–00:14:20"
+ },
+ {
+  "q": "Hva illustrerer saken om Roar Gulbrandsen (68), som fikk påvist forhøyet PSA?",
+  "options": [
+   "At PSA-testing redder liv når den gjøres tidlig",
+   "At diagnostikk kan skape skade: biopsien av en «snill» kreft som ikke ville blitt behandlet, ga en infeksjon han døde av",
+   "At KI kan hallusinere",
+   "At testen ga et falskt negativt svar"
+  ],
+  "answer": 1,
+  "explanation": "Saken er Hofmanns eksempel på overdiagnostikk, der utredningen selv ble dødelig. Kreften fantes, så testen var ikke falsk negativ.",
+  "source": "V M10-03 00:14:31; lysark"
+ },
+ {
+  "q": "Hvilken innvending mot tidlig, biomarkørbasert Alzheimer-diagnostikk løfter Hofmann?",
+  "options": [
+   "At biomarkører bare kan brukes ved kreft",
+   "At tidlig diagnose alltid gir bedre prognose",
+   "At behandlingen kan endre biomarkørnivået uten å endre det folk opplever, for eksempel kognitiv svikt",
+   "At biomarkørene har for lav sensitivitet"
+  ],
+  "answer": 2,
+  "explanation": "Biomarkører kan være svakt knyttet til opplevd sykdom, og mange med biomarkørendringer utvikler aldri demens. Tidlig diagnose kan også gi stigma og hjelper lite uten effektiv behandling, så «alltid bedre prognose» er feil.",
+  "source": "V M10-03 00:15:57–00:17:18"
+ },
+ {
+  "q": "I eksempelet fra Jha (BMJ 2014) starter en diagnostisk odyssé med røntgen thorax for å utelukke lungebetennelse. Hvilken rekkefølge er riktig?",
+  "options": [
+   "Røntgen → MR → CT → CT-angiografi",
+   "Røntgen → CT-angiografi → CT → MR",
+   "Røntgen → CT → MR → CT-angiografi",
+   "Røntgen → CT → CT-angiografi → MR"
+  ],
+  "answer": 3,
+  "explanation": "Røntgen viser en tvilsom masse og fører til CT. CT viser en tvilsom aortadisseksjon og fører til CT-angiografi. Den viser en tvilsom binyrekreft og fører til MR. Hvert forsøk på avkreftelse avler nye funn.",
+  "source": "V M10-03 00:18:01; lysark"
+ },
+ {
+  "q": "Hva menes med «deskilling»?",
+  "options": [
+   "Redusert bemanning som følge av automatisering",
+   "At blind tillit til teknologien svekker egen faglighet og kritiske tenkning og gjør oss avhengige av den",
+   "At KI-systemer lærer mindre når treningsdataene er få",
+   "At pasientene mister ferdigheter i egenbehandling"
+  ],
+  "answer": 1,
+  "explanation": "Deskilling betyr at klinikerens egen kyndighet forvitrer når kritisk refleksjon overlates til teknologien. Det handler om tap av kompetanse, ikke om bemanning eller treningsdata.",
+  "source": "V M10-03 00:19:13"
+ },
+ {
+  "q": "En KI for å påvise hudkreft er trent nesten bare på bilder av lys hud, men brukes i en befolkning med varierende hudfarge. Hvilken KI-utfordring illustrerer dette best?",
+  "options": [
+   "Bias (manglende rettferdighet)",
+   "Hallusinasjoner",
+   "Manglende forklarbarhet («sort boks»)",
+   "Deskilling"
+  ],
+  "answer": 0,
+  "explanation": "Bias oppstår når treningsdataene ikke er representative for gruppen systemet brukes på. Hallusinasjoner er troverdige, men oppdiktede svar, og sort boks handler om at vi ikke forstår hvordan systemet kommer fram til svaret.",
+  "source": "V M10-03 00:19:24"
+ },
+ {
+  "q": "Et KI-system gir en risikoscore, men verken utviklerne eller klinikerne kan forklare hvordan det kom fram til svaret. Hvilken KI-utfordring er dette?",
+  "options": [
+   "Hallusinasjoner",
+   "Manglende forklarbarhet («sort boks»-problemet)",
+   "Bias",
+   "Manglende verdiforståelse"
+  ],
+  "answer": 1,
+  "explanation": "Når vi ikke kan forstå begrunnelsen bak et svar, er det sort boks-problemet. Manglende verdiforståelse betyr at systemet ikke samstemmer med våre mål og verdier, som er noe annet enn at begrunnelsen er skjult.",
+  "source": "V M10-03 00:19:24"
+ },
+ {
+  "q": "Hvilket nivå knyttes til testing tidligere (overdiagnostikk) i Hofmanns oppsummeringstabell?",
+  "options": [
+   "Tid (temporært)",
+   "Teknisk (testspesifikt)",
+   "Gruppe (system)",
+   "Statistisk"
+  ],
+  "answer": 0,
+  "explanation": "Testing tidligere virker på tidsnivået, fordi man finner tilstander før de ville blitt sykdom. Teknisk nivå gjelder økt nøyaktighet, gruppenivå gjelder villscreening, og statistisk nivå gjelder tilfeldige funn.",
+  "source": "lysark (V M10-03 00:20:06)"
+ },
+ {
+  "q": "Hva handler god diagnostikk om ifølge modulens avslutning?",
+  "options": [
+   "Å samle mest mulig data om hver pasient",
+   "Å velge testen med høyest sensitivitet",
+   "Å bruke KI i alle diagnostiske ledd",
+   "Riktig test til riktig person til riktig tid, tolket i riktig kontekst"
+  ],
+  "answer": 3,
+  "explanation": "Modulen understreker at mer data ikke er det samme som mer sannhet, fordi «man finner mer, og det blir vanskeligere å vite hva det betyr». Maksimal sensitivitet og mye KI kan gi overdiagnostikk og deskilling.",
+  "source": "Canvas: Avslutning; lysark (V M10-03 00:20:42)"
+ },
+ {
+  "q": "En ingeniør skal velge terskelverdien for når en algoritme flagger en pasient som høyrisiko. Hvilken påstand er mest i tråd med modulen?",
+  "options": [
+   "Valget er rent teknisk og bør optimaliseres uten etiske vurderinger",
+   "Etikken kan ivaretas senere gjennom retningslinjer og dashboards",
+   "Valget er verdiladet, fordi det avgjør hvem som får hjelp, hvor raskt og til hvilken pris",
+   "Høyest mulig sensitivitet er alltid det etisk beste valget"
+  ],
+  "answer": 2,
+  "explanation": "Terskelverdier, tapsfunksjoner og valget mellom sensitivitet og spesifisitet er verdiladede designvalg, og etikk kan ikke «outsources» til retningslinjer eller dashboards. Maksimal sensitivitet kan gi mange falske positive og overdiagnostikk.",
+  "source": "Canvas: Avslutning"
+ }
+]

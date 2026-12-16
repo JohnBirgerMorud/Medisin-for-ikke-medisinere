@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvilken beskrivelse av kreft er mest korrekt?",
+  "options": [
+   "En samlebetegnelse for mange ulike sykdommer der celler mister normal kontroll over vekst og deling",
+   "Én enkelt sykdom som alltid skyldes den samme genmutasjonen",
+   "En infeksjonssykdom som hovedsakelig skyldes virus",
+   "Enhver svulst i kroppen, uavhengig av om den vokser inn i vev eller sprer seg"
+  ],
+  "answer": 0,
+  "explanation": "Kreft er en samlebetegnelse for mange sykdommer med ukontrollert cellevekst. Infeksjoner som HPV og hepatitt kan bidra til noen krefttyper, men kreft er ikke én sykdom eller en infeksjonssykdom, og godartede svulster er ikke kreft.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hva er det som først og fremst skiller en malign svulst fra en benign svulst?",
+  "options": [
+   "Maligne svulster er alltid større enn benigne",
+   "Maligne svulster kan infiltrere omkringliggende vev og spre seg",
+   "Bare maligne svulster kan gi symptomer",
+   "Maligne svulster er alltid smertefulle"
+  ],
+  "answer": 1,
+  "explanation": "Evnen til infiltrasjon og spredning skiller ondartede svulster fra godartede. Benigne svulster kan også gi plager, og Berits kreftsvulst var smertefri, så verken symptomer, størrelse eller smerte er avgjørende.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "En pasient har en godartet svulst i hodet og har fått hodepine og nevrologiske symptomer. Hvilken påstand er riktig?",
+  "options": [
+   "Svulsten må være kreft fordi den gir symptomer",
+   "Svulsten har sannsynligvis spredt seg til andre organer",
+   "Svulsten kan gi plager ved å trykke på nærliggende strukturer, selv om den ikke er kreft",
+   "Benigne svulster gir aldri symptomer, så diagnosen må være feil"
+  ],
+  "answer": 2,
+  "explanation": "Benigne svulster er avgrenset og sprer seg ikke, men de kan gi plager ved trykk på omkringliggende vev. At en svulst gir symptomer, betyr ikke at den er malign eller har spredt seg.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hva er en metastase?",
+  "options": [
+   "Den opprinnelige svulsten der kreften startet",
+   "En godartet svulst som ligger nær primærsvulsten",
+   "En svulst som vokser lokalt inn i vevet rundt seg",
+   "En dattersvulst som oppstår når kreftceller sprer seg fra primærsvulsten til et annet sted i kroppen"
+  ],
+  "answer": 3,
+  "explanation": "En metastase er en dattersvulst som skyldes spredning fra primærsvulsten. Lokal innvekst kalles infiltrasjon, og den opprinnelige svulsten kalles primærsvulsten.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilke veier bruker maligne kreftceller typisk for å spre seg til fjerne organer?",
+  "options": [
+   "Blod- og lymfesystemet",
+   "Luftveiene og fordøyelseskanalen",
+   "Nervebanene",
+   "Bare direkte kontakt mellom organer som ligger inntil hverandre"
+  ],
+  "answer": 0,
+  "explanation": "Ondartede celler kan spre seg via blod og lymfe og danne metastaser. Metastasering forutsetter at cellene vandrer inn i blod- og lymfeårer, ikke at de følger nervebaner eller luftveier.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvor mange nye krefttilfeller ble registrert i Norge i 2024?",
+  "options": [
+   "20 623",
+   "38 811",
+   "48 300",
+   "29 500"
+  ],
+  "answer": 1,
+  "explanation": "I 2024 ble det registrert 38 811 tilfeller, altså om lag 39 000 per år. 20 623 er tallet for menn alene.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken kreftform hadde flest nye tilfeller i Norge i 2024?",
+  "options": [
+   "Brystkreft",
+   "Lungekreft",
+   "Prostatakreft",
+   "Tykk- og endetarmskreft"
+  ],
+  "answer": 2,
+  "explanation": "Prostatakreft hadde 5 550 nye tilfeller og var størst. Tarmkreft (4 995), brystkreft (ca. 4 200) og lungekreft (3 435) fulgte etter.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken rangering av de fire største kreftgruppene i Norge i 2024 er riktig (flest først)?",
+  "options": [
+   "Prostata > bryst > tarm > lunge",
+   "Lunge > prostata > tarm > bryst",
+   "Tarm > prostata > bryst > lunge",
+   "Prostata > tarm > bryst > lunge"
+  ],
+  "answer": 3,
+  "explanation": "Tallene var prostata 5 550, tarm 4 995, bryst 4 215–4 251 og lunge 3 435. Lunge på topp gjelder den globale statistikken, ikke Norge.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Omtrent hvor stor andel av alle nye krefttilfeller i Norge i 2024 utgjorde de fire største kreftgruppene (prostata, tarm, bryst og lunge) til sammen?",
+  "options": [
+   "Ca. 47 %",
+   "Ca. 25 %",
+   "Ca. 75 %",
+   "Ca. 90 %"
+  ],
+  "answer": 0,
+  "explanation": "Til sammen ca. 18 200 av 38 811 tilfeller tilsvarer rundt 47 %. De andre alternativene stemmer ikke med registertallene.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Omtrent hvor mange i den norske befolkningen har hatt minst én kreftdiagnose før fylte 80 år?",
+  "options": [
+   "1 av 10",
+   "4 av 10",
+   "1 av 5",
+   "7 av 10"
+  ],
+  "answer": 1,
+  "explanation": "Estimatene for Norge er rundt 4 av 10 før 80 år. «1 av 5» er WHO/IARCs globale anslag for livstidsrisiko og gjelder ikke dette norske tallet.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvordan fordelte nye krefttilfeller i Norge i 2024 seg på kjønn?",
+  "options": [
+   "Flest kvinner: 20 623 kvinner og 18 188 menn",
+   "Omtrent helt likt, ca. 19 400 hos hvert kjønn",
+   "Flest menn: 20 623 menn og 18 188 kvinner",
+   "Kvinner utgjorde om lag to tredjedeler av tilfellene"
+  ],
+  "answer": 2,
+  "explanation": "Det ble registrert 20 623 tilfeller hos menn og 18 188 hos kvinner. Første alternativ bytter om på tallene.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken institusjon gir ut den årlige rapporten «Cancer in Norway» og driver en løpende oppdatert statistikkbank over kreft i Norge?",
+  "options": [
+   "Statistisk sentralbyrå (SSB)",
+   "WHO/IARC gjennom GLOBOCAN",
+   "Norsk pasientregister",
+   "Kreftregisteret"
+  ],
+  "answer": 3,
+  "explanation": "De norske tallene kommer fra Kreftregisteret. GLOBOCAN (IARC/WHO) er kilden til de globale tallene.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilket tallpar beskriver global kreftforekomst og kreftdødelighet i 2022 best?",
+  "options": [
+   "Ca. 20 millioner nye tilfeller og 9,7 millioner dødsfall",
+   "Ca. 9,7 millioner nye tilfeller og 20 millioner dødsfall",
+   "Ca. 35 millioner nye tilfeller og 9,7 millioner dødsfall",
+   "Ca. 20 millioner nye tilfeller og 2,5 millioner dødsfall"
+  ],
+  "answer": 0,
+  "explanation": "GLOBOCAN 2022 viser ca. 20 mill. nye tilfeller og 9,7 mill. dødsfall. 35 mill. er prognosen for 2050, og 2,5 mill. er antall nye lungekrefttilfeller.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken kreftform ble hyppigst diagnostisert globalt i 2022?",
+  "options": [
+   "Brystkreft",
+   "Lungekreft",
+   "Kolorektal kreft",
+   "Prostatakreft"
+  ],
+  "answer": 1,
+  "explanation": "Lungekreft var vanligst globalt med ca. 2,5 mill. tilfeller (12,4 %), tett fulgt av brystkreft (11,6 %). Prostatakreft er vanligst i Norge, men ikke globalt.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilke kreftformer var de ledende dødsårsakene blant kreftsykdommer globalt i 2022, i riktig rekkefølge?",
+  "options": [
+   "Brystkreft, deretter lungekreft og kolorektal kreft",
+   "Lungekreft, deretter brystkreft og prostatakreft",
+   "Lungekreft, deretter kolorektal kreft og leverkreft",
+   "Kolorektal kreft, deretter lungekreft og leverkreft"
+  ],
+  "answer": 2,
+  "explanation": "Lungekreft var den ledende kreftdødsårsaken, fulgt av kolorektal kreft og leverkreft. Rangeringen etter dødelighet er ikke den samme som rangeringen etter forekomst.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken kombinasjon av andeler av nye krefttilfeller globalt i 2022 er riktig?",
+  "options": [
+   "Lunge 9,6 %, bryst 12,4 %, kolorektal 11,6 %",
+   "Lunge 24 %, bryst 18 %, kolorektal 10 %",
+   "Lunge 11,6 %, bryst 12,4 %, kolorektal 9,6 %",
+   "Lunge 12,4 %, bryst 11,6 %, kolorektal 9,6 %"
+  ],
+  "answer": 3,
+  "explanation": "Lungekreft sto for 12,4 %, brystkreft for 11,6 % og kolorektal kreft for 9,6 %. Alternativet med bryst på 12,4 % bytter om de to øverste.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvor stor andel av alle mennesker anslår WHO/IARC vil utvikle kreft i løpet av livet?",
+  "options": [
+   "1 av 5",
+   "4 av 10",
+   "1 av 20",
+   "1 av 2"
+  ],
+  "answer": 0,
+  "explanation": "WHO/IARC anslår at 1 av 5 vil utvikle kreft globalt. «4 av 10» er det norske estimatet for kreft før fylte 80 år.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hva forventer WHO/IARC om antall nye krefttilfeller i 2050, og hva er hovedårsaken?",
+  "options": [
+   "Ca. 35 millioner, hovedsakelig på grunn av økt røyking",
+   "Ca. 35 millioner, hovedsakelig på grunn av befolkningsvekst og aldring",
+   "Ca. 50 millioner, hovedsakelig på grunn av bedre diagnostikk",
+   "Uendret antall, fordi forebygging oppveier befolkningsveksten"
+  ],
+  "answer": 1,
+  "explanation": "Økningen til ca. 35 mill. skyldes hovedsakelig befolkningsvekst og aldring, siden kreft i stor grad er aldersrelatert. Livsstil bidrar, men er ikke hovedforklaringen på framskrivningen.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken kreftform er globalt både den hyppigste diagnosen og den som tar flest liv blant kvinner?",
+  "options": [
+   "Lungekreft",
+   "Livmorhalskreft",
+   "Brystkreft",
+   "Kolorektal kreft"
+  ],
+  "answer": 2,
+  "explanation": "Blant kvinner globalt er brystkreft hyppigst og tar flest liv. Lungekreft har denne posisjonen blant menn.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken påstand om menn og kreft globalt er riktig?",
+  "options": [
+   "Prostatakreft er vanligst både i forekomst og dødelighet",
+   "Prostatakreft er vanligst i forekomst, mens lungekreft tar flest liv",
+   "Kolorektal kreft er vanligst i både forekomst og dødelighet",
+   "Lungekreft er vanligst både i forekomst og dødelighet"
+  ],
+  "answer": 3,
+  "explanation": "Globalt er lungekreft ledende hos menn både i forekomst og dødelighet. Prostatakreft er vanligst hos menn i Norge, og det er en vanlig forveksling.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Modulen sier at tradisjonelle røntgenbilder og vevsprøver ikke er nok for å finne små svulster, vurdere spredning og følge behandlingseffekt. Hva er begrunnelsen for å bruke nukleærmedisin og PET?",
+  "options": [
+   "Metodene viser aktivitet, metabolisme og funksjon, ikke bare anatomi",
+   "Metodene erstatter biopsi som grunnlag for endelig diagnose",
+   "Metodene gir bilder uten noen form for radioaktivitet",
+   "Metodene brukes bare til å måle svulstens nøyaktige størrelse"
+  ],
+  "answer": 0,
+  "explanation": "PET bruker radioaktive sporstoffer som viser funksjon og metabolisme, og egner seg derfor til å oppdage spredning og vurdere respons. Den endelige diagnosen hviler fortsatt på histologi.",
+  "source": "Canvas: Overgang til neste modul"
+ },
+ {
+  "q": "Hva forklarer i stor grad de globale forskjellene i kreftmønster mellom regioner?",
+  "options": [
+   "Forskjeller i klima og temperatur",
+   "Forskjeller i røykevaner, levekår og tilgang på helsetjenester",
+   "At kreft smitter lettere i tett befolkede områder",
+   "Forskjeller i antall sykehus per innbygger alene"
+  ],
+  "answer": 1,
+  "explanation": "Modulen knytter de globale forskjellene til røykevaner, levekår og helsetjenestetilgang. Temperatur og smitte mellom personer er ikke forklaringer.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hva er den viktigste enkeltforklaringen på at antall nye krefttilfeller øker i Norge og globalt?",
+  "options": [
+   "Kreft har blitt mer smittsomt",
+   "Behandlingen har blitt bedre",
+   "Befolkningen vokser og blir eldre, og kreft er i stor grad aldersrelatert",
+   "Det gjennomføres mindre screening enn før"
+  ],
+  "answer": 2,
+  "explanation": "Demografi (aldring og befolkningsvekst) er hovedforklaringen på økt forekomst. Bedre behandling øker prevalensen, men ikke antall nye tilfeller.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken kobling mellom infeksjon og kreft er riktig?",
+  "options": [
+   "HPV gir leverkreft, og hepatitt B gir livmorhalskreft",
+   "HIV er hovedårsaken til prostatakreft",
+   "Hepatitt C er hovedårsaken til brystkreft",
+   "HPV gir livmorhalskreft, og hepatitt B og C gir leverkreft"
+  ],
+  "answer": 3,
+  "explanation": "HPV er knyttet til livmorhalskreft og hepatitt B og C til leverkreft. Begge bidrar også til kreft i andre organer. Det første alternativet bytter om koblingene.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hvilken konklusjon trekker modulen av at mye av kreftbyrden henger sammen med livsstil, miljø og infeksjoner?",
+  "options": [
+   "En stor andel krefttilfeller kan forebygges gjennom folkehelsetiltak, påvirkning av risikofaktorer, screening og vaksinasjon",
+   "Kreftforekomsten kan bare påvirkes gjennom bedre behandling",
+   "Kreft skyldes hovedsakelig arv, så forebygging har liten effekt",
+   "Bare infeksjonsrelatert kreft kan forebygges"
+  ],
+  "answer": 0,
+  "explanation": "Fordi tobakk, alkohol, overvekt, inaktivitet, kosthold, UV og infeksjoner bidrar til risikoen, kan mye forebygges. Behandling påvirker overlevelse, ikke hvor mange som får kreft.",
+  "source": "Canvas: Hva er kreft og forekomst"
+ },
+ {
+  "q": "Hva menes med forekomst av nye tilfeller (insidens) i kreftstatistikk?",
+  "options": [
+   "Hvor mange som lever med kreft på et gitt tidspunkt",
+   "Hvor mange som får en ny kreftdiagnose i løpet av en periode",
+   "Hvor mange som dør av kreft hvert år",
+   "Overlevelsen sammenlignet med befolkningen ellers"
+  ],
+  "answer": 1,
+  "explanation": "Insidens er antall nye diagnoser i en periode, for eksempel 38 811 i 2024. Antall som lever med sykdommen på et gitt tidspunkt er prevalens.",
+  "source": "Canvas: Hva er kreft og forekomst; kompendium"
+ },
+ {
+  "q": "Hva betyr prevalens av kreft?",
+  "options": [
+   "Antall nye krefttilfeller per år",
+   "Antall kreftdødsfall per år",
+   "Antall personer som lever med sykdommen på et gitt tidspunkt, både nylig diagnostiserte og de som fikk diagnosen for lenge siden",
+   "Andelen kreftpasienter som blir helt friske"
+  ],
+  "answer": 2,
+  "explanation": "Prevalens tilsvarer «vannstanden» i bassenget, altså alle som lever med diagnosen på et tidspunkt. Antall nye tilfeller per år er insidens.",
+  "source": "quiz; kompendium"
+ },
+ {
+  "q": "Antall nye krefttilfeller per år er omtrent uendret, men behandlingen blir stadig bedre og færre dør av sykdommen. Hva skjer da mest sannsynlig med prevalensen?",
+  "options": [
+   "Prevalensen synker fordi behandlingen blir bedre",
+   "Prevalensen er uendret fordi insidensen er uendret",
+   "Insidensen må ha økt for at tallene skal henge sammen",
+   "Prevalensen øker fordi flere lever lenger med sykdommen"
+  ],
+  "answer": 3,
+  "explanation": "Når tilstrømningen av nye tilfeller er lik og færre dør, hoper det seg opp flere som lever med diagnosen, og prevalensen øker. Prevalensen kan altså øke uten at flere får kreft.",
+  "source": "quiz"
+ },
+ {
+  "q": "Hva menes med relativ overlevelse ved kreft?",
+  "options": [
+   "Overlevelsen blant kreftpasienter sammenlignet med forventet overlevelse i en tilsvarende del av befolkningen",
+   "Andelen kreftpasienter som blir helt friske",
+   "Antall år en pasient lever etter diagnosen",
+   "Forskjellen i overlevelse mellom menn og kvinner"
+  ],
+  "answer": 0,
+  "explanation": "Relativ overlevelse sammenligner pasientene med forventet overlevelse i befolkningen. Begrepet betyr ikke andelen som blir friske eller antall leveår.",
+  "source": "quiz"
+ },
+ {
+  "q": "Hvorfor bruker man ofte relativ overlevelse i stedet for å bare telle hvor mange kreftpasienter som er i live etter fem år?",
+  "options": [
+   "For å inkludere alle dødsårsaker i beregningen",
+   "For å justere for normal dødelighet i befolkningen, slik at effekten av selve kreftsykdommen isoleres",
+   "For å bare telle pasientene som er erklært helt friske",
+   "For å kunne sammenligne overlevelse mellom kjønn"
+  ],
+  "answer": 1,
+  "explanation": "Kreftpasienter kan dø av andre årsaker, for eksempel alderdom. Relativ overlevelse korrigerer for dette slik at målet viser kreftens egen effekt.",
+  "source": "quiz"
+ },
+ {
+  "q": "Land A har et godt kreftregister og omfattende screening. Land B har dårlig tilgang på diagnostikk. Land A registrerer langt høyere kreftforekomst. Hva bør man først og fremst ta hensyn til før man konkluderer?",
+  "options": [
+   "At befolkningen i land A må ha dårligere helse",
+   "At kreft er mer smittsomt i land A",
+   "At ulike diagnosemetoder og ulik registrering påvirker hvor mange tilfeller som blir oppdaget",
+   "At temperaturforskjeller påvirker kreftrisikoen"
+  ],
+  "answer": 2,
+  "explanation": "Datakvalitet og diagnostikk påvirker tallene. Et land med mye screening og et godt register «finner» flere tilfeller, så de registrerte tallene er ikke direkte sammenlignbare.",
+  "source": "quiz"
+ },
+ {
+  "q": "En forsker vil teste om et nytt cellegiftregime gir bedre overlevelse enn dagens standardbehandling. Hvilken studietype er best egnet?",
+  "options": [
+   "Data fra et nasjonalt kreftregister",
+   "En kvalitativ intervjustudie",
+   "En laboratoriestudie av kreftceller",
+   "En randomisert kontrollert studie"
+  ],
+  "answer": 3,
+  "explanation": "En randomisert kontrollert studie egner seg til å teste effekten av en behandling. Kreftregisteret egner seg til forekomst og trender over tid, og laboratoriestudier til biologiske mekanismer.",
+  "source": "quiz; kompendium"
+ },
+ {
+  "q": "Hvilken påstand om hormonbehandling ved kreft er riktig?",
+  "options": [
+   "Den brukes særlig ved brystkreft og prostatakreft når svulsten er hormonfølsom, og er ofte langvarig",
+   "Den brukes hovedsakelig ved leukemi og myelomatose",
+   "Den gis som en kort kur før operasjon til alle kreftpasienter",
+   "Den virker ved å ødelegge DNA i kreftcellene"
+  ],
+  "answer": 0,
+  "explanation": "Hormonbehandling er aktuelt ved hormonfølsomme svulster, særlig i bryst og prostata, og varer ofte lenge. Leukemi og myelomatose behandles blant annet med stamcellebehandling, og DNA-skade er virkemåten til stråling.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hva fant fastlegen ved undersøkelsen av Berit?",
+  "options": [
+   "En myk, lett bevegelig kul på ca. 5 cm",
+   "En fast, lite bevegelig kul på ca. 2 cm",
+   "En øm kul, kombinert med feber",
+   "Utflod fra brystvorten uten palpabel kul"
+  ],
+  "answer": 1,
+  "explanation": "Legen fant en fast, lite bevegelig kul på anslagsvis 2 cm og konkluderte med rask utredning. Berit hadde verken smerter eller feber.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "I hvilken rekkefølge foregikk utredningen av Berit?",
+  "options": [
+   "Biopsi → mammografi → ultralyd → fastlege",
+   "Fastlege → biopsi → mammografi → ultralyd",
+   "Fastlege → mammografi → ultralyd → biopsi",
+   "Mammografiscreening → fastlege → ultralyd → biopsi"
+  ],
+  "answer": 2,
+  "explanation": "Berit gikk først til fastlegen og ble henvist i pakkeforløp. Deretter fikk hun mammografi og ultralyd, og til slutt biopsi. Hun ble utredet på grunn av et symptom og ikke via screening.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Bildene av Berits bryst viste et uregelmessig område. Hvorfor var det likevel nødvendig med biopsi?",
+  "options": [
+   "Fordi mammografi og ultralyd bare viser skjelettet",
+   "Fordi biopsien skulle fjerne hele svulsten",
+   "Fordi biopsien skulle lindre smertene",
+   "Fordi den endelige diagnosen, benign eller malign, krever histologisk undersøkelse av vevet"
+  ],
+  "answer": 3,
+  "explanation": "Bildediagnostikk kan vise at noe ser mistenkelig ut, men den endelige diagnosen hviler på histologi. Biopsien er ikke ment å fjerne svulsten eller lindre smerte.",
+  "source": "Canvas: En pasienthistorie; quiz"
+ },
+ {
+  "q": "Berit er 52 år og oppsøkte legen fordi hun hadde kjent en kul. Hvordan bør dette forløpet klassifiseres?",
+  "options": [
+   "Som diagnostisk utredning på grunn av et symptom, ikke screening",
+   "Som mammografiscreening, fordi hun er i målgruppen 50–69 år",
+   "Som screening, fordi hun ikke hadde smerter",
+   "Som palliativ oppfølging"
+  ],
+  "answer": 0,
+  "explanation": "Screening retter seg mot friske personer uten symptomer. Berit hadde et symptom (en kul), så dette er diagnostikk, selv om hun er i alderen for mammografiprogrammet.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Hva er avgjørende for om Berit får brystbevarende operasjon eller mastektomi?",
+  "options": [
+   "Berits alder",
+   "Forholdet mellom svulstens størrelse og brystvolumet",
+   "Svulstens HER2-status",
+   "Om hun har fått cellegift tidligere i livet"
+  ],
+  "answer": 1,
+  "explanation": "Valget av operasjonstype avhenger av forholdet mellom svulst og brystvolum. HER2-status styrer valget av målrettet tilleggsbehandling og ikke operasjonstypen.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Hvorfor kan det tas prøver fra skildvaktlymfeknuten ved brystkreftkirurgi?",
+  "options": [
+   "For å fjerne alle lymfeknuter i armhulen forebyggende",
+   "For å måle størrelsen på primærsvulsten",
+   "For å vurdere spredning, fordi dette er den første lymfeknuten som drenerer området",
+   "For å bestemme svulstens hormonreseptorstatus"
+  ],
+  "answer": 2,
+  "explanation": "Skildvaktlymfeknuten er den første som mottar lymfe fra svulstområdet, og den sier derfor noe om spredning (N-status). Hormonreseptorer bestemmes i svulstvevet.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "I hvilken situasjon er strålebehandling særlig aktuelt for en pasient som Berit?",
+  "options": [
+   "Bare dersom hele brystet er fjernet og lymfeknutene er frie",
+   "Som erstatning for all kirurgi",
+   "Bare som lindring ved spredt sykdom",
+   "For å redusere risikoen for tilbakefall dersom brystet bevares eller lymfeknuter er involvert"
+  ],
+  "answer": 3,
+  "explanation": "I casen gis stråling for å senke tilbakefallsrisikoen ved brystbevarende kirurgi eller lymfeknuteinvolvering. Strålingen er her et supplement til kirurgien og ikke en erstatning.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Hva styrer om Berit skal få tilleggsbehandling med hormonell terapi eller målrettede legemidler?",
+  "options": [
+   "Svulstens biologiske kjennetegn, for eksempel hormonreseptorer og HER2-status",
+   "Bare svulstens størrelse",
+   "Bare pasientens alder",
+   "Hvor langt pasienten bor fra sykehuset"
+  ],
+  "answer": 0,
+  "explanation": "Tilleggsbehandlingen velges ut fra svulstens biologi, som hormonreseptorer og HER2. Størrelse og utbredelse (TNM) beskriver omfanget av sykdommen, men avgjør ikke dette valget alene.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Hva er læringspoenget som pasienthistorien om Berit avslutter med?",
+  "options": [
+   "At presise undersøkelser er viktigere enn kommunikasjon med pasienten",
+   "At det medisinske og det menneskelige henger sammen, og at pasienten må møtes med trygghet, tid og respekt",
+   "At pasienter bør skånes for informasjon om behandlingen",
+   "At kreftbehandling bør være lik for alle for å sikre rettferdighet"
+  ],
+  "answer": 1,
+  "explanation": "Casen understreker at det bak hvert funn står et menneske, og at god klinikk krever både faglig presisjon og trygghet, tid og respekt. Behandlingen er individuelt tilpasset og ikke lik for alle.",
+  "source": "Canvas: En pasienthistorie"
+ },
+ {
+  "q": "Hvem retter kreftscreening seg mot?",
+  "options": [
+   "Pasienter som allerede har symptomer på kreft",
+   "Personer med kjent kreft, som ledd i oppfølgingen",
+   "Friske mennesker uten symptomer, for å finne kreft eller forstadier til kreft",
+   "Bare personer med påvist genetisk risiko"
+  ],
+  "answer": 2,
+  "explanation": "Screening er et folkehelsetiltak rettet mot friske personer uten symptomer. Utredning av personer med symptomer er diagnostikk.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hva kjennetegner et nasjonalt screeningprogram i Norge?",
+  "options": [
+   "Det er obligatorisk for alle i målgruppen",
+   "Det er et privat tilbud som deltakerne betaler selv",
+   "Det gjelder bare personer som fastlegen henviser",
+   "Det er et offentlig drevet tilbud der alle i målgruppen kan delta hvis de ønsker"
+  ],
+  "answer": 3,
+  "explanation": "Nasjonale screeningprogrammer er offentlig drevne og frivillige tilbud til hele målgruppen. Deltakelse er ikke obligatorisk og krever ikke henvisning.",
+  "source": "quiz"
+ },
+ {
+  "q": "Hvem inviteres til Mammografiprogrammet, og hvor ofte?",
+  "options": [
+   "Kvinner 50–69 år, hvert annet år",
+   "Kvinner 25–69 år, hvert år",
+   "Kvinner 40–74 år, hvert år",
+   "Kvinner 55–65 år, hvert tredje år"
+  ],
+  "answer": 0,
+  "explanation": "Mammografiprogrammet inviterer kvinner 50–69 år hvert annet år. Aldersgruppen 25–69 gjelder Livmorhalsprogrammet, og 55–65 gjelder tarmscreening.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken beskrivelse passer Livmorhalsprogrammet?",
+  "options": [
+   "Kvinner 50–69 år inviteres til mammografi",
+   "Kvinner 25–69 år inviteres jevnlig til HPV-test eller celleprøve",
+   "Personer 55–65 år får tilsendt test for blod i avføringen",
+   "Jenter 18–30 år inviteres til HPV-vaksine"
+  ],
+  "answer": 1,
+  "explanation": "Livmorhalsprogrammet gjelder kvinner 25–69 år, med HPV-test eller celleprøve. Vaksinasjon er forebygging, ikke screening.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvordan foregår Tarmscreeningprogrammet?",
+  "options": [
+   "Alle mellom 50 og 69 år får koloskopi direkte",
+   "Alle mellom 25 og 69 år får CT av magen",
+   "Personer 55–65 år får tilsendt en test for blod i avføringen. Ved positiv test gjøres koloskopi og eventuelt CT",
+   "Personer 55–65 år tar en blodprøve for tumormarkører"
+  ],
+  "answer": 2,
+  "explanation": "Programmet bruker en hjemmetest for blod i avføringen. Koloskopi og eventuelt CT gjøres bare ved positiv test, og blodprøver for tumormarkører inngår ikke.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "En kvinne har økt genetisk risiko for brystkreft. Hva kan ifølge modulen være aktuelt i tillegg til mammografi?",
+  "options": [
+   "PET-undersøkelse hvert år",
+   "Koloskopi",
+   "HPV-test",
+   "MR eller ultralyd"
+  ],
+  "answer": 3,
+  "explanation": "Ved økt risiko, for eksempel av genetiske årsaker, kan MR eller ultralyd være aktuelt i tillegg til mammografi. HPV-test og koloskopi hører til andre screeningprogrammer.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "En frisk mann på 60 år spør hvilket nasjonalt screeningprogram for kreft han kan delta i. Hva er riktig svar?",
+  "options": [
+   "Tarmscreeningprogrammet",
+   "Prostatascreeningprogrammet",
+   "Både tarmscreening og prostatascreening",
+   "Ingen, fordi alle programmene bare gjelder kvinner"
+  ],
+  "answer": 0,
+  "explanation": "Han er innenfor alderen for tarmscreening (55–65 år). Norge har ikke noe nasjonalt prostatascreeningprogram, selv om prostatakreft er vanligst hos menn.",
+  "source": "quiz; Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken påstand om målrettet (persontilpasset) kreftbehandling er riktig?",
+  "options": [
+   "Den er helt uten bivirkninger",
+   "Den retter seg mot genetiske forandringer i kreftcellene, treffer mer presist og gir færre, men ikke ingen, bivirkninger",
+   "Den velges ut fra TNM-stadium alene",
+   "Den erstatter behovet for kirurgi"
+  ],
+  "answer": 1,
+  "explanation": "Målrettet behandling bygger på analyse av svulstens DNA og proteiner og gir færre bivirkninger, men ikke ingen. Den erstatter ikke kirurgi, og den velges ut fra biologi og ikke ut fra utbredelse.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ },
+ {
+  "q": "Hvorfor øker sjansen for vellykket behandling når kreft oppdages tidlig?",
+  "options": [
+   "Fordi kreft alltid er godartet i tidlig fase",
+   "Fordi immunforsvaret som regel stopper tidlig kreft av seg selv",
+   "Fordi kreften da ofte er lokalisert, slik at behandlingen blir enklere, mer skånsom og oftere kurativ",
+   "Fordi tidlig kreft ikke trenger behandling"
+  ],
+  "answer": 2,
+  "explanation": "Tidlig stadium betyr ofte at kreften ikke har spredt seg til lymfeknuter eller andre organer, og da er helbredelse oftere mulig. Svulsten er ikke godartet tidlig, og immunforsvaret stopper den ikke.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ },
+ {
+  "q": "Hvilke kreftformer har ifølge modulen fått betydelig bedre prognose i befolkningen fordi screening fanger opp forstadier og tidlig sykdom?",
+  "options": [
+   "Prostatakreft, lungekreft og hudkreft",
+   "Lungekreft, leverkreft og bukspyttkjertelkreft",
+   "Leukemi, lymfekreft og myelomatose",
+   "Livmorhalskreft, tykktarmskreft og brystkreft"
+  ],
+  "answer": 3,
+  "explanation": "Dette er de tre kreftformene med nasjonale screeningprogrammer i Norge. Det finnes ikke noe nasjonalt program for prostata- eller lungekreft.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken organisasjon har fastsatt TNM-systemet for stadieinndeling av kreft?",
+  "options": [
+   "Den internasjonale kreftorganisasjonen UICC",
+   "WHO/IARC",
+   "Kreftregisteret",
+   "Helsedirektoratet"
+  ],
+  "answer": 0,
+  "explanation": "TNM er fastsatt av UICC og brukes over hele verden. IARC/WHO står bak GLOBOCAN-statistikken, og Kreftregisteret registrerer norske tall.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hva beskriver T-kategorien i TNM-systemet?",
+  "options": [
+   "Antall svulster i kroppen",
+   "Primærsvulstens størrelse og hvor langt den har vokst inn i omkringliggende vev",
+   "Svulstens histologiske type",
+   "Tiden som har gått siden diagnosen"
+  ],
+  "answer": 1,
+  "explanation": "T står for tumor og angir størrelse og innvekst. Lav T betyr en liten, lokalisert svulst, og høy T betyr større svulst eller innvekst i andre strukturer. Krefttype inngår ikke i TNM.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hva betyr N0 i TNM-systemet?",
+  "options": [
+   "Ingen fjernmetastaser",
+   "At ingen primærsvulst er funnet",
+   "Ingen spredning til lymfeknuter",
+   "Lav aggressivitet i svulsten"
+  ],
+  "answer": 2,
+  "explanation": "N står for nodes (lymfeknuter), og N0 betyr ingen lymfeknutespredning. Ingen fjernspredning angis med M0.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "En svulst er klassifisert som T2 N0 M1. Hvordan skal dette tolkes?",
+  "options": [
+   "Lokalisert sykdom uten spredning",
+   "Spredning til lymfeknuter, men ingen fjernspredning",
+   "Stor svulst med omfattende lymfeknutespredning",
+   "Det foreligger fjernmetastaser, selv om det ikke er påvist spredning til nærliggende lymfeknuter"
+  ],
+  "answer": 3,
+  "explanation": "M1 betyr fjernmetastaser, og N0 betyr ingen lymfeknutespredning. Sykdommen er dermed spredt, selv om lymfeknutene er frie.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ },
+ {
+  "q": "Hvilken informasjon gir TNM-klassifiseringen IKKE?",
+  "options": [
+   "Hvilken krefttype og hvilke mutasjoner svulsten har",
+   "Primærsvulstens størrelse og innvekst",
+   "Om det er spredning til nærliggende lymfeknuter",
+   "Om det finnes fjernmetastaser"
+  ],
+  "answer": 0,
+  "explanation": "TNM beskriver sykdommens utbredelse og ikke biologien. Derfor får to pasienter med ulike mutasjoner ikke nødvendigvis ulik TNM-klassifikasjon.",
+  "source": "quiz; Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Pasient X har T1 N0 M0, og pasient Y har T3 N2 M1. Hvilken påstand er riktig?",
+  "options": [
+   "Pasient X har mer lymfeknutespredning enn pasient Y",
+   "Pasient X har liten, lokalisert sykdom der kurativ behandling ofte er mulig, mens pasient Y har spredt sykdom",
+   "Begge pasientene har fjernmetastaser",
+   "TNM-stadiet sier ingenting om hvilken behandling som er aktuell"
+  ],
+  "answer": 1,
+  "explanation": "T1 N0 M0 betyr liten svulst uten spredning. T3 N2 M1 betyr stor svulst, betydelig lymfeknutespredning og fjernmetastaser. Utbredelse og stadium påvirker både prognose og behandlingsvalg.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ },
+ {
+  "q": "For at en metastase skal kunne vokse, må kreftcellene stimulere dannelsen av nye blodårer som gir næring. Hva kalles denne prosessen?",
+  "options": [
+   "Apoptose",
+   "Infiltrasjon",
+   "Angiogenese",
+   "Metaplasi"
+  ],
+  "answer": 2,
+  "explanation": "Angiogenese er dannelse av nye blodårer og en av egenskapene som trengs for metastasering. Apoptose er programmert celledød, og infiltrasjon er innvekst i vev.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken rolle spiller basalmembraner i metastaseringsprosessen?",
+  "options": [
+   "Kreftcellene danner basalmembraner for å beskytte seg mot immunforsvaret",
+   "Basalmembraner er en del av immunforsvaret som angriper kreftcellene",
+   "Basalmembraner transporterer kreftcellene gjennom blodet",
+   "Basalmembraner er vevsbarrierer som kreftcellene må bryte gjennom for å kunne spre seg"
+  ],
+  "answer": 3,
+  "explanation": "Basalmembraner er tynne grensesjikt under cellelagene, og kreftcellene må bryte gjennom dem for å spre seg. Unngåelse av immunforsvaret er en annen, separat egenskap.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "En av egenskapene kreftceller trenger for å metastasere, er å «overleve uten forankring». Hva betyr dette?",
+  "options": [
+   "At cellene kan overleve etter at de har løsnet fra underlaget sitt, mens normale celler da dør",
+   "At cellene ikke trenger oksygen for å overleve",
+   "At cellene aldri fester seg på nytt i et annet organ",
+   "At cellene ikke blir oppdaget av immunforsvaret"
+  ],
+  "answer": 0,
+  "explanation": "Normale celler dør når de mister festet til underlaget, men metastaserende kreftceller overlever i blod og lymfe. De må også kunne feste seg og vokse på nye steder, så alternativ C er feil.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "En mann med kjent prostatakreft får påvist svulster i skjelettet med samme biologiske kjennetegn som prostatasvulsten. Hvordan skal skjelettsvulstene forstås?",
+  "options": [
+   "Som en ny, primær beinkreft",
+   "Som metastaser fra prostatakreften, altså samme kreftsykdom i et nytt miljø",
+   "Som at pasienten har to uavhengige kreftsykdommer",
+   "Som godartede svulster, fordi de ligger i skjelettet"
+  ],
+  "answer": 1,
+  "explanation": "Metastaser er samme type kreft i et nytt organ, akkurat som brystkreft i lungene fortsatt er brystkreft. Skjelettsvulstene er derfor ikke en ny beinkreft.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ },
+ {
+  "q": "Hva er adjuvant behandling?",
+  "options": [
+   "Behandling før operasjon for å krympe svulsten",
+   "Behandling som bare gis for å lindre symptomer",
+   "Behandling etter operasjon for å redusere risikoen for tilbakefall og drepe gjenværende kreftceller",
+   "Behandling som erstatter kirurgi"
+  ],
+  "answer": 2,
+  "explanation": "Adjuvant behandling gis etter kirurgi, for eksempel cellegift eller stråling, for å fjerne mikroskopisk sykdom. Behandling før operasjon kalles neoadjuvant.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvorfor gir cellegift (cytostatika) ofte bivirkninger som slimhinnesår og lave blodverdier?",
+  "options": [
+   "Fordi den bare ødelegger DNA i kreftceller",
+   "Fordi den aktiverer immunforsvaret mot friskt vev",
+   "Fordi den virker som et hormon",
+   "Fordi den hemmer celledeling og derfor også rammer raskt delende friske vev som beinmarg og slimhinner"
+  ],
+  "answer": 3,
+  "explanation": "Cellegift skiller ikke mellom kreftceller og friske celler som deler seg raskt, og det gir bivirkningene. Immunaktivering er virkemåten til immunterapi og ikke cellegift.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvordan virker strålebehandling, og hvor mange kreftpasienter får det?",
+  "options": [
+   "Den ødelegger DNA i kreftcellene, og nesten halvparten av alle kreftpasienter får strålebehandling",
+   "Den hemmer celledeling i hele kroppen, og over 90 % får strålebehandling",
+   "Den styrker immunforsvaret, og ca. 10 % får strålebehandling",
+   "Den blokkerer hormoner, og nesten halvparten får strålebehandling"
+  ],
+  "answer": 0,
+  "explanation": "Stråling skader DNA slik at kreftcellene slutter å dele seg eller dør, og nesten halvparten av pasientene får det. Systemisk hemming av celledeling beskriver cellegift.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken påstand om kirurgi i kreftbehandling er riktig?",
+  "options": [
+   "Bare et fåtall av kreftpasientene opereres, fordi de fleste får stråling",
+   "Over halvparten av alle kreftpasienter opereres, og målet er å fjerne hele svulsten, ofte med omkringliggende vev og eventuelle lymfeknuter",
+   "Kirurgi brukes bare som lindrende behandling",
+   "Kirurgi brukes bare når kreften har spredt seg"
+  ],
+  "answer": 1,
+  "explanation": "Kirurgi er fortsatt en av de viktigste behandlingsformene, og over halvparten av pasientene opereres. Ved spredt sykdom er målet oftere å bremse eller lindre enn å operere bort kreften.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hva er prinsippet bak immunterapi mot kreft?",
+  "options": [
+   "Den hemmer celledeling i alle raskt delende celler",
+   "Pasienten får ny, frisk beinmarg",
+   "Den hjelper kroppens eget immunforsvar med å finne og angripe kreftceller som ellers kan «skjule» seg",
+   "Den blokkerer hormonfølsomme svulster"
+  ],
+  "answer": 2,
+  "explanation": "Immunterapi gjør det vanskeligere for kreftcellene å unnslippe immunforsvaret. Ny beinmarg er stamcellebehandling, og hemming av celledeling er cellegift.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Ved hvilke kreftsykdommer brukes stamcellebehandling, der pasienten får ny, frisk beinmarg etter intensiv behandling?",
+  "options": [
+   "Brystkreft og prostatakreft",
+   "Hudkreft og melanom",
+   "Lungekreft og tarmkreft",
+   "Leukemi, lymfekreft og myelomatose"
+  ],
+  "answer": 3,
+  "explanation": "Stamcellebehandling brukes blant annet ved leukemi, lymfekreft og myelomatose. Bryst- og prostatakreft er typiske eksempler på hormonbehandling.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken påstand om palliativ behandling er riktig?",
+  "options": [
+   "Den skal lindre symptomer og bedre livskvaliteten når kurativ behandling ikke er mulig, og er en integrert del av god kreftomsorg",
+   "Den gis først når all annen behandling er avsluttet",
+   "Målet med den er å helbrede sykdommen",
+   "Den består bare av smertestillende i de siste levedøgnene"
+  ],
+  "answer": 0,
+  "explanation": "Palliativ behandling er en integrert del av kreftomsorgen og ikke et alternativ «når alt annet er over». Helbredelse er målet ved kurativ behandling.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg"
+ },
+ {
+  "q": "Hvilken påstand om pakkeforløp for kreft er riktig?",
+  "options": [
+   "De sikrer at alle pasienter med samme diagnose får identisk behandling",
+   "De standardiserer undersøkelser, tidsfrister og oppfølging fra mistanke til behandling, mens behandlingen planlegges tverrfaglig og tilpasses den enkelte",
+   "De skal redusere bruken av spesialisthelsetjenesten og avansert diagnostikk",
+   "De gjelder bare pasienter som har fått funn ved screening"
+  ],
+  "answer": 1,
+  "explanation": "Pakkeforløp sikrer rask, forutsigbar og likeverdig utredning med faste frister. Utredningen er standardisert, men behandlingen er individuell. Berit kom inn i pakkeforløp via fastlegen og ikke via screening.",
+  "source": "Canvas: Fra diagnose til behandlingsvalg; quiz"
+ }
+]

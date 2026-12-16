@@ -1,0 +1,842 @@
+[
+ {
+  "q": "Hvilken gruppe inneholder bare former for elektromagnetisk stråling som har høy nok energi til å ionisere?",
+  "options": [
+   "Røntgenstråling, mikrobølger og synlig lys",
+   "Gammastråling, infrarød stråling og radiobølger",
+   "Røntgenstråling, gammastråling og deler av ultrafiolett lys",
+   "Ultrafiolett lys, synlig lys og infrarød stråling"
+  ],
+  "answer": 2,
+  "explanation": "Bare røntgenstråling, gammastråling og deler av UV har nok energi til å ionisere. Mikrobølger, synlig lys, infrarød stråling og radiobølger har for lav energi.",
+  "source": "Canvas: Røntgen – fysikk og teknikk"
+ },
+ {
+  "q": "Hva menes med at røntgenstråling er ioniserende?",
+  "options": [
+   "Den har nok energi til å slå løs elektroner fra atomer eller molekyler og danne ioner",
+   "Den gjør vevet radioaktivt etter eksponeringen",
+   "Den reflekteres fra grenseflater mellom vev med ulik tetthet",
+   "Den består av ladde partikler som avbøyes i magnetfelt"
+  ],
+  "answer": 0,
+  "explanation": "Ionisering betyr at elektroner slås løs og at det dannes ioner. Vevet blir ikke radioaktivt, og refleksjon fra grenseflater er prinsippet bak ultralyd, ikke røntgen.",
+  "source": "Canvas: Røntgen – fysikk og teknikk"
+ },
+ {
+  "q": "Hvilken prosess står for mesteparten av røntgenstrålingen fra et medisinsk røntgenrør?",
+  "options": [
+   "Karakteristisk stråling fra elektronskallene i glødetråden",
+   "Termionisk emisjon fra glødetråden",
+   "Radioaktivt henfall i wolframanoden",
+   "Bremsestråling når elektronene bremses brått opp i anoden"
+  ],
+  "answer": 3,
+  "explanation": "Bremsestråling dominerer, og karakteristisk stråling utgjør bare en liten andel. Termionisk emisjon frigjør elektronene i katoden, men lager ikke selve røntgenstrålingen.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hvorfor er effektiv kjøling og varmeavledning helt avgjørende i et røntgenrør?",
+  "options": [
+   "Fordi pasienten ellers får brannskader av røntgenstrålen",
+   "Fordi bare ca. 1 % av tilført energi blir røntgenstråling, mens ca. 99 % blir varme",
+   "Fordi omtrent halvparten av energien blir varme og halvparten røntgenstråling",
+   "Fordi detektoren slutter å virke over romtemperatur"
+  ],
+  "answer": 1,
+  "explanation": "Nesten all energien (ca. 99 %) blir varme i anoden, og bare ca. 1 % blir nyttig røntgenstråling. Det er røret selv som må kjøles, ikke pasienten eller detektoren.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hvilken påstand om katoden i røntgenrøret er riktig?",
+  "options": [
+   "Den er positivt ladet og tiltrekker elektronene",
+   "Den er negativt ladet og inneholder en glødetråd av wolfram som frigjør elektroner",
+   "Det er i katoden røntgenstrålingen dannes når elektronene bremses",
+   "Den består av bly og absorberer spredt stråling"
+  ],
+  "answer": 1,
+  "explanation": "Katoden er negativ (−) og har et wolframfilament som avgir elektroner. Det er anoden som er positiv og der strålingen dannes, mens bly hører til rørhuset.",
+  "source": "V M04-01 00:00:30; Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Huskeregelen «du vil ha en A-pluss, ikke en C-minus» brukes i røntgenfysikk. Hva beskriver den?",
+  "options": [
+   "At strømmen (mA) alltid skal være høyere enn spenningen",
+   "At anoden bør lages av aluminium og katoden av kobber",
+   "At kollimatoren skal stå mellom anode og pasient",
+   "At anoden er positiv (+) og katoden negativ (−)"
+  ],
+  "answer": 3,
+  "explanation": "A står for anode (+) og C for cathode (−). Regelen sier ingenting om strøm, materialvalg eller plassering av kollimatoren.",
+  "source": "V M04-01 00:01:04"
+ },
+ {
+  "q": "Hva er hovedfunksjonen til glasskonvolutten i røntgenrøret?",
+  "options": [
+   "Å holde vakuum rundt katode og anode, slik at filamentet ikke oksiderer og brenner opp",
+   "Å fokusere elektronene til en smal stråle",
+   "Å absorbere alle røntgenfotoner som ikke er rettet mot pasienten",
+   "Å vise med lys hvilket område som blir eksponert"
+  ],
+  "answer": 0,
+  "explanation": "Glasskonvolutten, ofte av borosilikatglass (Pyrex), holder vakuum. Fokusering skjer i fokuseringskoppen, skjerming i rørhuset og lysmarkeringen i lysfeltet.",
+  "source": "V M04-01 00:01:13"
+ },
+ {
+  "q": "Hva er rørhusets (metall/bly) viktigste strålevernoppgave?",
+  "options": [
+   "Å avgrense strålefeltet til området som skal undersøkes",
+   "Å registrere strålingen som har passert pasienten",
+   "Å absorbere røntgenfotoner som ikke rettes mot pasienten, slik at lekkasjestrålingen begrenses",
+   "Å akselerere elektronene mot anoden"
+  ],
+  "answer": 2,
+  "explanation": "Rørhuset stopper alle fotoner unntatt nyttestrålen og har et krav om maksimal lekkasjestråling. Feltavgrensning er kollimatorens oppgave, og registrering er detektorens.",
+  "source": "V M04-01 00:01:55–00:02:15"
+ },
+ {
+  "q": "Hva er termionisk emisjon i røntgenrøret?",
+  "options": [
+   "Utsending av røntgenfotoner når elektroner treffer anoden",
+   "Spredning av fotoner i pasientens vev",
+   "At anoden roteres ved hjelp av induksjon",
+   "At et oppvarmet wolframfilament frigjør en sky av elektroner"
+  ],
+  "answer": 3,
+  "explanation": "En strøm varmer opp filamentet, omtrent som i en lyspære, og frigjør elektroner (romladningen). Fotonene dannes først senere i anoden, som bremsestråling.",
+  "source": "V M04-01 00:02:35–00:02:48"
+ },
+ {
+  "q": "Hvorfor finnes det en praktisk øvre grense på omtrent 1000 mA i et røntgenrør?",
+  "options": [
+   "Fordi glasskonvolutten smelter ved høyere strøm",
+   "Fordi anoden slutter å rotere ved høyere strøm",
+   "Fordi elektronskyen rundt filamentet blir så stor at flere elektroner ikke kan frigjøres (romladningseffekten)",
+   "Fordi lekkasjestrålingen fra rørhuset blir for høy"
+  ],
+  "answer": 2,
+  "explanation": "Romladningseffekten setter grensen. Den store elektronskyen hindrer at flere elektroner frigjøres, og grensen har ingenting med glasset, rotasjonen eller lekkasjekravet å gjøre.",
+  "source": "V M04-01 00:03:13–00:03:32"
+ },
+ {
+  "q": "Hva er funksjonen til fokuseringskoppen rundt filamentene?",
+  "options": [
+   "Å kjøle filamentet mellom eksponeringene",
+   "Å samle elektronene, som frastøter hverandre, til en tett stråle som gir skarpere bilder",
+   "Å øke antall frie elektroner forbi romladningsgrensen",
+   "Å bremse elektronene før de treffer anoden"
+  ],
+  "answer": 1,
+  "explanation": "Elektronene er negativt ladet og ville spredd seg. Koppen samler dem, og en smal elektronstråle gir bedre romlig oppløsning. Koppen verken kjøler eller bremser elektronene.",
+  "source": "V M04-01 00:05:09–00:05:38"
+ },
+ {
+  "q": "En radiograf skal ta røntgen av fingrene og ønsker best mulig romlig oppløsning. Hvilket filament er mest egnet i et dobbeltfokusrør?",
+  "options": [
+   "Det store filamentet (ca. 2 cm), fordi det tåler høyest mA",
+   "Det store filamentet, fordi en bred elektronstråle gir skarpere bilde",
+   "Det lille filamentet, fordi det tåler høyere strøm enn det store",
+   "Det lille filamentet (ca. 1 cm), fordi det gir en smal og tett elektronstråle"
+  ],
+  "answer": 3,
+  "explanation": "Det lille filamentet gir høy romlig oppløsning og passer til små kroppsdeler og små eksponeringer. Det tåler derimot lav mA, og det store filamentet gir en bredere stråle og et uskarpere bilde.",
+  "source": "V M04-01 00:03:44–00:05:00"
+ },
+ {
+  "q": "Hvorfor er en roterende anode nødvendig i generell radiografi?",
+  "options": [
+   "Varmen spres over en fokalbane, noe som gir svært høy varmekapasitet og tillater høye eksponeringer",
+   "Rotasjonen akselererer elektronene ekstra mot anoden",
+   "Rotasjonen får røntgenstrålen til å sveipe rundt pasienten som i CT",
+   "Rotasjonen øker andelen karakteristisk stråling"
+  ],
+  "answer": 0,
+  "explanation": "Rotasjonen fordeler varmen over et mye større område enn en stasjonær anode. Den påvirker ikke elektronenes hastighet eller stråleretningen, og den endrer ikke strålingstypen.",
+  "source": "V M04-01 00:06:00–00:07:20"
+ },
+ {
+  "q": "Hvor brukes fortsatt stasjonær anode?",
+  "options": [
+   "Røntgen av bekken",
+   "CT",
+   "Tannrøntgen",
+   "Røntgen thorax på akuttmottak"
+  ],
+  "answer": 2,
+  "explanation": "En stasjonær anode har svært lav varmekapasitet og tåler bare lave eksponeringer, som ved tannrøntgen. Generell radiografi og CT trenger roterende anode.",
+  "source": "V M04-01 00:06:00–00:07:20"
+ },
+ {
+  "q": "Hvilken påstand om induksjonsmotoren som roterer anoden er riktig?",
+  "options": [
+   "Rotoren består av elektromagneter festet til glasskonvolutten",
+   "Statoren er elektromagneter rundt rotoren som aktiveres etter tur og driver rotasjonen uten fysisk kontakt",
+   "Anoden drives av en reim fra en ekstern elektromotor",
+   "Lagrene er elektromagneter som får anoden til å sveve"
+  ],
+  "answer": 1,
+  "explanation": "Statoren driver rotoren ved induksjon, rotoren er akselen koblet til anodeskiven, og lagrene er lavfriksjonskuler. Det er ingen reim og ingen magnetisk svevning.",
+  "source": "V M04-01 00:07:29–00:08:26"
+ },
+ {
+  "q": "Hvilken komponent former røntgenstrålen slik at bare området som skal undersøkes, blir bestrålt?",
+  "options": [
+   "Detektoren",
+   "Fokuseringskoppen",
+   "Rørhuset",
+   "Kollimatoren"
+  ],
+  "answer": 3,
+  "explanation": "Kollimatoren avgrenser strålefeltet. Fokuseringskoppen former elektronstrålen inne i røret, rørhuset skjermer mot lekkasje, og detektoren registrerer strålingen.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hvilken påstand om lysfeltet på røntgenapparatet er riktig?",
+  "options": [
+   "Det er svak røntgenstråling som brukes til en prøveeksponering",
+   "Det viser det ferdige bildet før eksponeringen",
+   "Det viser hvilket område som blir eksponert uten selv å gi stråling, og bidrar til lavere dose og mindre spredt stråling",
+   "Det varmer opp filamentet før eksponering"
+  ],
+  "answer": 2,
+  "explanation": "Lysfeltet er synlig lys knyttet til kollimatoren og hjelper med posisjonering, dosebegrensning og bildekvalitet. Det gir ingen stråling og lager ikke bilder.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hva gjør en moderne digital røntgendetektor?",
+  "options": [
+   "Den sender ut stråling som pasienten absorberer",
+   "Den måler strålingen som treffer hver del av detektoren og gjør den om til elektriske signaler, som blir et digitalt bilde",
+   "Den reflekterer strålene tilbake gjennom pasienten for å øke kontrasten",
+   "Den avgrenser strålefeltet før strålen når pasienten"
+  ],
+  "answer": 1,
+  "explanation": "Detektoren registrerer strålingen etter at den har passert pasienten og digitaliserer den. Den lager ikke stråling, og det er kollimatoren som avgrenser feltet.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hva betyr attenuasjon i røntgen- og CT-sammenheng?",
+  "options": [
+   "At røntgenstrålen reflekteres fra organoverflater",
+   "At signalet forsterkes i detektoren",
+   "At elektronene bremses opp i anoden",
+   "At røntgenstrålen svekkes gjennom absorpsjon og spredning i vevet"
+  ],
+  "answer": 3,
+  "explanation": "Attenuasjon er svekking av strålen, og den øker med vevets tetthet. Både røntgen og CT bygger på dette. Refleksjon er ultralydens prinsipp, og oppbremsing i anoden er bremsestråling.",
+  "source": "V M04-02 00:02:42; Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hvilken rekkefølge går fra lysest til mørkest på et vanlig røntgenbilde?",
+  "options": [
+   "Bein – bløtvev/muskel – fett – luft",
+   "Bein – fett – bløtvev – luft",
+   "Luft – fett – bløtvev – bein",
+   "Bløtvev – bein – luft – fett"
+  ],
+  "answer": 0,
+  "explanation": "Bein har høyest attenuasjon og blir hvitt. Bløtvev blir grått, fett mørkere grått og luft nesten svart. Alternativ C er den omvendte rekkefølgen.",
+  "source": "Canvas: Hvordan dannes et røntgenbilde?"
+ },
+ {
+  "q": "Hvorfor er røntgen førstevalg ved mistanke om brudd?",
+  "options": [
+   "Fordi røntgen viser leddbånd og bløtvevsskader bedre enn MR",
+   "Fordi røntgen ikke bruker ioniserende stråling",
+   "Fordi røntgen kan forutsi om pasienten får nedsatt funksjon senere",
+   "Fordi metoden er rask og lett tilgjengelig, og bein gir høy kontrast mot bløtvev og luft"
+  ],
+  "answer": 3,
+  "explanation": "Bein absorberer mye stråling og blir godt fremstilt. Røntgen er derimot ioniserende, viser bløtvev dårlig og kan ikke forutsi senere funksjon.",
+  "source": "Canvas: Brudd – røntgen i akutt diagnostikk"
+ },
+ {
+  "q": "Hvordan ser et typisk brudd ut på et røntgenbilde?",
+  "options": [
+   "Som mørkere linjer i beinet",
+   "Som lyse, hvite flekker i bløtvevet rundt beinet",
+   "Som svarte felter i musklene",
+   "Brudd kan ikke ses på røntgen og krever alltid CT"
+  ],
+  "answer": 0,
+  "explanation": "Avbrudd i beinets kontinuitet ses som mørkere linjer i det lyse beinet. CT brukes bare som supplement ved skjulte eller kompliserte brudd.",
+  "source": "Canvas: Brudd – røntgen i akutt diagnostikk"
+ },
+ {
+  "q": "En røntgenbeskrivelse sier at et underarmsbrudd er «dislokert». Hva betyr det?",
+  "options": [
+   "At bruddet allerede har grodd",
+   "At bruddet går inn i et ledd",
+   "At bruddet er ute av stilling",
+   "At bruddet bare kan ses på CT"
+  ],
+  "answer": 2,
+  "explanation": "Dislokasjon betyr at bruddet er ute av stilling, og røntgen brukes til å vurdere dette. Et brudd som går inn i et ledd, kalles intraartikulært.",
+  "source": "Canvas: Brudd – røntgen i akutt diagnostikk"
+ },
+ {
+  "q": "Hva skiller en luksasjon fra et brudd?",
+  "options": [
+   "Ved luksasjon er det et avbrudd i beinets kontinuitet",
+   "Ved luksasjon har leddflatene mistet normal kontakt med hverandre, uten at selve beinet nødvendigvis er brukket",
+   "Luksasjon er betennelse i leddhinnen",
+   "Luksasjon er gradvis nedbrytning av leddbrusk"
+  ],
+  "answer": 1,
+  "explanation": "Luksasjon er en feilstilling i selve leddet. Avbrudd i beinet er et brudd, betennelse i leddhinnen er artritt, og brusknedbrytning er artrose.",
+  "source": "Canvas: Luksasjoner – røntgen og leddstilling"
+ },
+ {
+  "q": "Hvorfor tar man røntgen ved skulderluksasjon selv om feilstillingen er tydelig ved klinisk undersøkelse?",
+  "options": [
+   "For å fremstille leddbrusk og leddbånd direkte",
+   "For å avdekke samtidige brudd, for eksempel avsprengningsbrudd, og vurdere grad og retning av luksasjonen",
+   "For å måle hvor stor nerveskaden er",
+   "For å avgjøre om pasienten trenger fysioterapi"
+  ],
+  "answer": 1,
+  "explanation": "Røntgen bekrefter luksasjonen, viser grad og retning, avdekker brudd og kontrollerer stillingen etter reposisjon. Røntgen viser ikke brusk, leddbånd eller nerver direkte.",
+  "source": "Canvas: Luksasjoner – røntgen og leddstilling"
+ },
+ {
+  "q": "Hvilken kombinasjon av røntgenfunn er mest typisk for slitasjegikt (artrose)?",
+  "options": [
+   "Erosjoner og symmetrisk innsnevret leddspalte",
+   "Økt lungevolum og flatt diafragma",
+   "Innsnevret leddspalte, osteofytter og subkondral sklerose",
+   "Normal leddspalte og mye væske i leddhinnen"
+  ],
+  "answer": 2,
+  "explanation": "Artrose gir innsnevret leddspalte, beinpåleiringer, sklerose og eventuelt cyster. Erosjoner og symmetrisk innsnevring er typisk for artritt.",
+  "source": "Canvas: Slitasje- og betennelsesgikt"
+ },
+ {
+  "q": "Røntgen av begge hender viser ujevnt, nedbrutt beinvev rundt flere fingerledd og symmetrisk innsnevrede leddspalter, uten uttalte osteofytter. Hva er mest sannsynlig?",
+  "options": [
+   "Betennelsesgikt (artritt)",
+   "Slitasjegikt (artrose)",
+   "Enkondrom",
+   "Luksasjon i fingerleddene"
+  ],
+  "answer": 0,
+  "explanation": "Erosjoner, symmetrisk innsnevring og få osteofytter er typisk for artritt. Ved artrose ville man ventet osteofytter og ofte asymmetrisk innsnevring.",
+  "source": "Canvas: Slitasje- og betennelsesgikt"
+ },
+ {
+  "q": "Hva er subkondral sklerose?",
+  "options": [
+   "Små væskefylte hulrom i beinet",
+   "Beinpåleiringer i kanten av leddet",
+   "Områder der beinvev er brutt ned av kronisk betennelse",
+   "At beinet under brusken blir hardere og tettere"
+  ],
+  "answer": 3,
+  "explanation": "Subkondral sklerose er et typisk artrosefunn. Hulrom kalles cyster, beinpåleiringer kalles osteofytter, og nedbrutt beinvev kalles erosjoner.",
+  "source": "Canvas: Slitasje- og betennelsesgikt"
+ },
+ {
+  "q": "En pasient har mistanke om tidlig betennelsesgikt, men røntgen av hendene er normal. Hvilken tolkning er best?",
+  "options": [
+   "Røntgen viser ikke leddhinne eller aktiv betennelse direkte, så MR eller ultralyd kan være nødvendig",
+   "Et normalt røntgenbilde utelukker artritt",
+   "Man bør ta CT, fordi CT viser betennelsesaktivitet i stoffskiftet",
+   "Røntgen bør gjentas daglig til erosjoner kan ses"
+  ],
+  "answer": 0,
+  "explanation": "Erosjoner kommer først etter hvert, og røntgen viser ikke brusk, leddhinne eller aktiv inflammasjon. Et normalt bilde utelukker derfor ikke tidlig sykdom, og CT gir ikke funksjonell informasjon.",
+  "source": "Canvas: Slitasje- og betennelsesgikt"
+ },
+ {
+  "q": "En pasient med enkondrom i en fingerknokkel følges med røntgen, og svulsten er uendret over flere år. Hva taler dette for?",
+  "options": [
+   "At svulsten er ondartet",
+   "At svulsten må opereres straks",
+   "At røntgen er feil metode for oppfølgingen",
+   "At tilstanden er godartet"
+  ],
+  "answer": 3,
+  "explanation": "Enkondrom er en godartet, saktevoksende brusksvulst, og stabil størrelse over tid taler for godartet sykdom. Vekst eller endringer ville derimot gjort videre utredning nødvendig.",
+  "source": "Canvas: Kontrollundersøkelser med røntgen"
+ },
+ {
+  "q": "Hvordan brukes røntgen ved innsetting av hofteprotese?",
+  "options": [
+   "Bare etter operasjonen, for å se om pasienten har smerter",
+   "Før operasjonen tegnes planlagt protesestørrelse og plassering inn på bildet, og etterpå kontrolleres plasseringen. Bildene brukes også til senere sammenligning",
+   "Røntgen kan ikke brukes fordi protesen inneholder metall",
+   "Kontrollrøntgen erstatter klinisk oppfølging etter operasjonen"
+  ],
+  "answer": 1,
+  "explanation": "Røntgen brukes både til planlegging, kontroll og senere sammenligning ved komplikasjoner. Røntgen viser ikke smerte og erstatter ikke klinisk undersøkelse.",
+  "source": "Canvas: Kontrollundersøkelser med røntgen"
+ },
+ {
+  "q": "Kontrollrøntgen to måneder etter tre bekkenbrudd viser at bare ett av bruddene har grodd tilfredsstillende. Hva er den viktigste konsekvensen av dette funnet?",
+  "options": [
+   "Det beviser at pasienten har beinkreft",
+   "Det viser at den første undersøkelsen var feil",
+   "Det får betydning for videre belastning, rehabilitering og oppfølging",
+   "Det betyr at pasienten må ta CT hver uke"
+  ],
+  "answer": 2,
+  "explanation": "Kontrollrøntgen følger tilhelingen, og forsinket tilheling påvirker belastningsregime og rehabilitering. Funnet sier ingenting om kreft eller om feil ved første undersøkelse.",
+  "source": "Canvas: Kontrollundersøkelser med røntgen"
+ },
+ {
+  "q": "Hva betyr «fortetning» på et røntgen thorax-bilde?",
+  "options": [
+   "Et område i lungen med mer luft enn normalt, som ser mørkere ut",
+   "Et forkalket ribbein",
+   "Et område i lungen med mindre luft enn normalt, som ser lysere ut",
+   "Et område helt uten blodkar"
+  ],
+  "answer": 2,
+  "explanation": "Fortetning betyr redusert luftinnhold, for eksempel på grunn av betennelse, væske eller blod, og området blir lysere. Mer luft gir mørkere område.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "Hvilket røntgenfunn passer best med pneumothorax?",
+  "options": [
+   "Tydelig lungekant, ingen lungemarkeringer perifert og mørk luft mellom lungen og brystveggen",
+   "Lyst område nederst i brysthulen hos en stående pasient",
+   "Flatt diafragma og økt volum i begge lunger",
+   "Flere runde knuter i begge lunger"
+  ],
+  "answer": 0,
+  "explanation": "Ved pneumothorax ligger luft i pleurahulen og presser lungen sammen. Et lyst område nederst tyder på pleuraeffusjon, og flatt diafragma tyder på KOLS.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "En pasient med hjertesvikt tas røntgen thorax i stående stilling og har pleuraeffusjon. Hva ses typisk?",
+  "options": [
+   "En mørk sone øverst ved lungetoppen",
+   "At nederste del av brysthulen ser lysere ut, fordi væsken synker nedover",
+   "At hele lungen blir svart",
+   "Erosjoner i ribbeina"
+  ],
+  "answer": 1,
+  "explanation": "Væske er lys på røntgen og samler seg nederst når pasienten står. En mørk sone med luft passer bedre med pneumothorax.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "Hvorfor kan blødning i lungene være vanskelig å skille fra lungebetennelse på røntgen thorax?",
+  "options": [
+   "Fordi blod er usynlig på røntgen",
+   "Fordi begge tilstandene gir mørke, luftfylte områder",
+   "Fordi blødning alltid gir overoppblåste lunger",
+   "Fordi begge gir fortetninger, siden lungevevet fylles med noe annet enn luft"
+  ],
+  "answer": 3,
+  "explanation": "Både blod og betennelsesvæske fortrenger luft og gir lyse fortetninger som ligner hverandre. Overoppblåste lunger er typisk for KOLS, ikke for blødning.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "Røntgen thorax hos en pasient med kjent tarmkreft viser flere knuter i begge lunger. Hva er mest riktig?",
+  "options": [
+   "Funnet er sikkert lungebetennelse",
+   "Røntgen thorax gir sikker diagnose, så videre utredning er unødvendig",
+   "Funnet tyder på pneumothorax",
+   "Funnet kan skyldes metastaser, og videre utredning gjøres vanligvis med CT"
+  ],
+  "answer": 3,
+  "explanation": "Flere knuter i begge lunger kan være spredning fra kreft andre steder. Røntgen gir bare de første holdepunktene, og CT gir mer detaljert informasjon.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "Hvilken påstand om røntgen thorax og hjertet er riktig?",
+  "options": [
+   "Røntgen thorax gir like detaljert vurdering av hjertet som ultralyd",
+   "Et forstørret hjerte kan gi mistanke om hjertesvikt, men detaljert vurdering krever CT eller ultralyd",
+   "Hjertet kan ikke ses på røntgen thorax",
+   "Et forstørret hjerte på røntgen beviser hjerteinfarkt"
+  ],
+  "answer": 1,
+  "explanation": "Røntgen thorax gir holdepunkter som hjertestørrelse og aortaform, men ikke detaljer. Et forstørret hjerte er bare et mulig tegn på sykdom og beviser ikke infarkt.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "En ung mann får akutte brystsmerter og blir tung i pusten, og man mistenker pneumothorax. Hvilken undersøkelse er vanligvis førstevalg?",
+  "options": [
+   "Røntgen thorax",
+   "CT-angiografi av thorax",
+   "MR thorax",
+   "PET"
+  ],
+  "answer": 0,
+  "explanation": "Røntgen thorax er rask, gir lav dose og bekrefter raskt pneumothorax og hvor stor den er. CTA brukes til karsykdom, og PET gir funksjonell informasjon.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax)"
+ },
+ {
+  "q": "Hva er den viktigste begrensningen ved vanlig røntgen som CT løser?",
+  "options": [
+   "Røntgen bruker ikke ioniserende stråling",
+   "Røntgen kan ikke fremstille bein",
+   "Røntgen gir et todimensjonalt projeksjonsbilde der strukturer legges oppå hverandre",
+   "Røntgen tar flere timer per bilde"
+  ],
+  "answer": 2,
+  "explanation": "Overlappende strukturer er hovedbegrensningen ved røntgen. CT viser kroppen lag for lag. Røntgen er både ioniserende og godt egnet for bein.",
+  "source": "Canvas: Røntgen av brystkassen (røntgen thorax); Canvas: CT-bildedannelse og teknologi"
+ },
+ {
+  "q": "Hvordan dannes CT-bilder?",
+  "options": [
+   "Radiobølger eksiterer hydrogenkjerner i et sterkt magnetfelt",
+   "Røntgenrør og detektorer roterer rundt pasienten, og en datamaskin rekonstruerer målingene fra mange vinkler til snittbilder",
+   "Lydbølger sendes inn og reflekteres fra organene",
+   "Pasienten får et radioaktivt sporstoff som avgir stråling"
+  ],
+  "answer": 1,
+  "explanation": "CT bygger på røntgenattenuasjon målt fra mange vinkler. Magnetfelt og radiobølger hører til MR, lydbølger til ultralyd og sporstoff til PET og nukleærmedisin.",
+  "source": "Canvas: CT-bildedannelse og teknologi; V M04-02 00:02:42"
+ },
+ {
+  "q": "Hva angir Hounsfield-enheter (HU) i et CT-bilde?",
+  "options": [
+   "Stråledosen pasienten har fått",
+   "Hvor fort røret roterer",
+   "Mengden kontrastmiddel som er injisert",
+   "Hvor godt vevet i hvert bildepunkt absorberer røntgenstråling"
+  ],
+  "answer": 3,
+  "explanation": "HU uttrykker vevets attenuasjon (tetthet) i hver piksel. Det gjør det mulig å skille luft, fett, bløtvev, blod og bein. Dose måles i mSv.",
+  "source": "Canvas: CT-bildedannelse og teknologi"
+ },
+ {
+  "q": "En forandring beskrives som «hypodens» på CT. Hva betyr det?",
+  "options": [
+   "Den har høyere tetthet enn omgivelsene og ser lys ut",
+   "Den har samme tetthet som omgivelsene",
+   "Den har lavere tetthet enn omgivelsene og ser mørk ut",
+   "Den tar opp mye kontrast"
+  ],
+  "answer": 2,
+  "explanation": "Hypo betyr lavere tetthet, som gir mørkere bilde. Høyere tetthet kalles hyperdens og lik tetthet isodens.",
+  "source": "Canvas: Diagnostisering av blødning med CT"
+ },
+ {
+  "q": "Hva er gantryen på en CT-maskin?",
+  "options": [
+   "Ringen som inneholder røntgenrør og detektor, som roterer rundt pasienten",
+   "Bordet pasienten ligger på",
+   "Kontrollpanelet radiografen styrer undersøkelsen fra",
+   "Den automatiske kontrastinjektoren"
+  ],
+  "answer": 0,
+  "explanation": "Gantryen inneholder ett røntgenrør og én detektor (hos noen produsenter to) som roterer. Bordet beveger pasienten gjennom gantryen.",
+  "source": "Canvas: H5P: CT-maskinen"
+ },
+ {
+  "q": "Hvorfor justerer radiografen CT-bordet slik at kroppsdelen som skal undersøkes, ligger midt i gantryen?",
+  "options": [
+   "For å få god bildekvalitet og riktig tilpasset stråledose",
+   "For at kontrastmidlet skal fordele seg jevnt",
+   "For at pasienten skal slippe å holde pusten",
+   "Fordi røntgenrøret står stille i sentrum av ringen"
+  ],
+  "answer": 0,
+  "explanation": "Sentrering er viktig for bildekvaliteten og for at dosen skal bli riktig tilpasset. Røret roterer, og sentreringen påvirker ikke hvordan kontrasten fordeler seg.",
+  "source": "Canvas: H5P: CT-maskinen"
+ },
+ {
+  "q": "Et CT-datasett reformateres til et plan som deler kroppen i en fremre og en bakre del. Hvilket plan er dette?",
+  "options": [
+   "Aksialt",
+   "Sagittalt",
+   "Koronalt (frontalt)",
+   "Transversalt"
+  ],
+  "answer": 2,
+  "explanation": "Koronalt plan deler kroppen i en fremre og en bakre del. Aksialt (transversalt) deler kroppen i en øvre og en nedre del, og sagittalt i en høyre og en venstre del.",
+  "source": "V M04-02 00:01:30"
+ },
+ {
+  "q": "Hvilken påstand om CT sammenlignet med vanlig røntgen er riktig?",
+  "options": [
+   "CT gir lavere stråledose enn røntgen",
+   "CT tar én projeksjon fra én retning",
+   "CT kan bare fremstille bein",
+   "CT gir et tredimensjonalt datavolum med mer informasjon, men høyere stråledose"
+  ],
+  "answer": 3,
+  "explanation": "CT tar projeksjoner rundt hele pasienten og gir et datavolum. Det gir mer informasjon, også om bløtvev, men dosen er høyere enn ved røntgen.",
+  "source": "V M04-02 00:01:04–00:01:23"
+ },
+ {
+  "q": "Hvilken CT-undersøkelse er den vanligste og utgjør nesten 25 % av all CT?",
+  "options": [
+   "CT abdomen og bekken med kontrast",
+   "CT caput (hode) uten kontrast",
+   "CT thorax med kontrast",
+   "CT-angiografi av thorax"
+  ],
+  "answer": 1,
+  "explanation": "CT caput uten kontrast, for eksempel ved traume eller ukjent hjernesykdom, er vanligst. CT abdomen og bekken med kontrast er nummer to med ca. 20 %.",
+  "source": "V M04-02 00:03:30–00:04:08"
+ },
+ {
+  "q": "En pasient har akutte flankesmerter, og man mistenker nyrestein. Hvilken CT-undersøkelse er typisk ved denne problemstillingen?",
+  "options": [
+   "CT caput med kontrast",
+   "CT-angiografi av thorax",
+   "CT abdomen og bekken uten kontrast",
+   "CT thorax med kontrast"
+  ],
+  "answer": 2,
+  "explanation": "CT abdomen og bekken uten kontrast er blant de vanligste undersøkelsene, særlig ved nyrestein. Steinen har høy tetthet og ses hvit uten kontrast.",
+  "source": "V M04-02 00:03:30–00:04:08; Canvas: H5P: Nyrestein"
+ },
+ {
+  "q": "Hvilken informasjon gir CT IKKE, slik at man må bruke for eksempel PET?",
+  "options": [
+   "Om det foreligger indre blødning",
+   "Antall bruddfragmenter",
+   "Hvor utbredt en svulst er",
+   "Funksjonell informasjon om organenes stoffskifte (metabolisme)"
+  ],
+  "answer": 3,
+  "explanation": "CT er en anatomisk metode basert på tetthet. Den viser blødninger, brudd og svulstutbredelse godt, men ikke metabolisme.",
+  "source": "Canvas: CT-bildedannelse og teknologi; quiz"
+ },
+ {
+  "q": "CT kan påvise indre skader som tidligere kunne kreve eksplorativ kirurgi. Hvilke eksempler nevnes i forelesningen?",
+  "options": [
+   "Sprukket bukaortaaneurisme og miltskader",
+   "Artrose i kneet og enkondrom",
+   "Pneumothorax og pleuraeffusjon",
+   "Fingerluksasjon og skulderluksasjon"
+  ],
+  "answer": 0,
+  "explanation": "Rumpert abdominalt aortaaneurisme og miltskader er eksemplene på indre patologi som CT avdekker uten operasjon. De andre tilstandene utredes vanligvis med røntgen.",
+  "source": "V M04-02 00:00:39–00:01:04"
+ },
+ {
+  "q": "Et barn skal undersøkes med CT. Hvilket tiltak er mest i tråd med prinsippene for strålebruk hos barn?",
+  "options": [
+   "Å bruke voksenprotokoll for å få best mulig bildekvalitet",
+   "Å kreve klar berettigelse og tilpasse dosen til barnets alder og størrelse",
+   "Å aldri bruke CT på barn under 18 år",
+   "Å alltid gi intravenøs kontrast for å kunne korte ned undersøkelsen"
+  ],
+  "answer": 1,
+  "explanation": "Barn er mer strålefølsomme, så undersøkelsen må være klart berettiget og dosen tilpasset barnet. CT er likevel ikke forbudt hos barn, og kontrast påvirker ikke dosen.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ },
+ {
+  "q": "Hvorfor fremstår jodholdig kontrastmiddel hvitt på CT-bilder?",
+  "options": [
+   "Fordi jod sender ut egen stråling",
+   "Fordi jod har høy tetthet og absorberer røntgenstråler effektivt",
+   "Fordi jod reflekterer røntgenstrålene tilbake mot røret",
+   "Fordi jod fortrenger all luft fra vevet"
+  ],
+  "answer": 1,
+  "explanation": "Jod har høy attenuasjon og blir derfor hyperdenst (hvitt). Det er ikke radioaktivt og reflekterer ikke stråling.",
+  "source": "Canvas: Bruk av kontrastmiddel ved CT-undersøkelser"
+ },
+ {
+  "q": "Før en CT av buken drikker pasienten et kontrastmiddel som gjør tarmen mørk på bildene. Hva slags kontrast er dette?",
+  "options": [
+   "Negativ oral kontrast, som har lavere tetthet enn vevet rundt",
+   "Positiv oral kontrast, som har høyere tetthet enn vevet rundt",
+   "Intravenøs jodkontrast",
+   "Kontrast til CT-angiografi"
+  ],
+  "answer": 0,
+  "explanation": "Negativ kontrast har lav tetthet og blir mørk eller svart. Positiv kontrast, for eksempel jodholdig drikke, blir hvit. Intravenøs kontrast gis i blodbanen.",
+  "source": "Canvas: Bruk av kontrastmiddel ved CT-undersøkelser"
+ },
+ {
+  "q": "I forelesningen vises CT av en pasient med stor nyresvulst (Wilms tumor) på samme snittnivå, uten og med kontrast. Hva illustrerer eksempelet?",
+  "options": [
+   "At kontrast gjør svulsten usynlig",
+   "At svulsten var tydeligst uten kontrast",
+   "At kontrastmidlet bare samler seg i svulsten",
+   "At kontrast fremhever strukturer som ellers går i ett med omgivelsene, slik at svulsten og organene avgrenses tydelig"
+  ],
+  "answer": 3,
+  "explanation": "Uten kontrast ses svulsten bare så vidt. Med kontrast avgrenses den og de andre bukorganene klart. Kontrasten følger blodet og samler seg ikke bare i svulsten.",
+  "source": "V M04-02 00:02:07–00:02:34"
+ },
+ {
+  "q": "Hvorfor kan en akutt hjerneblødning ofte påvises på CT uten kontrast?",
+  "options": [
+   "Fordi ferskt blod er hypodenst og ser svart ut",
+   "Fordi blødningen inneholder luft",
+   "Fordi ferskt blod er hyperdenst på grunn av høy konsentrasjon av hemoglobin og røde blodceller",
+   "Fordi hjernevev er usynlig uten kontrast"
+  ],
+  "answer": 2,
+  "explanation": "Ferskt blod har høyere tetthet enn hjernevevet og ses lyst. Derfor er CT uten kontrast førstevalg ved mistanke om hjerneblødning. Det er eldre blødninger som kan bli hypodense.",
+  "source": "Canvas: Diagnostisering av blødning med CT"
+ },
+ {
+  "q": "En pasient tar ny CT caput flere uker etter en hjerneblødning. Hvordan ser blødningen sannsynligvis ut sammenlignet med den akutte fasen?",
+  "options": [
+   "Mer hyperdens fordi blodet har størknet",
+   "Helt svart, som luft",
+   "Uendret, fordi blod alltid har samme tetthet",
+   "Mer isodens eller hypodens fordi tettheten avtar når blodet brytes ned"
+  ],
+  "answer": 3,
+  "explanation": "Når blodet brytes ned, synker tettheten, så eldre blødninger kan likne hjernevev eller bli mørkere. Tidsaspektet er derfor viktig når man tolker bildene.",
+  "source": "Canvas: Diagnostisering av blødning med CT"
+ },
+ {
+  "q": "CT ved hjerneblødning brukes blant annet til å vurdere «masseeffekt». Hva betyr det?",
+  "options": [
+   "At blødningen tar opp mye kontrast",
+   "Hvor mange milliliter blod som har lekket ut",
+   "Forskyvning av hjernestrukturer eller økt trykk",
+   "At stråledosen øker med blødningens størrelse"
+  ],
+  "answer": 2,
+  "explanation": "Masseeffekt er når blødningen presser på og forskyver hjernestrukturer eller gir økt trykk. Det er avgjørende for videre behandling. Begrepet sier ingenting om kontrast eller dose.",
+  "source": "Canvas: Diagnostisering av blødning med CT"
+ },
+ {
+  "q": "Hvorfor er blodkar vanskelige å skille fra omgivelsene på CT uten kontrast?",
+  "options": [
+   "Fordi blod i karene har like høy tetthet som bein",
+   "Fordi blod inne i karene har omtrent samme tetthet som bløtvev",
+   "Fordi karene er for små til å ses på CT",
+   "Fordi blod inneholder mye luft"
+  ],
+  "answer": 1,
+  "explanation": "Blod i karene ligner bløtvev i tetthet, så man trenger jodkontrast for at karene skal bli hvite. Med kontrast ses også små kar godt.",
+  "source": "Canvas: Fremstilling av blodkar med CT"
+ },
+ {
+  "q": "Ved CT-angiografi injiseres jodkontrast raskt med en automatisk injektor. Hva er særlig viktig for å få et godt resultat?",
+  "options": [
+   "At bildene tas mens kontrasten befinner seg i de aktuelle karene",
+   "At pasienten venter et døgn etter injeksjonen før bildene tas",
+   "At kontrasten drikkes i stedet for å injiseres",
+   "At man unngår 3D-rekonstruksjoner"
+  ],
+  "answer": 0,
+  "explanation": "Riktig tidspunkt er avgjørende, fordi kontrasten raskt passerer videre i kroppen. 3D-rekonstruksjoner er nettopp nyttige ved CTA, for eksempel før endovaskulære inngrep.",
+  "source": "Canvas: Fremstilling av blodkar med CT"
+ },
+ {
+  "q": "En pasient blir dårlig med stigende infeksjonsprøver etter en operasjon i spiserøret, og CT thorax med kontrast viser lungebetennelse. Hvilken beskrivelse av bildet er riktig?",
+  "options": [
+   "Normalt lungevev er hvitt, og infiltratet er svart",
+   "Pleuravæsken er hvit som bein",
+   "Normalt, luftfylt lungevev er svart, mens infiltratet tar opp kontrast og ser grått ut",
+   "Hjertet er svart fordi det inneholder luft"
+  ],
+  "answer": 2,
+  "explanation": "Luft gir svart lunge, betent vev (infiltrat) blir grått, pleuravæske blir mørkegrå, og hjertet med kontrast blir lysegrått.",
+  "source": "Canvas: H5P: CT lunger – lungebetennelse"
+ },
+ {
+  "q": "CT av en pasient med smerter i venstre flanke viser en hvit stein i venstre urinleder, og nyrebekkenet måler over 4 cm. Hvilken tolkning er riktig?",
+  "options": [
+   "Steinen blokkerer delvis avløpet, slik at nyrebekkenet er sterkt utvidet (normalt ca. 0,5 cm) og nyrevevet presset sammen",
+   "Nyrebekkenet har normal størrelse, og steinen er et tilfeldig funn",
+   "Steinen er hypodens og kan bare ses med kontrast",
+   "Venstre nyre er forstørret fordi den er betent"
+  ],
+  "answer": 0,
+  "explanation": "Avløpshindringen gir utvidet nyrebekken og sammentrykt nyrevev, så venstre nyre ser mindre ut. Steinen har høy tetthet og ses hvit.",
+  "source": "Canvas: H5P: Nyrestein"
+ },
+ {
+  "q": "CT med kontrast av leveren hos en pasient med tarmkreft viser flere mørke flekker. Hvorfor ser metastasene mørke ut?",
+  "options": [
+   "Fordi de inneholder luft",
+   "Fordi de tar opp mer kontrast enn levervevet",
+   "Fordi de inneholder kalk",
+   "Fordi de tar opp mindre kontrast enn normalt levervev og får lavere tetthet"
+  ],
+  "answer": 3,
+  "explanation": "Svulster som tar opp lite kontrast, blir mørkere enn vevet rundt, mens svulster med mye kontrastopptak blir lysere. Kalk ville gitt hvite flekker.",
+  "source": "Canvas: CT i utredning og kontroll av kreft"
+ },
+ {
+  "q": "Ved oppfølging av kreft med CT brukes de samme protokollene og kontrastfasene hver gang. Hvorfor?",
+  "options": [
+   "For å redusere stråledosen til null",
+   "For at bildene skal kunne sammenlignes over tid",
+   "Fordi det bare finnes én CT-protokoll",
+   "For å slippe å gi kontrast"
+  ],
+  "answer": 1,
+  "explanation": "Standardiserte undersøkelser gjør det mulig å vurdere sikkert om en svulst vokser, krymper eller er stabil. Det fjerner verken dosen eller behovet for kontrast.",
+  "source": "Canvas: CT i utredning og oppfølging av sykdom"
+ },
+ {
+  "q": "En pasient har et komplisert brudd øverst i tibia som går inn i kneleddet. Hvorfor suppleres røntgen ofte med CT?",
+  "options": [
+   "Fordi CT viser brusk og leddbånd bedre enn MR",
+   "Fordi CT med snittbilder og 3D-modeller viser antall fragmenter, utbredelse og leddinkongruens, noe som er viktig for planleggingen av operasjonen",
+   "Fordi CT gir lavere stråledose enn røntgen",
+   "Fordi CT kan vurdere tilhelingen uten stråling"
+  ],
+  "answer": 1,
+  "explanation": "Ved intraartikulære og fragmenterte brudd gir CT langt mer presis informasjon om bein og leddflater enn røntgen. CT gir likevel høyere dose og er ikke best for bløtvev i ledd.",
+  "source": "Canvas: CT i ortopedi – detaljert vurdering av skjelettskader"
+ },
+ {
+  "q": "Hvor mye naturlig bakgrunnsstråling får en gjennomsnittsperson i Norge per år?",
+  "options": [
+   "Ca. 0,1 mSv",
+   "Ca. 0,5 mSv",
+   "Ca. 20 mSv",
+   "Ca. 3–4 mSv"
+  ],
+  "answer": 3,
+  "explanation": "Bakgrunnsstrålingen er 3–4 mSv per år, avhengig av bosted og radon. 0,1 mSv tilsvarer ett røntgen thorax-bilde.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ },
+ {
+  "q": "En CT abdomen gir ca. 10 mSv, og et røntgen thorax-bilde ca. 0,1 mSv. Hvilket utsagn stemmer?",
+  "options": [
+   "CT abdomen tilsvarer ca. 100 røntgen thorax og omtrent 3 år med bakgrunnsstråling",
+   "CT abdomen tilsvarer ca. 10 røntgen thorax og omtrent 1 måned med bakgrunnsstråling",
+   "CT abdomen tilsvarer ca. 1000 røntgen thorax og omtrent 30 år med bakgrunnsstråling",
+   "CT abdomen og røntgen thorax gir omtrent samme dose"
+  ],
+  "answer": 0,
+  "explanation": "10 / 0,1 = 100, og 10 mSv / ca. 3,5 mSv per år ≈ 3 år. Røntgen thorax tilsvarer bare 1–2 uker med bakgrunnsstråling.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ },
+ {
+  "q": "Hva kjennetegner den stokastiske risikoen ved diagnostisk bruk av ioniserende stråling?",
+  "options": [
+   "Skaden oppstår bare over en terskeldose, og alvorlighetsgraden øker med dosen",
+   "Risikoen er null under 1 mSv",
+   "Sannsynligheten for kreft øker med dosen, mens alvorlighetsgraden ikke avhenger av dosen, og det finnes ingen kjent nedre terskel",
+   "Risikoen gjelder bare barn og gravide"
+  ],
+  "answer": 2,
+  "explanation": "Ved stokastisk risiko er det sannsynligheten, ikke alvorlighetsgraden, som øker med dosen, og det finnes ingen kjent sikker nedre grense. Alternativ A beskriver en terskeleffekt, og B er feil fordi det ikke finnes noen kjent terskel.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ },
+ {
+  "q": "Hvilket tiltak er et eksempel på ALARA-prinsippet?",
+  "options": [
+   "Å avgrense strålefeltet med kollimering og bruke protokoller tilpasset pasienten",
+   "Å gjennomføre undersøkelsen fordi pasienten ønsker det",
+   "Å vurdere om nytten er større enn risikoen før undersøkelsen bestilles",
+   "Å alltid velge CT fremfor røntgen fordi CT gir mer informasjon"
+  ],
+  "answer": 0,
+  "explanation": "ALARA betyr så lav dose som praktisk mulig uten tap av diagnostisk kvalitet. Å veie nytte mot risiko er berettigelsesprinsippet, og pasientens ønske eller at CT alltid foretrekkes, er ingen av prinsippene.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ },
+ {
+  "q": "En 88 år gammel pasient med akutt hodeskade henvises til CT caput. Hvilken vurdering er mest riktig?",
+  "options": [
+   "CT bør unngås, fordi eldre er mer strålefølsomme enn yngre",
+   "Risikoen for stråleindusert kreft er lavere hos eldre fordi cellene deler seg langsommere og forventet levetid er kortere, så nytten av rask diagnostikk veier ofte tyngst",
+   "Eldre får alltid høyere dose ved samme protokoll",
+   "Undersøkelsen er berettiget bare fordi dosen er lav"
+  ],
+  "answer": 1,
+  "explanation": "Hos eldre er langtidsrisikoen lavere, og rask diagnostikk av blødning er viktig. At dosen er lav, er i seg selv ingen berettigelse, fordi det er nytte mot risiko som avgjør.",
+  "source": "Canvas: Stråling, stråledoser og ansvarlig bruk av bildediagnostikk"
+ }
+]
